@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CURATIO 안드로이드 앱 설치</title>
-<meta name="description" content="내 하루를 챙기는 메이트, 큐라시오 — 안드로이드 체험판 바로 다운로드">
+<title>CURATIO 체험판 설치 안내 (Android · iPhone)</title>
+<meta name="description" content="내 하루를 챙기는 메이트, 큐라시오 — 안드로이드 · 아이폰(TestFlight) 체험판 설치 안내">
 <meta name="theme-color" content="#0B7F70">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CURATIO 안드로이드 앱 설치">
-<meta property="og:description" content="내 하루를 챙기는 메이트, 큐라시오 — 안드로이드 체험판 바로 다운로드">
+<meta property="og:title" content="CURATIO 체험판 설치 안내 (Android · iPhone)">
+<meta property="og:description" content="내 하루를 챙기는 메이트, 큐라시오 — 안드로이드 · 아이폰(TestFlight) 체험판 설치 안내">
 <meta property="og:image" content="https://joydnabank.github.io/curatio-download/icon.png">
 <meta property="og:url" content="https://joydnabank.github.io/curatio-download/">
 <link rel="icon" type="image/png" href="icon.png">
@@ -272,6 +272,30 @@
     margin-bottom: 3px;
   }
 
+  .sec-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 46px;
+    margin-top: 14px;
+    padding: 11px 16px;
+    border-radius: 13px;
+    background: #FFFFFF;
+    border: 1.5px solid var(--teal);
+    color: var(--teal-ink);
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 700;
+  }
+
+  .sec-btn.primary {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #FFFFFF;
+  }
+
   footer {
     text-align: center;
     color: var(--muted);
@@ -302,8 +326,8 @@
     </div>
 
     <div id="ios-notice" class="notice" role="region" aria-label="아이폰 안내">
-      <strong>아이폰(iOS)에서는 이 파일을 설치할 수 없어요</strong>
-      이 페이지는 갤럭시 등 안드로이드 폰 전용입니다. 아이폰은 안내받으신 TestFlight 링크로 설치해 주세요.
+      <strong>아이폰(iOS)으로 접속하셨어요</strong>
+      위 안드로이드 파일 대신, 아래 <a href="#iphone-guide" style="color:inherit;font-weight:700;">iPhone (TestFlight) 설치 안내</a>를 따라 설치해 주세요.
     </div>
 
     <a id="dl-btn" class="cta-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
@@ -342,6 +366,27 @@
     </div>
   </section>
 
+  <section id="iphone-guide" class="card guide">
+    <h2>iPhone (TestFlight) 설치 안내</h2>
+    <ol class="steps">
+      <li>
+        <strong>TestFlight 앱 먼저 받기</strong>
+        App Store에서 Apple 공식 무료 앱 <b>TestFlight</b>를 먼저 설치해 주세요.
+      </li>
+      <li>
+        <strong>공개 링크 또는 초대 메일 열기</strong>
+        전달받으신 <b>TestFlight 공개 링크</b>(또는 초대 메일의 <b>View in TestFlight</b>)를 Safari로 열어 주세요.
+      </li>
+      <li>
+        <strong>수락 후 설치하기</strong>
+        TestFlight 화면에서 <b>수락 → 설치</b>를 누르면 홈 화면에 CURATIO 앱이 설치됩니다.
+      </li>
+    </ol>
+    <!-- TestFlight 공개 링크(https://testflight.apple.com/join/...) 발급 후 아래 TESTFLIGHT_URL에 넣으면 바로 참여 버튼이 열립니다. -->
+    <a id="tf-join-btn" class="sec-btn primary" href="#" style="display:none;">TestFlight로 바로 참여하기</a>
+    <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 열기</a>
+  </section>
+
   <footer>
     CURATIO는 진단·처방을 대신하지 않는 일상 기록 메이트입니다.
   </footer>
@@ -349,6 +394,15 @@
 
 <script>
   (function () {
+    var TESTFLIGHT_URL = '';
+    if (TESTFLIGHT_URL) {
+      var tfBtn = document.getElementById('tf-join-btn');
+      if (tfBtn) {
+        tfBtn.href = TESTFLIGHT_URL;
+        tfBtn.style.display = 'flex';
+      }
+    }
+
     var ua = navigator.userAgent || '';
     if (/KAKAOTALK/i.test(ua)) {
       document.getElementById('kakao-notice').style.display = 'block';
