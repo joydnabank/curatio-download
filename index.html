@@ -296,6 +296,144 @@
     color: #FFFFFF;
   }
 
+  .tf-lead {
+    margin: -6px 0 14px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .tf-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .tf-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .tf-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+  }
+
+  .tf-input {
+    width: 100%;
+    min-height: 48px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: #FFFFFF;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .tf-input:focus {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(11, 127, 112, 0.12);
+  }
+
+  .tf-submit {
+    width: 100%;
+    min-height: 50px;
+    margin-top: 2px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 13px;
+    background: var(--teal);
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 15.5px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(11, 127, 112, 0.18);
+    transition: background-color 0.15s ease, transform 0.12s ease;
+  }
+
+  .tf-submit:active:not(:disabled) {
+    transform: scale(0.985);
+    background: var(--teal-ink);
+  }
+
+  .tf-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+  }
+
+  .tf-error {
+    display: none;
+    margin-top: 4px;
+    font-size: 13px;
+    color: #DC2626;
+    line-height: 1.5;
+  }
+
+  .tf-error a {
+    color: var(--teal-ink);
+    font-weight: 700;
+  }
+
+  .tf-thanks {
+    display: none;
+    padding: 18px 16px;
+    border-radius: 16px;
+    background: var(--teal-soft);
+    color: var(--teal-ink);
+    text-align: center;
+  }
+
+  .tf-thanks-buddies {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .tf-thanks-buddies img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+  }
+
+  .tf-thanks strong {
+    display: block;
+    font-size: 16.5px;
+    margin-bottom: 6px;
+  }
+
+  .tf-thanks p {
+    margin: 0 0 10px;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--ink-2);
+  }
+
+  .tf-again {
+    background: none;
+    border: none;
+    padding: 4px 8px;
+    color: var(--teal-ink);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .tf-divider {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 20px 0 18px;
+  }
+
   footer {
     text-align: center;
     color: var(--muted);
@@ -327,7 +465,7 @@
 
     <div id="ios-notice" class="notice" role="region" aria-label="아이폰 안내">
       <strong>아이폰(iOS)으로 접속하셨어요</strong>
-      위 안드로이드 파일 대신, 아래 <a href="#iphone-guide" style="color:inherit;font-weight:700;">iPhone (TestFlight) 설치 안내</a>를 따라 설치해 주세요.
+      아래 <a href="#iphone-guide" style="color:inherit;font-weight:700;">iPhone (TestFlight) 초대 신청</a>에서 이메일을 남겨 주세요.
     </div>
 
     <a id="dl-btn" class="cta-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
@@ -367,7 +505,35 @@
   </section>
 
   <section id="iphone-guide" class="card guide">
-    <h2>iPhone (TestFlight) 설치 안내</h2>
+    <h2>iPhone (TestFlight) 초대 신청</h2>
+    <p class="tf-lead">Apple ID 이메일을 입력해 주시면 TestFlight 초대 메일을 보내드릴게요.</p>
+
+    <form id="tf-form" class="tf-form" novalidate>
+      <div class="tf-field">
+        <label class="tf-label" for="tf-name">이름 또는 닉네임 (선택)</label>
+        <input id="tf-name" class="tf-input" type="text" maxlength="40" placeholder="예: 홍길동" autocomplete="name">
+      </div>
+      <div class="tf-field">
+        <label class="tf-label" for="tf-email">Apple ID 이메일 *</label>
+        <input id="tf-email" class="tf-input" type="email" required placeholder="example@icloud.com" autocomplete="email" inputmode="email">
+      </div>
+      <button id="tf-submit" class="tf-submit" type="submit">TestFlight 초대 신청하기</button>
+      <div id="tf-error" class="tf-error" role="alert"></div>
+    </form>
+
+    <div id="tf-thanks" class="tf-thanks" role="status">
+      <div class="tf-thanks-buddies" aria-hidden="true">
+        <img src="cura.svg" alt="">
+        <img src="tio.svg" alt="">
+      </div>
+      <strong>신청해 주셔서 진심으로 감사합니다!</strong>
+      <p>입력해 주신 <b id="tf-thanks-email"></b> 주소로 TestFlight 초대 메일을 곧 보내드릴게요. 감사 인사 메일도 함께 발송되었어요.</p>
+      <button id="tf-again" class="tf-again" type="button">다른 이메일 추가 신청</button>
+    </div>
+
+    <hr class="tf-divider">
+
+    <h2>초대받은 뒤 설치 방법</h2>
     <ol class="steps">
       <li>
         <strong>TestFlight 앱 먼저 받기</strong>
@@ -422,6 +588,95 @@
     if (dlBtn && dlStatus) {
       dlBtn.addEventListener('click', function () {
         dlStatus.style.display = 'block';
+      });
+    }
+
+    var tfForm = document.getElementById('tf-form');
+    var tfName = document.getElementById('tf-name');
+    var tfEmail = document.getElementById('tf-email');
+    var tfSubmit = document.getElementById('tf-submit');
+    var tfError = document.getElementById('tf-error');
+    var tfThanks = document.getElementById('tf-thanks');
+    var tfThanksEmail = document.getElementById('tf-thanks-email');
+    var tfAgain = document.getElementById('tf-again');
+
+    function showTfError(html) {
+      if (!tfError) return;
+      tfError.innerHTML = html;
+      tfError.style.display = 'block';
+    }
+
+    if (tfAgain && tfForm && tfThanks) {
+      tfAgain.addEventListener('click', function () {
+        tfThanks.style.display = 'none';
+        tfForm.style.display = 'flex';
+        if (tfEmail) tfEmail.value = '';
+        if (tfName) tfName.value = '';
+        if (tfError) tfError.style.display = 'none';
+      });
+    }
+
+    if (tfForm) {
+      tfForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (tfError) tfError.style.display = 'none';
+
+        var name = tfName ? tfName.value.trim() : '';
+        var email = tfEmail ? tfEmail.value.trim() : '';
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          showTfError('올바른 이메일 주소를 입력해 주세요.');
+          if (tfEmail) tfEmail.focus();
+          return;
+        }
+
+        if (tfSubmit) {
+          tfSubmit.disabled = true;
+          tfSubmit.textContent = '전송 중...';
+        }
+
+        var fallbackHref = 'mailto:joy@dnabankgroup.com?subject=' +
+          encodeURIComponent('[CURATIO] iPhone TestFlight 초대 신청') +
+          '&body=' +
+          encodeURIComponent('이름: ' + (name || '미입력') + '\nApple ID 이메일: ' + email + '\n\nTestFlight 초대 메일 부탁드립니다.');
+
+        fetch('https://formsubmit.co/ajax/joy@dnabankgroup.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            '이름': name || '미입력',
+            email: email,
+            '기기': 'iPhone (TestFlight)',
+            _subject: '[CURATIO] iPhone TestFlight 초대 신청',
+            _template: 'table',
+            _captcha: 'false',
+            _autoresponse: '안녕하세요! CURATIO(큐라시오) 체험판에 관심 가져주시고 신청해 주셔서 진심으로 감사합니다. 입력해 주신 이메일로 곧 TestFlight 초대 메일을 보내드릴게요. 조금만 기다려 주세요! — CURATIO 팀 드림'
+          })
+        })
+          .then(function (res) {
+            return res.json().then(function (data) {
+              return { ok: res.ok, data: data };
+            });
+          })
+          .then(function (result) {
+            if (!result.ok || !(result.data && (result.data.success === true || result.data.success === 'true'))) {
+              throw new Error('submit_failed');
+            }
+            tfForm.style.display = 'none';
+            if (tfThanksEmail) tfThanksEmail.textContent = email;
+            if (tfThanks) tfThanks.style.display = 'block';
+          })
+          .catch(function () {
+            showTfError('잠시 전송에 실패했어요. 다시 눌러 주시거나 <a href="' + fallbackHref + '">이메일 앱으로 바로 보내기</a>를 이용해 주세요.');
+          })
+          .finally(function () {
+            if (tfSubmit) {
+              tfSubmit.disabled = false;
+              tfSubmit.textContent = 'TestFlight 초대 신청하기';
+            }
+          });
       });
     }
   })();
