@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CURATIO 안드로이드 앱 설치</title>
+<meta name="description" content="내 하루를 챙기는 메이트, 큐라시오 — 안드로이드 체험판 바로 다운로드">
+<meta name="theme-color" content="#0B7F70">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CURATIO 안드로이드 앱 설치">
+<meta property="og:description" content="내 하루를 챙기는 메이트, 큐라시오 — 안드로이드 체험판 바로 다운로드">
+<meta property="og:image" content="https://joydnabank.github.io/curatio-download/icon.png">
+<meta property="og:url" content="https://joydnabank.github.io/curatio-download/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root {
+    --teal: #0B7F70;
+    --teal-ink: #0A6B5E;
+    --teal-soft: #E0F6F1;
+    --bg: #F8FAFB;
+    --card: #FFFFFF;
+    --ink: #191F28;
+    --ink-2: #333D4B;
+    --muted: #6B7684;
+    --line: #E5E8EB;
+    --warn-bg: #FFF7ED;
+    --warn-line: #FED7AA;
+    --warn-ink: #9A3412;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.6;
+    word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 28px 18px 48px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 24px 20px;
+    box-shadow: 0 8px 28px rgba(25, 31, 40, 0.05);
+    margin-bottom: 16px;
+  }
+
+  .hero {
+    text-align: center;
+    padding-top: 28px;
+  }
+
+  .buddies {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto 14px;
+    height: 88px;
+  }
+
+  .buddy {
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 12px rgba(25, 31, 40, 0.09));
+    animation: floatBuddy 3.8s ease-in-out infinite;
+  }
+
+  .buddy.tio {
+    animation-delay: -1.9s;
+  }
+
+  @keyframes floatBuddy {
+    0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+    50% { transform: translateY(-5px) rotate(1.5deg); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .buddy { animation: none; }
+  }
+
+  .brand-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--teal-soft);
+    color: var(--teal-ink);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  h1 {
+    margin: 12px 0 6px;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+  }
+
+  .subtitle {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  .meta-chip {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: #F2F4F6;
+    color: var(--ink-2);
+    font-size: 12.5px;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  .notice {
+    display: none;
+    text-align: left;
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-line);
+    color: var(--warn-ink);
+    border-radius: 14px;
+    padding: 14px 15px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  .notice strong {
+    display: block;
+    font-size: 14.5px;
+    margin-bottom: 4px;
+  }
+
+  .notice-btn {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 11px 14px;
+    border: none;
+    border-radius: 10px;
+    background: var(--warn-ink);
+    color: #fff;
+    font-size: 14.5px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .notice-fallback {
+    display: block;
+    margin-top: 8px;
+    font-size: 12.5px;
+    opacity: 0.9;
+  }
+
+  .cta-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 18px;
+    border-radius: 15px;
+    background: var(--teal);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16.5px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(11, 127, 112, 0.22);
+    transition: transform 0.12s ease, background-color 0.15s ease;
+  }
+
+  .cta-btn:active {
+    transform: scale(0.985);
+    background: var(--teal-ink);
+  }
+
+  .dl-status {
+    display: none;
+    margin-top: 12px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--teal-soft);
+    color: var(--teal-ink);
+    font-size: 13.5px;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  .guide h2 {
+    margin: 0 0 14px;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    counter-reset: step;
+  }
+
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 0 0 16px 38px;
+    font-size: 14.5px;
+    color: var(--ink-2);
+  }
+
+  .steps li:last-child {
+    padding-bottom: 0;
+  }
+
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--teal-soft);
+    color: var(--teal-ink);
+    font-size: 13.5px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .steps strong {
+    display: block;
+    color: var(--ink);
+    font-size: 15px;
+    margin-bottom: 2px;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12.5px;
+    padding: 6px 8px 0;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="card hero">
+    <div class="buddies" aria-hidden="true">
+      <img class="buddy cura" src="cura.svg" alt="">
+      <img class="buddy tio" src="tio.svg" alt="">
+    </div>
+
+    <span class="brand-pill">CURATIO</span>
+    <h1>CURATIO 안드로이드 체험판</h1>
+    <p class="subtitle">내 하루를 챙기는 메이트, 큐라시오</p>
+    <div class="meta-chip">v1.0.0 (빌드 8) · 73 MB · 2026.12.16</div>
+
+    <div id="kakao-notice" class="notice" role="region" aria-label="카카오톡 안내">
+      <strong>카카오톡 안에서는 다운로드가 막힐 수 있어요</strong>
+      아래 버튼을 눌러 크롬 등 외부 브라우저로 연 뒤 다운로드해 주세요.
+      <button id="open-external" class="notice-btn" type="button">외부 브라우저(크롬)로 열기</button>
+      <span class="notice-fallback">안 열리면 오른쪽 아래 <b>⋮</b> → <b>다른 브라우저로 열기</b>를 눌러 주세요.</span>
+    </div>
+
+    <div id="ios-notice" class="notice" role="region" aria-label="아이폰 안내">
+      <strong>아이폰(iOS)에서는 이 파일을 설치할 수 없어요</strong>
+      이 페이지는 갤럭시 등 안드로이드 폰 전용입니다. 아이폰은 안내받으신 TestFlight 링크로 설치해 주세요.
+    </div>
+
+    <a id="dl-btn" class="cta-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      <span>안드로이드 앱 다운로드 (73 MB)</span>
+    </a>
+
+    <div id="dl-status" class="dl-status" role="status">
+      다운로드를 시작했어요! 완료되면 화면 위 알림바에서 <b>CURATIO_android.apk</b>를 눌러 설치해 주세요.
+    </div>
+  </section>
+
+  <section class="card guide">
+    <h2>설치 방법 (1분)</h2>
+    <ol class="steps">
+      <li>
+        <strong>다운로드 누르기</strong>
+        “유해할 수 있는 파일” 안내가 뜨면 플레이스토어 정식 출시 전 체험판이라 나오는 기본 메시지이니 <b>무시하고 다운로드</b>를 눌러 주세요.
+      </li>
+      <li>
+        <strong>파일 열기</strong>
+        완료 알림을 누르거나 <b>내 파일 → 다운로드</b> 폴더에서 <b>CURATIO_android.apk</b>를 눌러 주세요.
+      </li>
+      <li>
+        <strong>설치 허용 후 실행</strong>
+        “출처를 알 수 없는 앱” 안내가 나오면 <b>설정 → 이 출처 허용</b>을 켠 뒤 <b>설치</b>를 눌러 주세요. (Play 프로텍트 확인 창이 뜨면 <b>무시하고 설치</b> 선택)
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    CURATIO는 진단·처방을 대신하지 않는 일상 기록 메이트입니다.
+  </footer>
+</main>
+
+<script>
+  (function () {
+    var ua = navigator.userAgent || '';
+    if (/KAKAOTALK/i.test(ua)) {
+      document.getElementById('kakao-notice').style.display = 'block';
+    } else if (/iPhone|iPad|iPod/i.test(ua)) {
+      document.getElementById('ios-notice').style.display = 'block';
+    }
+
+    var openBtn = document.getElementById('open-external');
+    if (openBtn) {
+      openBtn.addEventListener('click', function () {
+        location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href);
+      });
+    }
+
+    var dlBtn = document.getElementById('dl-btn');
+    var dlStatus = document.getElementById('dl-status');
+    if (dlBtn && dlStatus) {
+      dlBtn.addEventListener('click', function () {
+        dlStatus.style.display = 'block';
+      });
+    }
+  })();
+</script>
+</body>
+</html>
