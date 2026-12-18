@@ -434,6 +434,49 @@
     margin: 20px 0 18px;
   }
 
+  .qr-card {
+    text-align: center;
+  }
+
+  .qr-card h2 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .qr-lead {
+    margin: 0 0 16px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .qr-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    border-radius: 18px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    box-shadow: 0 6px 20px rgba(25, 31, 40, 0.06);
+  }
+
+  .qr-img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    image-rendering: pixelated;
+  }
+
+  .qr-url {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 12.5px;
+    font-weight: 500;
+    word-break: break-all;
+  }
+
   footer {
     text-align: center;
     color: var(--muted);
@@ -480,6 +523,15 @@
     <div id="dl-status" class="dl-status" role="status">
       다운로드를 시작했어요! 완료되면 화면 위 알림바에서 <b>CURATIO_android.apk</b>를 눌러 설치해 주세요.
     </div>
+  </section>
+
+  <section id="qr-card" class="card qr-card" aria-label="QR 코드로 열기">
+    <h2>휴대폰으로 바로 열기</h2>
+    <p class="qr-lead">PC에서 보고 계시거나 주변 분께 공유할 때 카메라로 QR 코드를 스캔해 주세요.</p>
+    <div class="qr-box">
+      <img class="qr-img" src="qr.png" width="180" height="180" alt="CURATIO 체험판 설치 안내 페이지 QR 코드">
+    </div>
+    <p class="qr-url">joydnabank.github.io/curatio-download</p>
   </section>
 
   <section class="card guide">
