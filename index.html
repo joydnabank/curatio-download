@@ -342,8 +342,17 @@
   /* ==================== HEADER & 2-ROW COMPACT SELECTOR ==================== */
   .page-head {
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .page-head-copy {
+    display: flex;
     flex-direction: column;
     gap: 4px;
+    min-width: 0;
+    flex: 1;
   }
 
   .page-head h1 {
@@ -358,6 +367,43 @@
     margin: 0;
     font-size: 14px;
     color: var(--muted-foreground);
+  }
+
+  .mini-page-qr {
+    appearance: none;
+    flex-shrink: 0;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 8px;
+    border: none;
+    border-radius: var(--radius);
+    background: var(--background);
+    box-shadow: var(--shadow-sm);
+    color: var(--muted-foreground);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+  }
+
+  .mini-page-qr:hover {
+    background: var(--secondary);
+  }
+
+  .mini-page-qr:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  .mini-page-qr img {
+    display: block;
+    width: 56px;
+    height: 56px;
+    image-rendering: pixelated;
   }
 
   .selector-box {
@@ -880,6 +926,11 @@
       font-size: 20px;
     }
 
+    .mini-page-qr img {
+      width: 50px;
+      height: 50px;
+    }
+
     .selector-box {
       grid-template-columns: 1fr;
       gap: 8px;
@@ -941,22 +992,6 @@
       <span class="nav-brand-name">CURATIO</span>
     </a>
     <div class="nav-actions">
-      <button id="open-page-qr" type="button" class="btn btn-secondary btn-sm">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect width="5" height="5" x="3" y="3" rx="1"/>
-          <rect width="5" height="5" x="16" y="3" rx="1"/>
-          <rect width="5" height="5" x="3" y="16" rx="1"/>
-          <path d="M21 16h-3a2 2 0 0 0-2 2v3"/>
-          <path d="M21 21v.01"/>
-          <path d="M12 7v3a2 2 0 0 1-2 2H7"/>
-          <path d="M3 12h.01"/>
-          <path d="M12 3h.01"/>
-          <path d="M16 12h1"/>
-          <path d="M21 12v.01"/>
-          <path d="M12 21v-1"/>
-        </svg>
-        <span>설치 설명 QR</span>
-      </button>
       <a class="btn btn-secondary btn-sm" href="qr.html">전체 QR</a>
     </div>
   </div>
@@ -980,10 +1015,16 @@
     </div>
   </section>
 
-  <!-- ==================== 1. 타이틀 + 버전 · 휴대폰 선택 ==================== -->
+  <!-- ==================== 1. 타이틀 + 미니 설명 QR + 버전 · 휴대폰 선택 ==================== -->
   <header class="page-head">
-    <h1>CURATIO 앱 설치</h1>
-    <p>버전과 내 휴대폰을 고르면 설치 방법이 바로 나와요.</p>
+    <div class="page-head-copy">
+      <h1>CURATIO 앱 설치</h1>
+      <p>버전과 내 휴대폰을 고르면 설치 방법이 바로 나와요.</p>
+    </div>
+    <button id="open-page-qr" type="button" class="mini-page-qr" aria-label="큐라시오 설치 설명 QR 크게 보기">
+      <img src="qr.png" width="56" height="56" alt="큐라시오 설치 설명 페이지 QR 코드">
+      <span>설치 설명 QR</span>
+    </button>
   </header>
 
   <section class="selector-box" aria-label="버전 및 휴대폰 선택">
