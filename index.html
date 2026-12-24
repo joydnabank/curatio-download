@@ -406,29 +406,67 @@
     image-rendering: pixelated;
   }
 
-  .selector-box {
+  /* ==================== VERSION UNDERLINE TABS & VERTICAL OS SWITCH ==================== */
+  .ver-tabs {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    border-bottom: 1px solid var(--border);
   }
 
-  .selector-group {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    min-width: 0;
-  }
-
-  .selector-label {
-    font-size: 12.5px;
-    font-weight: 600;
+  .ver-tab {
+    appearance: none;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 10px 12px;
+    border: none;
+    background: transparent;
     color: var(--muted-foreground);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color 0.15s ease;
+  }
+
+  .ver-tab:hover {
+    color: var(--foreground);
+  }
+
+  .ver-tab[aria-selected="true"] {
+    color: var(--foreground);
+  }
+
+  .ver-tab[aria-selected="true"]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2.5px;
+    background: var(--primary);
+    border-radius: 2px 2px 0 0;
+  }
+
+  .ver-tab:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: -2px;
+  }
+
+  .os-bar-wrap {
+    padding: 14px 22px;
+    border-bottom: 1px solid var(--border);
+    background: var(--background);
   }
 
   .seg-list {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 4px;
+    gap: 6px;
     padding: 4px;
     border-radius: var(--radius);
     background: var(--muted);
@@ -439,25 +477,25 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: 7px;
     min-height: 44px;
-    padding: 6px 8px;
+    padding: 6px 10px;
     border: none;
     border-radius: 7px;
     background: transparent;
     color: var(--muted-foreground);
     font-family: inherit;
-    font-size: 14px;
+    font-size: 14.5px;
     font-weight: 600;
     cursor: pointer;
     min-width: 0;
     white-space: nowrap;
-    transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    transition: background-color 0.15s ease, color 0.15s ease;
   }
 
   .seg-btn svg {
-    width: 15px;
-    height: 15px;
+    width: 16px;
+    height: 16px;
     flex-shrink: 0;
   }
 
@@ -465,22 +503,14 @@
     color: var(--foreground);
   }
 
-  .seg-btn[aria-selected="true"],
-  .seg-btn[aria-pressed="true"] {
-    background: var(--background);
-    color: var(--foreground);
-    box-shadow: var(--shadow-sm);
-  }
-
   .seg-btn.os-active[aria-pressed="true"] {
     background: var(--dark);
     color: #FFFFFF;
-    box-shadow: none;
   }
 
   .tab-thumb {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
     border-radius: 5px;
     object-fit: cover;
     flex-shrink: 0;
@@ -621,12 +651,6 @@
   .cta-stack {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-  }
-
-  .sub-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
     gap: 8px;
   }
 
@@ -931,9 +955,8 @@
       height: 50px;
     }
 
-    .selector-box {
-      grid-template-columns: 1fr;
-      gap: 8px;
+    .os-bar-wrap {
+      padding: 12px 16px;
     }
 
     .card-split {
@@ -954,8 +977,7 @@
       padding: 16px;
     }
 
-    .form-row-2,
-    .sub-actions {
+    .form-row-2 {
       grid-template-columns: 1fr;
     }
   }
@@ -1027,24 +1049,22 @@
     </button>
   </header>
 
-  <section class="selector-box" aria-label="버전 및 휴대폰 선택">
-    <div class="selector-group">
-      <span class="selector-label">1. 버전 선택</span>
-      <div class="seg-list" role="tablist" aria-label="CURATIO 버전">
-        <button type="button" class="seg-btn" role="tab" aria-selected="true" data-ver="joy">
-          <img class="tab-thumb buddy" src="cura.svg" alt="" aria-hidden="true">
-          <span>Joy</span>
-        </button>
-        <button type="button" class="seg-btn" role="tab" aria-selected="false" data-ver="kyle">
-          <img class="tab-thumb" src="play_icon.png" alt="" aria-hidden="true">
-          <span>Kyle</span>
-        </button>
-      </div>
-    </div>
+  <!-- ==================== 2. 버전 밑줄 탭 (세로 위계 1단계) ==================== -->
+  <div class="ver-tabs" role="tablist" aria-label="CURATIO 버전 선택">
+    <button type="button" class="ver-tab" role="tab" aria-selected="true" data-ver="joy">
+      <img class="tab-thumb buddy" src="cura.svg" alt="" aria-hidden="true">
+      <span>Joy CURATIO</span>
+    </button>
+    <button type="button" class="ver-tab" role="tab" aria-selected="false" data-ver="kyle">
+      <img class="tab-thumb" src="play_icon.png" alt="" aria-hidden="true">
+      <span>Kyle CURATIO</span>
+    </button>
+  </div>
 
-    <div class="selector-group">
-      <span class="selector-label">2. 내 휴대폰</span>
-      <div class="seg-list" role="group" aria-label="휴대폰 종류">
+  <!-- ==================== 3. 단일 카드 (상단 휴대폰 선택 + 선택한 1개 화면) ==================== -->
+  <section class="card" aria-live="polite">
+    <div class="os-bar-wrap">
+      <div class="seg-list" role="group" aria-label="내 휴대폰 선택">
         <button type="button" class="seg-btn os-active" aria-pressed="true" data-os="ios">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect width="18" height="18" x="3" y="3" rx="4"/>
@@ -1064,10 +1084,6 @@
         </button>
       </div>
     </div>
-  </section>
-
-  <!-- ==================== 2. 선택한 1개 카드만 표시 ==================== -->
-  <section class="card" aria-live="polite">
 
     <!-- ===== CASE 1: JOY + 아이폰 ===== -->
     <div id="view-joy-ios" class="view-panel active">
@@ -1166,19 +1182,17 @@
               <span>Google Play로 설치하기</span>
             </a>
 
-            <div class="sub-actions">
-              <a id="apk-dl-btn" class="btn btn-secondary btn-sm" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" x2="12" y1="15" y2="3"/>
-                </svg>
-                <span>초대 없이 APK 받기</span>
-              </a>
-              <button id="joy-and-signup-toggle" type="button" class="btn btn-secondary btn-sm" aria-expanded="false" aria-controls="joy-and-signup-sec">
-                <span>Play 초대 신청하기</span>
-              </button>
-            </div>
+            <a id="apk-dl-btn" class="btn btn-secondary btn-full btn-sm" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" x2="12" y1="15" y2="3"/>
+              </svg>
+              <span>초대 없이 APK 바로 받기 (93 MB)</span>
+            </a>
+            <button id="joy-and-signup-toggle" type="button" class="btn btn-ghost btn-full btn-sm" aria-expanded="false" aria-controls="joy-and-signup-sec">
+              <span>Google Play 초대 등록 신청하기</span>
+            </button>
 
             <div id="st-apk-dl" class="status-inline" role="status">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
