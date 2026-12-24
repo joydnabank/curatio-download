@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CURATIO 앱 설치 안내 (Joy · Kyle)</title>
-<meta name="description" content="초보자도 1분 만에 따라 하는 CURATIO 앱 설치 안내 — Joy · Kyle 아이폰·안드로이드 설치와 내부 테스트 신청">
+<title>CURATIO 앱 설치 안내</title>
+<meta name="description" content="버전과 휴대폰만 고르면 1분 안에 바로 설치하는 CURATIO 앱 설치 안내">
 <meta name="theme-color" content="#0B7F70">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CURATIO 앱 설치 안내 (Joy · Kyle)">
-<meta property="og:description" content="Joy · Kyle 탭에서 내 휴대폰에 맞는 쉬운 설치 순서와 내부 테스트 신청을 한눈에 확인하세요.">
+<meta property="og:title" content="CURATIO 앱 설치 안내">
+<meta property="og:description" content="Joy · Kyle 버전과 내 휴대폰을 고르면 바로 설치할 수 있어요.">
 <meta property="og:image" content="https://joydnabank.github.io/curatio-download/icon.png">
 <meta property="og:url" content="https://joydnabank.github.io/curatio-download/">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-  /* ==================== SHADCN/UI DESIGN TOKENS (Zinc + CURATIO Teal) ==================== */
+  /* ==================== SHADCN/UI TOKENS (Flat Zinc + CURATIO Teal, Pretendard) ==================== */
   :root {
     --background: #FFFFFF;
     --surface: #FAFAFA;
@@ -27,6 +27,8 @@
     --primary-border: #A7F3D0;
     --primary-ink: #065F52;
     --primary-foreground: #FFFFFF;
+    --dark: #18181B;
+    --dark-hover: #27272A;
     --secondary: #F4F4F5;
     --secondary-hover: #E4E4E7;
     --secondary-foreground: #18181B;
@@ -39,21 +41,17 @@
     --warning-border: #FDE68A;
     --warning-ink: #92400E;
     --border: #E4E4E7;
-    --input: #878791;
+    --input: #A1A1AA;
     --ring: #0B7F70;
     --radius-sm: 6px;
-    --radius: 8px;
-    --radius-lg: 12px;
+    --radius: 10px;
+    --radius-lg: 14px;
     --shadow-xs: 0 1px 2px 0 rgba(9, 9, 11, 0.05);
     --shadow-sm: 0 1px 3px 0 rgba(9, 9, 11, 0.08), 0 1px 2px -1px rgba(9, 9, 11, 0.06);
   }
 
   * {
     box-sizing: border-box;
-  }
-
-  html {
-    scroll-behavior: smooth;
   }
 
   html, body {
@@ -68,7 +66,7 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  /* ==================== SHADCN NAVBAR ==================== */
+  /* ==================== SLIM NAVBAR ==================== */
   .site-nav {
     position: sticky;
     top: 0;
@@ -80,7 +78,7 @@
   }
 
   .site-nav-inner {
-    max-width: 820px;
+    max-width: 680px;
     margin: 0 auto;
     padding: 10px 16px;
     display: flex;
@@ -101,7 +99,7 @@
   .nav-brand-icon {
     width: 28px;
     height: 28px;
-    border-radius: var(--radius-sm);
+    border-radius: 7px;
     border: 1px solid var(--border);
     object-fit: cover;
     flex-shrink: 0;
@@ -113,69 +111,24 @@
     letter-spacing: -0.02em;
   }
 
-  .nav-link {
-    display: inline-flex;
+  .nav-actions {
+    display: flex;
     align-items: center;
-    justify-content: center;
-    min-height: 44px;
-    padding: 6px 14px;
-    border-radius: var(--radius);
-    border: none;
-    background: var(--secondary);
-    color: var(--secondary-foreground);
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-    white-space: nowrap;
+    gap: 6px;
+    flex-shrink: 0;
   }
 
-  .nav-link:hover {
-    background: var(--secondary-hover);
-  }
-
-  /* ==================== MAIN LAYOUT ==================== */
+  /* ==================== MAIN ==================== */
   main {
-    max-width: 820px;
+    max-width: 680px;
     margin: 0 auto;
-    padding: 16px 16px 56px;
+    padding: 20px 16px 48px;
     display: flex;
     flex-direction: column;
     gap: 14px;
   }
 
-  /* ==================== SHADCN BADGE ==================== */
-  .badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 2px 10px;
-    border-radius: 9999px;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.5;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-
-  .badge-primary {
-    background: var(--primary-soft);
-    color: var(--primary-ink);
-    border: 1px solid var(--primary-border);
-  }
-
-  .badge-secondary {
-    background: var(--secondary);
-    color: var(--secondary-foreground);
-    border: 1px solid var(--border);
-  }
-
-  .badge-warning {
-    background: var(--warning-bg);
-    color: var(--warning-ink);
-    border: 1px solid var(--warning-border);
-  }
-
-  /* ==================== SHADCN BUTTON (테두리 없음) ==================== */
+  /* ==================== BUTTONS (테두리 없음 · 단색) ==================== */
   .btn {
     appearance: none;
     display: inline-flex;
@@ -186,7 +139,7 @@
     padding: 10px 16px;
     border-radius: var(--radius);
     font-family: inherit;
-    font-size: 14.5px;
+    font-size: 15px;
     font-weight: 600;
     line-height: 1.3;
     text-decoration: none;
@@ -197,8 +150,8 @@
   }
 
   .btn svg {
-    width: 16px;
-    height: 16px;
+    width: 17px;
+    height: 17px;
     flex-shrink: 0;
   }
 
@@ -213,6 +166,11 @@
     gap: 6px;
   }
 
+  .btn-sm svg {
+    width: 15px;
+    height: 15px;
+  }
+
   .btn-primary {
     background: var(--primary);
     color: var(--primary-foreground);
@@ -222,21 +180,21 @@
     background: var(--primary-hover);
   }
 
+  .btn-dark {
+    background: var(--dark);
+    color: #FFFFFF;
+  }
+
+  .btn-dark:hover {
+    background: var(--dark-hover);
+  }
+
   .btn-secondary {
     background: var(--secondary);
     color: var(--secondary-foreground);
   }
 
   .btn-secondary:hover {
-    background: var(--secondary-hover);
-  }
-
-  .btn-outline {
-    background: var(--secondary);
-    color: var(--secondary-foreground);
-  }
-
-  .btn-outline:hover {
     background: var(--secondary-hover);
   }
 
@@ -261,94 +219,47 @@
   }
 
   .btn:focus-visible,
-  .nav-link:focus-visible,
-  .tabs-trigger:focus-visible,
-  .toggle-item:focus-visible,
+  .seg-btn:focus-visible,
   .input:focus-visible,
-  .accordion-trigger:focus-visible {
+  .faq-trigger:focus-visible {
     outline: 2px solid var(--ring);
     outline-offset: 2px;
   }
 
-  /* ==================== SHADCN CARD ==================== */
-  .card {
-    background: var(--card);
-    color: var(--foreground);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-xs);
-    overflow: hidden;
-  }
-
-  .card-header {
-    padding: 18px 20px 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .card-header-row {
-    display: flex;
+  /* ==================== BADGE ==================== */
+  .badge {
+    display: inline-flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-
-  .card-title {
-    margin: 0;
-    font-size: 16.5px;
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
     font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1.35;
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-  }
-
-  .os-icon-box {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 30px;
-    height: 30px;
-    border-radius: var(--radius);
-    background: var(--secondary);
-    color: var(--foreground);
+    line-height: 1.4;
+    white-space: nowrap;
     flex-shrink: 0;
   }
 
-  .os-icon-box svg {
-    width: 17px;
-    height: 17px;
+  .badge-primary {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
   }
 
-  .card-description {
-    margin: 0;
-    font-size: 13.5px;
-    color: var(--muted-foreground);
-    line-height: 1.5;
+  .badge-secondary {
+    background: var(--secondary);
+    color: var(--secondary-foreground);
   }
 
-  .card-content {
-    padding: 0 20px 18px;
+  .badge-warning {
+    background: var(--warning-bg);
+    color: var(--warning-ink);
   }
 
-  .card-footer {
-    padding: 14px 20px 18px;
-    border-top: 1px solid var(--border);
-    background: #FCFCFD;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  /* ==================== SHADCN ALERT ==================== */
+  /* ==================== ALERT ==================== */
   .alert {
     display: flex;
     align-items: flex-start;
-    gap: 11px;
-    padding: 13px 15px;
+    gap: 10px;
+    padding: 12px 14px;
     border-radius: var(--radius);
     border: 1px solid var(--border);
     background: var(--background);
@@ -428,242 +339,226 @@
     font-size: 12.5px;
   }
 
-  /* ==================== 1. UNIFIED TOP CARD: OPEN SIGNUP FORM + SITE QR ==================== */
-  .top-signup-card {
-    border-color: var(--primary-border);
-    background: var(--background);
-  }
-
-  .top-signup-split {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 208px;
-  }
-
-  .top-signup-form-col {
-    padding: 18px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    min-width: 0;
-  }
-
-  .top-signup-head {
+  /* ==================== HEADER & 2-ROW COMPACT SELECTOR ==================== */
+  .page-head {
     display: flex;
     flex-direction: column;
     gap: 4px;
   }
 
-  .top-signup-head-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-
-  .top-signup-title {
+  .page-head h1 {
     margin: 0;
-    font-size: 18px;
+    font-size: 22px;
     font-weight: 700;
     letter-spacing: -0.025em;
-    color: var(--foreground);
     line-height: 1.3;
   }
 
-  .top-signup-sub {
+  .page-head p {
     margin: 0;
-    font-size: 13.5px;
+    font-size: 14px;
     color: var(--muted-foreground);
-    line-height: 1.45;
   }
 
-  .top-signup-qr-col {
-    padding: 18px 16px;
-    border-left: 1px solid var(--border);
-    background: var(--surface);
+  .selector-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .selector-group {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    gap: 8px;
+    gap: 6px;
+    min-width: 0;
   }
 
-  .top-signup-qr-box {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 10px;
-    border-radius: var(--radius);
-    background: var(--background);
-    border: 1px solid var(--border);
-    box-shadow: var(--shadow-xs);
-  }
-
-  .top-signup-qr-box img {
-    display: block;
-    width: 132px;
-    height: 132px;
-    image-rendering: pixelated;
-  }
-
-  .top-signup-qr-title {
-    margin: 2px 0 0;
-    font-size: 13.5px;
-    font-weight: 600;
-    color: var(--foreground);
-    line-height: 1.3;
-  }
-
-  .top-signup-qr-desc {
-    margin: 0;
+  .selector-label {
     font-size: 12.5px;
+    font-weight: 600;
     color: var(--muted-foreground);
-    line-height: 1.45;
   }
 
-  /* ==================== 3. SHADCN TABS (JOY / KYLE) ==================== */
-  .tabs-wrap {
-    position: sticky;
-    top: 65px;
-    z-index: 20;
-    background: var(--surface);
-    padding: 2px 0;
-  }
-
-  .tabs-list {
+  .seg-list {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 4px;
     padding: 4px;
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius);
     background: var(--muted);
-    border: 1px solid var(--border);
   }
 
-  .tabs-trigger {
+  .seg-btn {
     appearance: none;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
-    min-height: 50px;
-    padding: 8px 12px;
+    gap: 6px;
+    min-height: 44px;
+    padding: 6px 8px;
     border: none;
-    border-radius: var(--radius);
+    border-radius: 7px;
     background: transparent;
     color: var(--muted-foreground);
     font-family: inherit;
-    font-size: 14.5px;
+    font-size: 14px;
     font-weight: 600;
     cursor: pointer;
     min-width: 0;
+    white-space: nowrap;
     transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
   }
 
-  .tabs-trigger:hover {
+  .seg-btn svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+  }
+
+  .seg-btn:hover {
     color: var(--foreground);
   }
 
-  .tabs-trigger[aria-selected="true"] {
+  .seg-btn[aria-selected="true"],
+  .seg-btn[aria-pressed="true"] {
     background: var(--background);
     color: var(--foreground);
     box-shadow: var(--shadow-sm);
   }
 
-  .tab-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 9999px;
-    background: transparent;
-    flex-shrink: 0;
-  }
-
-  .tabs-trigger[aria-selected="true"] .tab-dot {
-    background: var(--primary);
+  .seg-btn.os-active[aria-pressed="true"] {
+    background: var(--dark);
+    color: #FFFFFF;
+    box-shadow: none;
   }
 
   .tab-thumb {
-    width: 24px;
-    height: 24px;
-    border-radius: 6px;
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
     object-fit: cover;
     flex-shrink: 0;
     background: #FFFFFF;
-    border: 1px solid var(--border);
   }
 
   .tab-thumb.buddy {
     object-fit: contain;
-    padding: 2px;
+    padding: 1px;
   }
 
-  .tab-guide-strip {
-    margin-bottom: 12px;
-    padding: 10px 14px;
-    border-radius: var(--radius);
-    background: var(--background);
+  /* ==================== SINGLE MAIN ACTION CARD ==================== */
+  .card {
+    background: var(--card);
     border: 1px solid var(--border);
-    font-size: 13.5px;
-    color: var(--secondary-foreground);
-    line-height: 1.5;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xs);
+    overflow: hidden;
   }
 
-  .tabs-content {
+  .view-panel {
     display: none;
   }
 
-  .tabs-content.active {
+  .view-panel.active {
     display: block;
   }
 
-  /* ==================== 4. OS CARDS (iPhone & Android) ==================== */
-  .os-grid {
+  .card-split {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
+    grid-template-columns: minmax(0, 1fr) 196px;
   }
 
-  .os-card {
+  .card-main {
+    padding: 22px;
     display: flex;
     flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+
+  .card-main-full {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card-head {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .card-head-row {
+    display: flex;
+    align-items: center;
     justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
   }
 
-  .os-card-main {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+  .card-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.35;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
   }
 
-  /* Easy step box INSIDE each card */
-  .mini-steps {
+  .os-icon-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--secondary);
+    color: var(--foreground);
+    flex-shrink: 0;
+  }
+
+  .os-icon-box svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .card-sub {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted-foreground);
+    line-height: 1.5;
+  }
+
+  /* Simple 2-step checklist */
+  .steps {
     list-style: none;
-    margin: 0 0 14px;
-    padding: 12px 13px;
+    margin: 0;
+    padding: 13px 14px;
     border-radius: var(--radius);
     background: var(--surface);
-    border: 1px solid var(--border);
     counter-reset: step;
     display: flex;
     flex-direction: column;
     gap: 8px;
   }
 
-  .mini-steps li {
+  .steps li {
     counter-increment: step;
     position: relative;
     padding-left: 26px;
-    font-size: 13.5px;
+    font-size: 14px;
     color: var(--secondary-foreground);
     line-height: 1.5;
   }
 
-  .mini-steps li::before {
+  .steps li::before {
     content: counter(step);
     position: absolute;
     left: 0;
-    top: 1px;
+    top: 2px;
     width: 19px;
     height: 19px;
     border-radius: 9999px;
@@ -677,44 +572,15 @@
     justify-content: center;
   }
 
-  .qr-stage {
+  .cta-stack {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 12px;
-    margin-bottom: 14px;
-    border-radius: var(--radius);
-    background: var(--surface);
-    border: 1px solid var(--border);
+    gap: 8px;
   }
 
-  .qr-frame {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 8px;
-    border-radius: var(--radius);
-    background: #FFFFFF;
-    border: 1px solid var(--border);
-  }
-
-  .qr-img {
-    display: block;
-    width: 144px;
-    height: 144px;
-    image-rendering: pixelated;
-  }
-
-  .qr-caption {
-    margin: 8px 0 0;
-    font-size: 12.5px;
-    color: var(--muted-foreground);
-  }
-
-  .action-stack {
-    display: flex;
-    flex-direction: column;
+  .sub-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 8px;
   }
 
@@ -722,10 +588,9 @@
     display: none;
     align-items: center;
     gap: 7px;
-    padding: 9px 12px;
+    padding: 10px 12px;
     border-radius: var(--radius);
     background: var(--primary-soft);
-    border: 1px solid var(--primary-border);
     color: var(--primary-ink);
     font-size: 13px;
     font-weight: 500;
@@ -742,23 +607,97 @@
     flex-shrink: 0;
   }
 
-  .footer-note {
-    margin: 0;
-    font-size: 13px;
-    color: var(--muted-foreground);
-    line-height: 1.5;
+  /* PC-only right QR column */
+  .card-qr-col {
+    padding: 20px 16px;
+    border-left: 1px solid var(--border);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
   }
 
-  /* ==================== SHADCN FORM (TOP + KYLE INLINE) ==================== */
-  .form {
+  .qr-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: var(--radius);
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+  }
+
+  .qr-box img {
+    display: block;
+    width: 136px;
+    height: 136px;
+    image-rendering: pixelated;
+  }
+
+  .qr-title {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--foreground);
+  }
+
+  .qr-desc {
+    margin: 2px 0 0;
+    font-size: 12px;
+    color: var(--muted-foreground);
+    line-height: 1.45;
+  }
+
+  /* Divider section inside card (for inline signup) */
+  .card-sub-section {
+    padding: 18px 22px 20px;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
     display: flex;
     flex-direction: column;
     gap: 12px;
   }
 
-  .form-grid-2 {
+  .card-sub-section.collapsible {
+    display: none;
+  }
+
+  .card-sub-section.collapsible.open {
+    display: flex;
+  }
+
+  .sub-sec-head {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .sub-sec-title {
+    margin: 0;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--foreground);
+  }
+
+  .sub-sec-desc {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted-foreground);
+  }
+
+  /* ==================== FORM ==================== */
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .form-row-2 {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1.35fr;
     gap: 10px;
   }
 
@@ -770,10 +709,9 @@
   }
 
   .form-label {
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 600;
     color: var(--foreground);
-    line-height: 1.3;
   }
 
   .input {
@@ -786,8 +724,6 @@
     color: var(--foreground);
     font-family: inherit;
     font-size: 14.5px;
-    box-shadow: var(--shadow-xs);
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
   }
 
   .input::placeholder {
@@ -800,52 +736,10 @@
     box-shadow: 0 0 0 3px rgba(11, 127, 112, 0.16);
   }
 
-  .form-desc {
+  .form-hint {
     margin: 0;
     font-size: 12.5px;
     color: var(--muted-foreground);
-    line-height: 1.45;
-  }
-
-  .toggle-group {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
-  }
-
-  .toggle-item {
-    appearance: none;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    width: 100%;
-    min-height: 46px;
-    padding: 8px 10px;
-    border-radius: var(--radius);
-    border: none;
-    background: var(--secondary);
-    color: var(--secondary-foreground);
-    font-family: inherit;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color 0.15s ease, color 0.15s ease;
-  }
-
-  .toggle-item svg {
-    width: 15px;
-    height: 15px;
-    flex-shrink: 0;
-  }
-
-  .toggle-item:hover {
-    background: var(--secondary-hover);
-  }
-
-  .toggle-item[aria-pressed="true"] {
-    background: var(--primary);
-    color: #FFFFFF;
   }
 
   .ts-hp {
@@ -858,150 +752,178 @@
   }
 
   .done-actions {
-    margin-top: 10px;
+    margin-top: 8px;
   }
 
-  /* ==================== SHADCN ACCORDION (FAQ / TROUBLESHOOTING) ==================== */
-  .accordion-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .accordion {
+  /* ==================== COMPACT BOTTOM FAQ ==================== */
+  .faq-card {
+    background: var(--card);
     border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--background);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
   }
 
-  .accordion-trigger {
+  .faq-trigger {
     cursor: pointer;
     list-style: none;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
-    min-height: 46px;
-    padding: 10px 14px;
-    font-size: 13.5px;
+    gap: 10px;
+    min-height: 50px;
+    padding: 12px 18px;
+    font-size: 14px;
     font-weight: 600;
     color: var(--foreground);
   }
 
-  .accordion-trigger::-webkit-details-marker {
+  .faq-trigger::-webkit-details-marker {
     display: none;
   }
 
-  .accordion-chevron {
-    width: 16px;
-    height: 16px;
+  .faq-chevron {
+    width: 17px;
+    height: 17px;
     color: var(--muted-foreground);
     transition: transform 0.16s ease;
     flex-shrink: 0;
   }
 
-  .accordion[open] .accordion-chevron {
+  .faq-card[open] .faq-chevron {
     transform: rotate(180deg);
   }
 
-  .accordion-content {
-    padding: 10px 14px 14px;
+  .faq-body {
+    padding: 14px 18px 18px;
     border-top: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .faq-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .faq-item strong {
     font-size: 13.5px;
-    color: var(--secondary-foreground);
-    line-height: 1.55;
+    font-weight: 600;
+    color: var(--foreground);
   }
 
-  .accordion-content p {
+  .faq-item p {
     margin: 0;
-  }
-
-  .accordion-qr-inner {
-    text-align: center;
-  }
-
-  /* ==================== FOOTER ==================== */
-  footer {
-    border-top: 1px solid var(--border);
-    padding-top: 16px;
-    text-align: center;
+    font-size: 13px;
     color: var(--muted-foreground);
-    font-size: 12.5px;
     line-height: 1.5;
   }
 
-  @media (max-width: 680px) {
-    .os-grid,
-    .form-grid-2 {
+  /* ==================== PAGE QR DIALOG (1-click popup) ==================== */
+  dialog.qr-dialog {
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--background);
+    color: var(--foreground);
+    max-width: 340px;
+    width: calc(100% - 32px);
+    box-shadow: 0 20px 40px rgba(9, 9, 11, 0.16);
+  }
+
+  dialog.qr-dialog::backdrop {
+    background: rgba(9, 9, 11, 0.45);
+  }
+
+  .qr-dialog-inner {
+    padding: 22px 20px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .qr-dialog-inner h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .qr-dialog-inner p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--muted-foreground);
+  }
+
+  .qr-dialog-inner .qr-box img {
+    width: 180px;
+    height: 180px;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted-foreground);
+    font-size: 12.5px;
+    padding-top: 6px;
+  }
+
+  /* ==================== MOBILE (NO REDUNDANT QR · ZERO SCROLL TO CTA) ==================== */
+  @media (max-width: 640px) {
+    main {
+      padding: 14px 14px 40px;
+      gap: 12px;
+    }
+
+    .page-head h1 {
+      font-size: 20px;
+    }
+
+    .selector-box {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .card-split {
       grid-template-columns: 1fr;
     }
 
-    .top-signup-split {
-      grid-template-columns: 1fr;
+    .card-qr-col {
+      display: none;
     }
 
-    .top-signup-form-col {
-      padding: 16px;
-    }
-
-    .top-signup-qr-col {
-      border-left: none;
-      border-top: 1px solid var(--border);
-      padding: 14px 16px;
-      flex-direction: row;
-      justify-content: flex-start;
-      text-align: left;
+    .card-main,
+    .card-main-full {
+      padding: 18px 16px;
       gap: 14px;
     }
 
-    .top-signup-qr-box {
-      padding: 7px;
-      flex-shrink: 0;
+    .card-sub-section {
+      padding: 16px;
     }
 
-    .top-signup-qr-box img {
-      width: 78px;
-      height: 78px;
-    }
-
-    .card-header {
-      padding: 16px 16px 10px;
-    }
-
-    .card-content {
-      padding: 0 16px 16px;
-    }
-
-    .card-footer {
-      padding: 14px 16px 16px;
+    .form-row-2,
+    .sub-actions {
+      grid-template-columns: 1fr;
     }
   }
 
-  @media (max-width: 400px) {
+  @media (max-width: 360px) {
     .site-nav-inner {
       padding: 8px 12px;
     }
-
-    main {
-      padding: 12px 12px 44px;
+    .seg-btn {
+      font-size: 13px;
+      padding: 6px 6px;
     }
-
-    .tabs-trigger {
-      font-size: 13.5px;
-      padding: 8px 8px;
-      gap: 6px;
-    }
-
-    .tab-thumb {
-      width: 20px;
-      height: 20px;
+    .nav-actions .btn-sm {
+      padding: 6px 10px;
+      font-size: 12.5px;
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
     * {
       transition: none !important;
       animation: none !important;
@@ -1011,15 +933,32 @@
 </head>
 <body>
 
-<!-- ==================== TOP NAVBAR ==================== -->
+<!-- ==================== SLIM TOP BAR ==================== -->
 <nav class="site-nav" aria-label="상단 메뉴">
   <div class="site-nav-inner">
     <a class="nav-brand" href="#top">
       <img class="nav-brand-icon" src="icon.png" width="28" height="28" alt="">
       <span class="nav-brand-name">CURATIO</span>
-      <span class="badge badge-secondary">설치 안내</span>
     </a>
-    <a class="nav-link" href="qr.html">QR 모아보기</a>
+    <div class="nav-actions">
+      <button id="open-page-qr" type="button" class="btn btn-secondary btn-sm">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="5" height="5" x="3" y="3" rx="1"/>
+          <rect width="5" height="5" x="16" y="3" rx="1"/>
+          <rect width="5" height="5" x="3" y="16" rx="1"/>
+          <path d="M21 16h-3a2 2 0 0 0-2 2v3"/>
+          <path d="M21 21v.01"/>
+          <path d="M12 7v3a2 2 0 0 1-2 2H7"/>
+          <path d="M3 12h.01"/>
+          <path d="M12 3h.01"/>
+          <path d="M16 12h1"/>
+          <path d="M21 12v.01"/>
+          <path d="M12 21v-1"/>
+        </svg>
+        <span>설치 설명 QR</span>
+      </button>
+      <a class="btn btn-secondary btn-sm" href="qr.html">전체 QR</a>
+    </div>
   </div>
 </nav>
 
@@ -1035,129 +974,66 @@
       <strong class="alert-title">카카오톡 안에서는 설치가 막힐 수 있어요</strong>
       <p class="alert-desc">아래 버튼을 눌러 크롬·사파리로 연 뒤 진행하시면 바로 설치됩니다.</p>
       <div class="kakao-actions">
-        <button id="open-external-btn" class="btn btn-warning btn-full" type="button">크롬 · 사파리로 바로 열기</button>
+        <button id="open-external-btn" class="btn btn-warning btn-full btn-sm" type="button">크롬 · 사파리로 바로 열기</button>
         <span class="kakao-fallback">안 열리면 오른쪽 아래 <b>⋮</b> → <b>다른 브라우저로 열기</b>를 눌러 주세요.</span>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 1. 상단 통합 카드: 펼쳐진 내부 테스트 계정 신청 + 큐라시오 설치 설명 QR ==================== -->
-  <header id="top-signup-card" class="card top-signup-card" aria-label="내부 테스트 계정 신청 및 큐라시오 설치 설명 QR">
-    <div class="top-signup-split">
-      <div class="top-signup-form-col">
-        <div class="top-signup-head">
-          <div class="top-signup-head-row">
-            <h1 class="top-signup-title">내부 테스트 계정 신청</h1>
-            <span class="badge badge-primary">처음이신 분</span>
-          </div>
-          <p class="top-signup-sub">Google Play · Kyle 아이폰은 이메일을 먼저 등록해야 설치할 수 있어요.</p>
-        </div>
-
-        <form id="top-signup-form" class="form" novalidate>
-          <div class="form-grid-2">
-            <div class="form-item">
-              <label class="form-label" for="top-name">이름</label>
-              <input id="top-name" class="input" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 홍길동" required>
-            </div>
-            <div class="form-item">
-              <span class="form-label">휴대폰 선택</span>
-              <div class="toggle-group" role="group" aria-label="휴대폰 종류 선택">
-                <button type="button" class="toggle-item" data-top-os="android" aria-pressed="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
-                    <path d="M6.4 4.3 15 14.3"/>
-                    <path d="M6.4 19.7 15 9.7"/>
-                  </svg>
-                  <span>안드로이드</span>
-                </button>
-                <button type="button" class="toggle-item" data-top-os="ios" aria-pressed="false">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect width="18" height="18" x="3" y="3" rx="4"/>
-                    <path d="M12 7.5 8.5 16"/>
-                    <path d="M12 7.5 15.5 16"/>
-                    <path d="M7.5 13.8h9"/>
-                  </svg>
-                  <span>아이폰</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div class="form-item">
-            <label class="form-label" for="top-email">이메일</label>
-            <input id="top-email" class="input" name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" placeholder="예: name@gmail.com" required>
-            <p id="top-email-hint" class="form-desc">안드로이드는 Play 스토어에 로그인된 Gmail 주소를 적어 주세요.</p>
-          </div>
-
-          <input id="top-website" class="ts-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-          <div id="top-error" class="alert alert-destructive" role="alert">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"/>
-              <line x1="12" x2="12" y1="8" y2="12"/>
-              <line x1="12" x2="12.01" y1="16" y2="16"/>
-            </svg>
-            <div class="alert-body"><p id="top-error-text" class="alert-desc"></p></div>
-          </div>
-
-          <button id="top-submit" class="btn btn-primary btn-full" type="submit">내부 테스트 계정 신청 보내기</button>
-        </form>
-
-        <div id="top-done" class="alert alert-success" role="status" aria-live="polite">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-            <path d="m9 11 3 3L22 4"/>
-          </svg>
-          <div class="alert-body">
-            <strong class="alert-title">신청이 접수되었어요!</strong>
-            <p id="top-done-msg" class="alert-desc">담당자에게 바로 전달되었습니다. 등록 후 안내해 드릴게요.</p>
-            <div class="done-actions">
-              <button id="top-reset" class="btn btn-outline btn-sm" type="button">다른 계정 추가로 신청하기</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <aside class="top-signup-qr-col" aria-label="큐라시오 설치 설명 페이지 QR 코드">
-        <div class="top-signup-qr-box">
-          <img src="qr.png" width="132" height="132" alt="큐라시오 설치 설명 페이지 QR 코드">
-        </div>
-        <div>
-          <p class="top-signup-qr-title">큐라시오 설치 설명 QR</p>
-          <p class="top-signup-qr-desc">휴대폰으로 스캔하면 이 설치 안내 화면이 열려요.</p>
-        </div>
-      </aside>
-    </div>
+  <!-- ==================== 1. 타이틀 + 버전 · 휴대폰 선택 ==================== -->
+  <header class="page-head">
+    <h1>CURATIO 앱 설치</h1>
+    <p>버전과 내 휴대폰을 고르면 설치 방법이 바로 나와요.</p>
   </header>
 
-  <!-- ==================== 3. SHADCN TABS: JOY / KYLE ==================== -->
-  <div class="tabs-wrap">
-    <div class="tabs-list" role="tablist" aria-label="CURATIO 버전 선택">
-      <button type="button" id="tab-joy" class="tabs-trigger" role="tab" aria-selected="true" aria-controls="panel-joy" data-tab="joy">
-        <span class="tab-dot" aria-hidden="true"></span>
-        <img class="tab-thumb buddy" src="cura.svg" alt="" aria-hidden="true">
-        <span>Joy CURATIO</span>
-      </button>
-      <button type="button" id="tab-kyle" class="tabs-trigger" role="tab" aria-selected="false" aria-controls="panel-kyle" data-tab="kyle">
-        <span class="tab-dot" aria-hidden="true"></span>
-        <img class="tab-thumb" src="play_icon.png" alt="" aria-hidden="true">
-        <span>Kyle CURATIO</span>
-      </button>
-    </div>
-  </div>
-
-  <!-- ==================== 4-A. JOY TAB PANEL ==================== -->
-  <section id="panel-joy" class="tabs-content active" role="tabpanel" aria-labelledby="tab-joy">
-    <div class="tab-guide-strip">
-      <b>Joy CURATIO</b> — 아이폰은 <b>신청 없이 바로 설치</b>, 안드로이드는 <b>Google Play</b> 또는 <b>APK 파일</b>로 설치할 수 있어요.
+  <section class="selector-box" aria-label="버전 및 휴대폰 선택">
+    <div class="selector-group">
+      <span class="selector-label">1. 버전 선택</span>
+      <div class="seg-list" role="tablist" aria-label="CURATIO 버전">
+        <button type="button" class="seg-btn" role="tab" aria-selected="true" data-ver="joy">
+          <img class="tab-thumb buddy" src="cura.svg" alt="" aria-hidden="true">
+          <span>Joy</span>
+        </button>
+        <button type="button" class="seg-btn" role="tab" aria-selected="false" data-ver="kyle">
+          <img class="tab-thumb" src="play_icon.png" alt="" aria-hidden="true">
+          <span>Kyle</span>
+        </button>
+      </div>
     </div>
 
-    <div class="os-grid">
-      <!-- Joy · iPhone -->
-      <article class="card os-card">
-        <div class="os-card-main">
-          <div class="card-header">
-            <div class="card-header-row">
+    <div class="selector-group">
+      <span class="selector-label">2. 내 휴대폰</span>
+      <div class="seg-list" role="group" aria-label="휴대폰 종류">
+        <button type="button" class="seg-btn os-active" aria-pressed="true" data-os="ios">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="18" height="18" x="3" y="3" rx="4"/>
+            <path d="M12 7.5 8.5 16"/>
+            <path d="M12 7.5 15.5 16"/>
+            <path d="M7.5 13.8h9"/>
+          </svg>
+          <span>아이폰</span>
+        </button>
+        <button type="button" class="seg-btn os-active" aria-pressed="false" data-os="android">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
+            <path d="M6.4 4.3 15 14.3"/>
+            <path d="M6.4 19.7 15 9.7"/>
+          </svg>
+          <span>안드로이드</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. 선택한 1개 카드만 표시 ==================== -->
+  <section class="card" aria-live="polite">
+
+    <!-- ===== CASE 1: JOY + 아이폰 ===== -->
+    <div id="view-joy-ios" class="view-panel active">
+      <div class="card-split">
+        <div class="card-main">
+          <div class="card-head">
+            <div class="card-head-row">
               <h2 class="card-title">
                 <span class="os-icon-box" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1167,361 +1043,364 @@
                     <path d="M7.5 13.8h9"/>
                   </svg>
                 </span>
-                <span>아이폰 (iPhone)</span>
+                <span>Joy · 아이폰 설치</span>
               </h2>
-              <span class="badge badge-primary">바로 설치</span>
+              <span class="badge badge-primary">신청 없이 바로 설치</span>
             </div>
-            <p class="card-description">계정 신청 없이 바로 설치할 수 있어요.</p>
+            <p class="card-sub">계정 신청 없이 바로 설치할 수 있어요.</p>
           </div>
 
-          <div class="card-content">
-            <ol class="mini-steps">
-              <li>먼저 App Store에서 무료 앱 <b>TestFlight</b>를 받아요.</li>
-              <li>아래 <b>아이폰 바로 설치하기</b>를 누르거나 QR을 카메라로 찍어요.</li>
-              <li>열린 화면에서 <b>[수락] → [설치]</b>를 누르면 완료돼요.</li>
-            </ol>
+          <ol class="steps">
+            <li>먼저 App Store에서 무료 앱 <b>TestFlight</b>를 받아요.</li>
+            <li>아래 버튼을 눌러 <b>[수락] → [설치]</b>하면 끝이에요.</li>
+          </ol>
 
-            <div class="qr-stage">
-              <div class="qr-frame">
-                <img class="qr-img" src="qr_testflight.png" width="144" height="144" alt="Joy CURATIO 아이폰 설치 QR 코드">
-              </div>
-              <p class="qr-caption">아이폰 카메라로 스캔하면 바로 열려요</p>
+          <div class="cta-stack">
+            <a class="btn btn-primary btn-full" href="https://testflight.apple.com/join/G5TzXgd1" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="4"/>
+                <path d="M12 7.5 8.5 16"/>
+                <path d="M12 7.5 15.5 16"/>
+                <path d="M7.5 13.8h9"/>
+              </svg>
+              <span>아이폰 바로 설치하기</span>
+            </a>
+            <a class="btn btn-secondary btn-full btn-sm" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="4"/>
+                <path d="M12 7.5 8.5 16"/>
+                <path d="M12 7.5 15.5 16"/>
+                <path d="M7.5 13.8h9"/>
+              </svg>
+              <span>TestFlight 앱이 없다면 먼저 받기</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="card-qr-col" aria-label="Joy 아이폰 설치 QR">
+          <div class="qr-box">
+            <img src="qr_testflight.png" width="136" height="136" alt="Joy 아이폰 설치 QR 코드">
+          </div>
+          <div>
+            <p class="qr-title">아이폰 카메라로 스캔</p>
+            <p class="qr-desc">스캔하면 설치 화면이 바로 열려요.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- ===== CASE 2: JOY + 안드로이드 ===== -->
+    <div id="view-joy-android" class="view-panel">
+      <div class="card-split">
+        <div class="card-main">
+          <div class="card-head">
+            <div class="card-head-row">
+              <h2 class="card-title">
+                <span class="os-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
+                    <path d="M6.4 4.3 15 14.3"/>
+                    <path d="M6.4 19.7 15 9.7"/>
+                  </svg>
+                </span>
+                <span>Joy · 안드로이드 설치</span>
+              </h2>
+              <span class="badge badge-primary">바로 설치 가능</span>
+            </div>
+            <p class="card-sub">초대받은 Gmail이면 Play 스토어, 처음이면 APK로 바로 설치해요.</p>
+          </div>
+
+          <ol class="steps">
+            <li>Play 스토어에 <b>초대받은 Gmail</b>로 로그인해 주세요.</li>
+            <li>아래 버튼을 눌러 <b>[초대 수락] → [다운로드]</b>하면 끝이에요.</li>
+          </ol>
+
+          <div class="cta-stack">
+            <a class="btn btn-primary btn-full" href="https://play.google.com/apps/internaltest/4701309720911802874" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
+                <path d="M6.4 4.3 15 14.3"/>
+                <path d="M6.4 19.7 15 9.7"/>
+              </svg>
+              <span>Google Play로 설치하기</span>
+            </a>
+
+            <div class="sub-actions">
+              <a id="apk-dl-btn" class="btn btn-secondary btn-sm" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" x2="12" y1="15" y2="3"/>
+                </svg>
+                <span>초대 없이 APK 받기</span>
+              </a>
+              <button id="joy-and-signup-toggle" type="button" class="btn btn-secondary btn-sm" aria-expanded="false" aria-controls="joy-and-signup-sec">
+                <span>Play 초대 신청하기</span>
+              </button>
             </div>
 
-            <div class="action-stack">
-              <a class="btn btn-primary btn-full" href="https://testflight.apple.com/join/G5TzXgd1" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <div id="st-apk-dl" class="status-inline" role="status">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>APK 다운로드를 시작했어요! 알림에서 파일을 눌러 설치해 주세요.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card-qr-col" aria-label="Joy 안드로이드 설치 QR">
+          <div class="qr-box">
+            <img src="qr_joy_play.png" width="136" height="136" alt="Joy Google Play 초대 QR 코드">
+          </div>
+          <div>
+            <p class="qr-title">안드로이드로 스캔</p>
+            <p class="qr-desc">Play 초대 화면이 바로 열려요.</p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Joy Android optional inline signup -->
+      <div id="joy-and-signup-sec" class="card-sub-section collapsible">
+        <div class="sub-sec-head">
+          <h3 class="sub-sec-title">Play 스토어 초대 등록 신청</h3>
+          <p class="sub-sec-desc">Gmail을 남겨 주시면 초대 등록 후 안내해 드려요.</p>
+        </div>
+        <form id="joy-and-form" class="form" novalidate>
+          <div class="form-row-2">
+            <div class="form-item">
+              <label class="form-label" for="joy-and-name">이름</label>
+              <input id="joy-and-name" class="input" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 홍길동" required>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="joy-and-email">Play 스토어 Gmail</label>
+              <input id="joy-and-email" class="input" name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" placeholder="예: name@gmail.com" required>
+            </div>
+          </div>
+          <input id="joy-and-website" class="ts-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div id="joy-and-error" class="alert alert-destructive" role="alert">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/>
+            </svg>
+            <div class="alert-body"><p id="joy-and-error-text" class="alert-desc"></p></div>
+          </div>
+          <button id="joy-and-submit" class="btn btn-dark btn-full btn-sm" type="submit">Gmail 등록 신청 보내기</button>
+        </form>
+        <div id="joy-and-done" class="alert alert-success" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/>
+          </svg>
+          <div class="alert-body">
+            <strong class="alert-title">신청이 접수되었어요!</strong>
+            <p id="joy-and-done-msg" class="alert-desc"></p>
+            <div class="done-actions">
+              <button id="joy-and-reset" class="btn btn-secondary btn-sm" type="button">다른 계정 신청</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== CASE 3: KYLE + 아이폰 (외부 이동 없이 바로 신청 폼) ===== -->
+    <div id="view-kyle-ios" class="view-panel">
+      <div class="card-main-full">
+        <div class="card-head">
+          <div class="card-head-row">
+            <h2 class="card-title">
+              <span class="os-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect width="18" height="18" x="3" y="3" rx="4"/>
                   <path d="M12 7.5 8.5 16"/>
                   <path d="M12 7.5 15.5 16"/>
                   <path d="M7.5 13.8h9"/>
                 </svg>
-                <span>아이폰 바로 설치하기</span>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm btn-full js-copy" data-copy-url="https://testflight.apple.com/join/G5TzXgd1" data-status-id="st-joy-ios">
-                <span>설치 주소 복사하기</span>
-              </button>
-              <div id="st-joy-ios" class="status-inline" role="status">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"/>
-                </svg>
-                <span>아이폰 설치 주소를 복사했어요!</span>
-              </div>
-            </div>
+              </span>
+              <span>Kyle · 아이폰 테스트 신청</span>
+            </h2>
+            <span class="badge badge-warning">신청 후 초대 메일</span>
           </div>
+          <p class="card-sub">다른 사이트로 이동하지 않고 여기서 바로 신청해요.</p>
         </div>
 
-        <div class="card-footer">
-          <p class="footer-note">TestFlight 앱이 아직 없다면 먼저 받아 주세요.</p>
-          <a class="btn btn-secondary btn-full btn-sm" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">
+        <ol class="steps">
+          <li>아래에 <b>이름</b>과 <b>Apple ID 이메일</b>을 적어 신청해요.</li>
+          <li>초대 메일이 오면 <b>TestFlight</b> 앱에서 바로 설치할 수 있어요.</li>
+        </ol>
+
+        <form id="kyle-ios-form" class="form" novalidate>
+          <div class="form-row-2">
+            <div class="form-item">
+              <label class="form-label" for="kyle-ios-name">이름</label>
+              <input id="kyle-ios-name" class="input" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 홍길동" required>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="kyle-ios-email">Apple ID 이메일</label>
+              <input id="kyle-ios-email" class="input" name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" placeholder="예: name@icloud.com" required>
+            </div>
+          </div>
+          <p class="form-hint">아이폰 App Store에 로그인된 이메일 주소를 적어 주세요.</p>
+          <input id="kyle-ios-website" class="ts-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div id="kyle-ios-error" class="alert alert-destructive" role="alert">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect width="18" height="18" x="3" y="3" rx="4"/>
-              <path d="M12 7.5 8.5 16"/>
-              <path d="M12 7.5 15.5 16"/>
-              <path d="M7.5 13.8h9"/>
+              <circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/>
             </svg>
-            <span>App Store에서 TestFlight 받기</span>
-          </a>
-        </div>
-      </article>
-
-      <!-- Joy · Android -->
-      <article class="card os-card">
-        <div class="os-card-main">
-          <div class="card-header">
-            <div class="card-header-row">
-              <h2 class="card-title">
-                <span class="os-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
-                    <path d="M6.4 4.3 15 14.3"/>
-                    <path d="M6.4 19.7 15 9.7"/>
-                  </svg>
-                </span>
-                <span>안드로이드 (갤럭시 등)</span>
-              </h2>
-              <span class="badge badge-secondary">Play · APK</span>
-            </div>
-            <p class="card-description">초대받았다면 Play 스토어, 바로 해볼 분은 APK를 쓰세요.</p>
+            <div class="alert-body"><p id="kyle-ios-error-text" class="alert-desc"></p></div>
           </div>
+          <button id="kyle-ios-submit" class="btn btn-primary btn-full" type="submit">Kyle 아이폰 테스트 신청하기</button>
+        </form>
 
-          <div class="card-content">
-            <ol class="mini-steps">
-              <li>Play 스토어에 <b>초대받은 Gmail</b>로 로그인해 주세요.</li>
-              <li>아래 <b>Google Play로 설치하기</b>를 누르거나 QR을 찍어요.</li>
-              <li><b>[초대 수락] → [다운로드]</b>를 누르면 설치돼요.</li>
-            </ol>
-
-            <div class="qr-stage">
-              <div class="qr-frame">
-                <img class="qr-img" src="qr_joy_play.png" width="144" height="144" alt="Joy CURATIO Google Play QR 코드">
-              </div>
-              <p class="qr-caption">안드로이드 카메라로 스캔하면 Play 초대 화면이 열려요</p>
-            </div>
-
-            <div class="action-stack">
-              <a class="btn btn-primary btn-full" href="https://play.google.com/apps/internaltest/4701309720911802874" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
-                  <path d="M6.4 4.3 15 14.3"/>
-                  <path d="M6.4 19.7 15 9.7"/>
-                </svg>
-                <span>Google Play로 설치하기</span>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm btn-full js-copy" data-copy-url="https://play.google.com/apps/internaltest/4701309720911802874" data-status-id="st-joy-and">
-                <span>초대 주소 복사하기</span>
-              </button>
-              <div id="st-joy-and" class="status-inline" role="status">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"/>
-                </svg>
-                <span>Google Play 초대 주소를 복사했어요!</span>
-              </div>
+        <div id="kyle-ios-done" class="alert alert-success" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/>
+          </svg>
+          <div class="alert-body">
+            <strong class="alert-title">Kyle 아이폰 신청이 접수되었어요!</strong>
+            <p id="kyle-ios-done-msg" class="alert-desc"></p>
+            <div class="done-actions">
+              <button id="kyle-ios-reset" class="btn btn-secondary btn-sm" type="button">다른 계정 신청</button>
             </div>
           </div>
         </div>
-
-        <div class="card-footer">
-          <p class="footer-note">초대 등록 전이라면 설치 파일(APK)로 바로 설치할 수 있어요.</p>
-          <a id="apk-dl-btn" class="btn btn-secondary btn-full btn-sm" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" x2="12" y1="15" y2="3"/>
-            </svg>
-            <span>초대 없이 APK 바로 받기 (93 MB)</span>
-          </a>
-          <div id="st-apk-dl" class="status-inline" role="status">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="20 6 9 17 4 12"/>
-            </svg>
-            <span>다운로드를 시작했어요! 휴대폰 알림에서 CURATIO_android.apk를 눌러 설치해 주세요.</span>
-          </div>
-          <details class="accordion">
-            <summary class="accordion-trigger">
-              <span>다른 휴대폰용 APK QR 보기</span>
-              <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m6 9 6 6 6-6"/>
-              </svg>
-            </summary>
-            <div class="accordion-content accordion-qr-inner">
-              <div class="qr-frame">
-                <img class="qr-img" src="qr_joy_apk.png" width="144" height="144" alt="Joy CURATIO APK 다운로드 QR 코드">
-              </div>
-              <p class="qr-caption">카메라로 스캔하면 설치 파일이 바로 내려받아져요</p>
-            </div>
-          </details>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ==================== 4-B. KYLE TAB PANEL ==================== -->
-  <section id="panel-kyle" class="tabs-content" role="tabpanel" aria-labelledby="tab-kyle">
-    <div class="tab-guide-strip">
-      <b>Kyle CURATIO</b> — 아이폰은 <b>아래 폼에 바로 신청</b>하면 초대 메일을 보내 드리고, 안드로이드는 <b>Gmail 등록 후 Google Play</b>에서 설치해요.
-    </div>
-
-    <div class="os-grid">
-      <!-- Kyle · iPhone (NO external link — inline signup form!) -->
-      <article class="card os-card">
-        <div class="os-card-main">
-          <div class="card-header">
-            <div class="card-header-row">
-              <h2 class="card-title">
-                <span class="os-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect width="18" height="18" x="3" y="3" rx="4"/>
-                    <path d="M12 7.5 8.5 16"/>
-                    <path d="M12 7.5 15.5 16"/>
-                    <path d="M7.5 13.8h9"/>
-                  </svg>
-                </span>
-                <span>아이폰 (iPhone)</span>
-              </h2>
-              <span class="badge badge-warning">신청 후 초대</span>
-            </div>
-            <p class="card-description">다른 사이트로 이동하지 않고 여기서 바로 신청해요.</p>
-          </div>
-
-          <div class="card-content">
-            <ol class="mini-steps">
-              <li>아래 칸에 <b>이름</b>과 <b>Apple ID 이메일</b>을 적어 신청해요.</li>
-              <li>담당자가 등록하면 적은 이메일로 <b>초대 메일</b>이 와요.</li>
-              <li>메일에서 <b>TestFlight로 열기</b>를 눌러 설치하면 끝이에요.</li>
-            </ol>
-
-            <form id="kyle-ios-form" class="form" novalidate>
-              <div class="form-item">
-                <label class="form-label" for="kyle-ios-name">이름</label>
-                <input id="kyle-ios-name" class="input" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 홍길동" required>
-              </div>
-
-              <div class="form-item">
-                <label class="form-label" for="kyle-ios-email">Apple ID 이메일</label>
-                <input id="kyle-ios-email" class="input" name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" placeholder="예: name@icloud.com" required>
-                <p class="form-desc">아이폰 App Store에 로그인된 이메일을 적어 주세요.</p>
-              </div>
-
-              <input id="kyle-ios-website" class="ts-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-              <div id="kyle-ios-error" class="alert alert-destructive" role="alert">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"/>
-                  <line x1="12" x2="12" y1="8" y2="12"/>
-                  <line x1="12" x2="12.01" y1="16" y2="16"/>
-                </svg>
-                <div class="alert-body"><p id="kyle-ios-error-text" class="alert-desc"></p></div>
-              </div>
-
-              <button id="kyle-ios-submit" class="btn btn-primary btn-full" type="submit">Kyle 아이폰 테스트 신청하기</button>
-            </form>
-
-            <div id="kyle-ios-done" class="alert alert-success" role="status" aria-live="polite">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
-                <path d="m9 11 3 3L22 4"/>
-              </svg>
-              <div class="alert-body">
-                <strong class="alert-title">Kyle 아이폰 신청이 접수되었어요!</strong>
-                <p id="kyle-ios-done-msg" class="alert-desc">담당자가 Apple ID를 등록하면 초대 메일을 보내 드릴게요.</p>
-                <div class="done-actions">
-                  <button id="kyle-ios-reset" class="btn btn-outline btn-sm" type="button">다른 계정 추가로 신청하기</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="card-footer">
-          <p class="footer-note">초대 메일을 받기 전 App Store에서 무료 앱 <b>TestFlight</b>를 미리 받아 두시면 더 빨라요.</p>
-        </div>
-      </article>
-
-      <!-- Kyle · Android -->
-      <article class="card os-card">
-        <div class="os-card-main">
-          <div class="card-header">
-            <div class="card-header-row">
-              <h2 class="card-title">
-                <span class="os-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
-                    <path d="M6.4 4.3 15 14.3"/>
-                    <path d="M6.4 19.7 15 9.7"/>
-                  </svg>
-                </span>
-                <span>안드로이드 (갤럭시 등)</span>
-              </h2>
-              <span class="badge badge-secondary">Play 초대</span>
-            </div>
-            <p class="card-description">초대 등록된 Gmail 계정으로 Play 스토어에서 설치해요.</p>
-          </div>
-
-          <div class="card-content">
-            <ol class="mini-steps">
-              <li>아직 등록 전이면 아래 <b>계정 먼저 신청하기</b>로 Gmail을 남겨요.</li>
-              <li>등록이 끝나면 <b>Google Play로 설치하기</b>를 누르거나 QR을 찍어요.</li>
-              <li><b>[초대 수락] → [다운로드]</b>를 누르면 설치돼요.</li>
-            </ol>
-
-            <div class="qr-stage">
-              <div class="qr-frame">
-                <img class="qr-img" src="qr_play.png" width="144" height="144" alt="Kyle CURATIO Google Play QR 코드">
-              </div>
-              <p class="qr-caption">안드로이드 카메라로 스캔하면 Play 초대 화면이 열려요</p>
-            </div>
-
-            <div class="action-stack">
-              <a class="btn btn-primary btn-full" href="https://play.google.com/apps/internaltest/4701698777237815705" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
-                  <path d="M6.4 4.3 15 14.3"/>
-                  <path d="M6.4 19.7 15 9.7"/>
-                </svg>
-                <span>Google Play로 설치하기</span>
-              </a>
-              <button type="button" class="btn btn-ghost btn-sm btn-full js-copy" data-copy-url="https://play.google.com/apps/internaltest/4701698777237815705" data-status-id="st-kyle-and">
-                <span>초대 주소 복사하기</span>
-              </button>
-              <div id="st-kyle-and" class="status-inline" role="status">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"/>
-                </svg>
-                <span>Kyle Google Play 초대 주소를 복사했어요!</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="card-footer">
-          <p class="footer-note">Play 스토어 초대 등록이 아직 안 되었다면 먼저 신청해 주세요.</p>
-          <button type="button" id="kyle-and-open-signup" class="btn btn-secondary btn-full btn-sm">
-            <span>계정 먼저 신청하기</span>
-          </button>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ==================== 5. 설치가 막힐 때 해결 방법 ==================== -->
-  <section class="card" aria-label="설치가 막힐 때 해결 방법">
-    <div class="card-header">
-      <h2 class="card-title">설치가 잘 안 될 때 확인해 주세요</h2>
-      <p class="card-description">자주 막히는 3가지 상황만 모았어요. 눌러서 바로 확인하세요.</p>
-    </div>
-
-    <div class="card-content">
-      <div class="accordion-list">
-        <details class="accordion">
-          <summary class="accordion-trigger">
-            <span>Play 스토어에서 앱이 안 보여요</span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m6 9 6 6 6-6"/>
-            </svg>
-          </summary>
-          <div class="accordion-content">
-            <p>휴대폰 Play 스토어에 <b>초대 신청한 Gmail 계정</b>과 다른 계정이 로그인되어 있을 때 생겨요. Play 스토어 오른쪽 위 프로필 아이콘을 눌러 초대받은 Gmail로 바꾼 뒤 다시 열어 주세요.</p>
-          </div>
-        </details>
-
-        <details class="accordion">
-          <summary class="accordion-trigger">
-            <span>갤럭시에서 APK 설치가 보안 위험으로 막혀요</span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m6 9 6 6 6-6"/>
-            </svg>
-          </summary>
-          <div class="accordion-content">
-            <p>휴대폰 <b>[설정] → [보안 및 개인정보 보호] → [보안 위험 자동 차단]</b>을 잠시 끈 뒤 설치해 주세요. 설치가 끝나면 다시 켜 두셔도 됩니다.</p>
-          </div>
-        </details>
-
-        <details class="accordion">
-          <summary class="accordion-trigger">
-            <span>카카오톡에서 열었더니 버튼이 안 눌려요</span>
-            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m6 9 6 6 6-6"/>
-            </svg>
-          </summary>
-          <div class="accordion-content">
-            <p>카카오톡 화면 오른쪽 아래 <b>⋮</b>(점 3개)를 누르고 <b>[다른 브라우저로 열기]</b>를 선택해 크롬이나 사파리에서 진행해 주세요.</p>
-          </div>
-        </details>
       </div>
     </div>
+
+    <!-- ===== CASE 4: KYLE + 안드로이드 (신청 + Play 설치 1장) ===== -->
+    <div id="view-kyle-android" class="view-panel">
+      <div class="card-split">
+        <div class="card-main">
+          <div class="card-head">
+            <div class="card-head-row">
+              <h2 class="card-title">
+                <span class="os-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
+                    <path d="M6.4 4.3 15 14.3"/>
+                    <path d="M6.4 19.7 15 9.7"/>
+                  </svg>
+                </span>
+                <span>Kyle · 안드로이드 설치</span>
+              </h2>
+              <span class="badge badge-warning">Gmail 등록 후 설치</span>
+            </div>
+            <p class="card-sub">이미 초대받았다면 바로 설치, 처음이면 아래에 Gmail을 먼저 남겨 주세요.</p>
+          </div>
+
+          <ol class="steps">
+            <li>처음이면 아래에 <b>Play 스토어 Gmail</b>을 먼저 신청해요.</li>
+            <li>등록 후 아래 버튼으로 <b>[초대 수락] → [다운로드]</b>하면 끝이에요.</li>
+          </ol>
+
+          <div class="cta-stack">
+            <a class="btn btn-primary btn-full" href="https://play.google.com/apps/internaltest/4701698777237815705" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 4.8a1.4 1.4 0 0 1 2.1-1.2l12.2 7.2a1.4 1.4 0 0 1 0 2.4L7.1 20.4A1.4 1.4 0 0 1 5 19.2Z"/>
+                <path d="M6.4 4.3 15 14.3"/>
+                <path d="M6.4 19.7 15 9.7"/>
+              </svg>
+              <span>Google Play로 설치하기</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="card-qr-col" aria-label="Kyle 안드로이드 설치 QR">
+          <div class="qr-box">
+            <img src="qr_play.png" width="136" height="136" alt="Kyle Google Play 초대 QR 코드">
+          </div>
+          <div>
+            <p class="qr-title">안드로이드로 스캔</p>
+            <p class="qr-desc">Play 초대 화면이 바로 열려요.</p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Kyle Android always-visible inline signup -->
+      <div class="card-sub-section">
+        <div class="sub-sec-head">
+          <h3 class="sub-sec-title">처음이신가요? Play 초대 계정 신청</h3>
+          <p class="sub-sec-desc">Gmail을 남겨 주시면 등록 후 바로 설치할 수 있어요.</p>
+        </div>
+        <form id="kyle-and-form" class="form" novalidate>
+          <div class="form-row-2">
+            <div class="form-item">
+              <label class="form-label" for="kyle-and-name">이름</label>
+              <input id="kyle-and-name" class="input" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 홍길동" required>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="kyle-and-email">Play 스토어 Gmail</label>
+              <input id="kyle-and-email" class="input" name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" placeholder="예: name@gmail.com" required>
+            </div>
+          </div>
+          <input id="kyle-and-website" class="ts-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div id="kyle-and-error" class="alert alert-destructive" role="alert">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/>
+            </svg>
+            <div class="alert-body"><p id="kyle-and-error-text" class="alert-desc"></p></div>
+          </div>
+          <button id="kyle-and-submit" class="btn btn-dark btn-full btn-sm" type="submit">Kyle 안드로이드 계정 신청 보내기</button>
+        </form>
+        <div id="kyle-and-done" class="alert alert-success" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/>
+          </svg>
+          <div class="alert-body">
+            <strong class="alert-title">신청이 접수되었어요!</strong>
+            <p id="kyle-and-done-msg" class="alert-desc"></p>
+            <div class="done-actions">
+              <button id="kyle-and-reset" class="btn btn-secondary btn-sm" type="button">다른 계정 신청</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </section>
+
+  <!-- ==================== 3. 막힐 때만 열어 보는 도움말 (1줄 접이식) ==================== -->
+  <details class="faq-card">
+    <summary class="faq-trigger">
+      <span>설치가 잘 안 될 때 해결 방법 보기</span>
+      <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m6 9 6 6 6-6"/>
+      </svg>
+    </summary>
+    <div class="faq-body">
+      <div class="faq-item">
+        <strong>Play 스토어에서 앱이 안 보여요</strong>
+        <p>Play 스토어 오른쪽 위 프로필 아이콘을 눌러 초대 신청한 Gmail 계정으로 바꾼 뒤 다시 열어 주세요.</p>
+      </div>
+      <div class="faq-item">
+        <strong>갤럭시에서 APK 설치가 보안 위험으로 막혀요</strong>
+        <p>휴대폰 <b>[설정] → [보안 및 개인정보 보호] → [보안 위험 자동 차단]</b>을 잠시 끈 뒤 설치해 주세요.</p>
+      </div>
+      <div class="faq-item">
+        <strong>카카오톡에서 열었더니 버튼이 안 눌려요</strong>
+        <p>오른쪽 아래 <b>⋮</b> → <b>[다른 브라우저로 열기]</b>로 크롬이나 사파리에서 진행해 주세요.</p>
+      </div>
+    </div>
+  </details>
 
   <footer>
     CURATIO는 진단·처방을 대신하지 않는 일상 기록 메이트입니다.
   </footer>
 </main>
 
+<!-- ==================== 큐라시오 설치 설명 QR 팝업 ==================== -->
+<dialog id="page-qr-dialog" class="qr-dialog" aria-labelledby="qr-dialog-title">
+  <div class="qr-dialog-inner">
+    <h2 id="qr-dialog-title">큐라시오 설치 설명 QR</h2>
+    <p>다른 휴대폰 카메라로 스캔하면 이 설치 안내 화면이 바로 열려요.</p>
+    <div class="qr-box">
+      <img src="qr.png" width="180" height="180" alt="큐라시오 설치 설명 페이지 QR 코드">
+    </div>
+    <button id="close-page-qr" type="button" class="btn btn-secondary btn-full btn-sm">닫기</button>
+  </div>
+</dialog>
+
 <script>
   (function () {
     var TESTER_SIGNUP_API = 'https://macbookair.tail1299e2.ts.net/api/public/tester-signup';
     var ua = navigator.userAgent || '';
-    var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var isAndroid = /Android/i.test(ua);
     var isKakao = /KAKAOTALK/i.test(ua);
 
     if (isKakao) {
@@ -1535,75 +1414,89 @@
       });
     }
 
-    // ==================== JOY / KYLE TAB SWITCHING ====================
+    // ==================== PAGE QR DIALOG ====================
+    var qrDialog = document.getElementById('page-qr-dialog');
+    var openQrBtn = document.getElementById('open-page-qr');
+    var closeQrBtn = document.getElementById('close-page-qr');
+    if (qrDialog && openQrBtn) {
+      openQrBtn.addEventListener('click', function () {
+        if (typeof qrDialog.showModal === 'function') qrDialog.showModal();
+        else qrDialog.setAttribute('open', 'open');
+      });
+      if (closeQrBtn) {
+        closeQrBtn.addEventListener('click', function () {
+          if (typeof qrDialog.close === 'function') qrDialog.close();
+          else qrDialog.removeAttribute('open');
+        });
+      }
+      qrDialog.addEventListener('click', function (e) {
+        if (e.target === qrDialog && typeof qrDialog.close === 'function') qrDialog.close();
+      });
+    }
+
+    // ==================== VERSION + OS SINGLE-CARD SWITCHER ====================
     var currentVer = 'joy';
-    var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.tabs-trigger[data-tab]'));
-    var panels = {
-      joy: document.getElementById('panel-joy'),
-      kyle: document.getElementById('panel-kyle')
+    var currentOs = isAndroid ? 'android' : 'ios';
+    var verBtns = Array.prototype.slice.call(document.querySelectorAll('[data-ver]'));
+    var osBtns = Array.prototype.slice.call(document.querySelectorAll('[data-os]'));
+    var views = {
+      'joy-ios': document.getElementById('view-joy-ios'),
+      'joy-android': document.getElementById('view-joy-android'),
+      'kyle-ios': document.getElementById('view-kyle-ios'),
+      'kyle-android': document.getElementById('view-kyle-android')
     };
 
-    function selectTab(ver, pushUrl) {
-      currentVer = panels[ver] ? ver : 'joy';
-      tabBtns.forEach(function (btn) {
-        var active = btn.getAttribute('data-tab') === currentVer;
+    function renderView(pushHash) {
+      verBtns.forEach(function (btn) {
+        var active = btn.getAttribute('data-ver') === currentVer;
         btn.setAttribute('aria-selected', active ? 'true' : 'false');
-        btn.setAttribute('tabindex', active ? '0' : '-1');
       });
-      Object.keys(panels).forEach(function (k) {
-        if (panels[k]) panels[k].classList.toggle('active', k === currentVer);
+      osBtns.forEach(function (btn) {
+        var active = btn.getAttribute('data-os') === currentOs;
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
-      if (pushUrl && history && history.replaceState) {
-        history.replaceState({ tab: currentVer }, '', location.pathname + '#' + currentVer);
+      var key = currentVer + '-' + currentOs;
+      Object.keys(views).forEach(function (k) {
+        if (views[k]) views[k].classList.toggle('active', k === key);
+      });
+      if (pushHash && history && history.replaceState) {
+        history.replaceState({ ver: currentVer, os: currentOs }, '', location.pathname + '#' + currentVer);
       }
     }
 
     function syncFromUrl() {
       var params = new URLSearchParams(location.search);
-      var q = (params.get('v') || params.get('tab') || '').toLowerCase();
+      var qv = (params.get('v') || params.get('tab') || '').toLowerCase();
+      var qo = (params.get('os') || '').toLowerCase();
       var h = (location.hash || '').replace('#', '').toLowerCase();
-      if (q === 'kyle' || q === 'play' || h === 'kyle' || h === 'play' || h === 'kyle-ios-guide') {
-        selectTab('kyle', false);
-      } else {
-        selectTab('joy', false);
+      if (qv === 'kyle' || qv === 'play' || h === 'kyle' || h === 'play') {
+        currentVer = 'kyle';
+      } else if (qv === 'joy' || h === 'joy') {
+        currentVer = 'joy';
       }
+      if (qo === 'ios' || qo === 'iphone') currentOs = 'ios';
+      else if (qo === 'android') currentOs = 'android';
+      renderView(false);
     }
 
-    tabBtns.forEach(function (btn, idx) {
+    verBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        selectTab(btn.getAttribute('data-tab'), true);
+        currentVer = btn.getAttribute('data-ver') === 'kyle' ? 'kyle' : 'joy';
+        renderView(true);
       });
-      btn.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-          e.preventDefault();
-          var next = tabBtns[(idx + 1) % tabBtns.length];
-          next.focus();
-          selectTab(next.getAttribute('data-tab'), true);
-        }
+    });
+
+    osBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        currentOs = btn.getAttribute('data-os') === 'android' ? 'android' : 'ios';
+        renderView(false);
       });
     });
 
     window.addEventListener('hashchange', syncFromUrl);
     syncFromUrl();
 
-    // ==================== COPY & APK FEEDBACK ====================
-    document.querySelectorAll('.js-copy').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var url = btn.getAttribute('data-copy-url');
-        var st = document.getElementById(btn.getAttribute('data-status-id'));
-        function done() {
-          if (st) st.classList.add('show');
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url).then(done).catch(function () {
-            window.prompt('아래 주소를 복사해 주세요.', url);
-          });
-        } else {
-          window.prompt('아래 주소를 복사해 주세요.', url);
-        }
-      });
-    });
-
+    // ==================== APK STATUS & JOY ANDROID SIGNUP TOGGLE ====================
     var apkBtn = document.getElementById('apk-dl-btn');
     var apkStatus = document.getElementById('st-apk-dl');
     if (apkBtn && apkStatus) {
@@ -1612,187 +1505,138 @@
       });
     }
 
-    // ==================== SHARED SIGNUP SUBMIT HELPER ====================
-    function submitSignup(payload) {
-      return fetch(TESTER_SIGNUP_API, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      }).then(function (res) {
-        return res.json().catch(function () { return {}; }).then(function (data) {
-          return { ok: res.ok, status: res.status, data: data };
-        });
-      });
-    }
-
-    // ==================== TOP OPEN SIGNUP FORM ====================
-    var topForm = document.getElementById('top-signup-form');
-    var topName = document.getElementById('top-name');
-    var topEmail = document.getElementById('top-email');
-    var topEmailHint = document.getElementById('top-email-hint');
-    var topWebsite = document.getElementById('top-website');
-    var topSubmit = document.getElementById('top-submit');
-    var topError = document.getElementById('top-error');
-    var topErrorText = document.getElementById('top-error-text');
-    var topDone = document.getElementById('top-done');
-    var topDoneMsg = document.getElementById('top-done-msg');
-    var topReset = document.getElementById('top-reset');
-    var topOsBtns = Array.prototype.slice.call(document.querySelectorAll('.toggle-item[data-top-os]'));
-    var topPlatform = isIOS ? 'ios' : 'android';
-
-    function setTopPlatform(os) {
-      topPlatform = os === 'ios' ? 'ios' : 'android';
-      topOsBtns.forEach(function (btn) {
-        btn.setAttribute('aria-pressed', btn.getAttribute('data-top-os') === topPlatform ? 'true' : 'false');
-      });
-      if (topEmail && topEmailHint) {
-        if (topPlatform === 'ios') {
-          topEmail.placeholder = '예: name@icloud.com';
-          topEmailHint.textContent = '아이폰은 App Store에 로그인된 Apple ID 이메일을 적어 주세요.';
-        } else {
-          topEmail.placeholder = '예: name@gmail.com';
-          topEmailHint.textContent = '안드로이드는 Play 스토어에 로그인된 Gmail 주소를 적어 주세요.';
+    var joyAndToggle = document.getElementById('joy-and-signup-toggle');
+    var joyAndSec = document.getElementById('joy-and-signup-sec');
+    if (joyAndToggle && joyAndSec) {
+      joyAndToggle.addEventListener('click', function () {
+        var open = !joyAndSec.classList.contains('open');
+        joyAndSec.classList.toggle('open', open);
+        joyAndToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open) {
+          var nm = document.getElementById('joy-and-name');
+          if (nm) nm.focus();
         }
-      }
-    }
-
-    setTopPlatform(topPlatform);
-
-    topOsBtns.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        setTopPlatform(btn.getAttribute('data-top-os'));
-      });
-    });
-
-    var kyleAndOpenBtn = document.getElementById('kyle-and-open-signup');
-    if (kyleAndOpenBtn) {
-      kyleAndOpenBtn.addEventListener('click', function () {
-        setTopPlatform('android');
-        var card = document.getElementById('top-signup-card');
-        if (card && card.scrollIntoView) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        if (topName) topName.focus();
       });
     }
 
+    // ==================== SHARED SIGNUP SUBMIT ====================
     function bindSignupForm(cfg) {
-      if (!cfg.form) return;
+      var form = document.getElementById(cfg.prefix + '-form');
+      var nameInput = document.getElementById(cfg.prefix + '-name');
+      var emailInput = document.getElementById(cfg.prefix + '-email');
+      var hpInput = document.getElementById(cfg.prefix + '-website');
+      var submitBtn = document.getElementById(cfg.prefix + '-submit');
+      var errBox = document.getElementById(cfg.prefix + '-error');
+      var errText = document.getElementById(cfg.prefix + '-error-text');
+      var doneBox = document.getElementById(cfg.prefix + '-done');
+      var doneMsg = document.getElementById(cfg.prefix + '-done-msg');
+      var resetBtn = document.getElementById(cfg.prefix + '-reset');
+      if (!form) return;
+
       function showErr(msg) {
-        if (!cfg.errBox || !cfg.errText) return;
-        cfg.errText.textContent = msg;
-        cfg.errBox.classList.add('show');
+        if (!errBox || !errText) return;
+        errText.textContent = msg;
+        errBox.classList.add('show');
       }
       function clearErr() {
-        if (!cfg.errBox || !cfg.errText) return;
-        cfg.errText.textContent = '';
-        cfg.errBox.classList.remove('show');
+        if (!errBox || !errText) return;
+        errText.textContent = '';
+        errBox.classList.remove('show');
       }
 
-      cfg.form.addEventListener('submit', function (e) {
+      form.addEventListener('submit', function (e) {
         e.preventDefault();
         clearErr();
-
-        var nameVal = cfg.nameInput ? cfg.nameInput.value.trim() : '';
-        var emailVal = cfg.emailInput ? cfg.emailInput.value.trim() : '';
-        var hpVal = cfg.hpInput ? cfg.hpInput.value.trim() : '';
+        var nameVal = nameInput ? nameInput.value.trim() : '';
+        var emailVal = emailInput ? emailInput.value.trim() : '';
+        var hpVal = hpInput ? hpInput.value.trim() : '';
 
         if (!nameVal) {
           showErr('이름을 입력해 주세요.');
-          if (cfg.nameInput) cfg.nameInput.focus();
+          if (nameInput) nameInput.focus();
           return;
         }
         if (!emailVal || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
           showErr('올바른 이메일 주소를 입력해 주세요.');
-          if (cfg.emailInput) cfg.emailInput.focus();
+          if (emailInput) emailInput.focus();
           return;
         }
 
-        if (cfg.submitBtn) {
-          cfg.submitBtn.disabled = true;
-          cfg.submitBtn.textContent = '신청 보내는 중...';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = '신청 보내는 중...';
         }
 
-        var platformVal = cfg.getPlatform();
-        var versionVal = cfg.getVersion();
-
-        submitSignup({
-          name: nameVal,
-          email: emailVal,
-          platform: platformVal,
-          appVersion: versionVal,
-          website: hpVal
+        fetch(TESTER_SIGNUP_API, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: nameVal,
+            email: emailVal,
+            platform: cfg.platform,
+            appVersion: cfg.appVersion,
+            website: hpVal
+          })
         })
+          .then(function (res) {
+            return res.json().catch(function () { return {}; }).then(function (data) {
+              return { ok: res.ok, status: res.status, data: data };
+            });
+          })
           .then(function (r) {
             if (!r.ok || !r.data || !r.data.ok) {
-              var msg = (r.data && r.data.message) || '지금 전송 서버 연결이 원활하지 않아요. 잠시 후 다시 시도해 주세요.';
+              var msg = (r.data && r.data.message) || '전송 서버 연결이 원활하지 않아요. 잠시 후 다시 시도해 주세요.';
               showErr(msg);
               return;
             }
-            cfg.form.style.display = 'none';
-            if (cfg.doneMsg) {
-              cfg.doneMsg.textContent = cfg.formatDone(nameVal, platformVal);
-            }
-            if (cfg.doneBox) cfg.doneBox.classList.add('show');
+            form.style.display = 'none';
+            if (doneMsg) doneMsg.textContent = cfg.formatDone(nameVal);
+            if (doneBox) doneBox.classList.add('show');
           })
           .catch(function () {
             showErr('전송 서버에 연결하지 못했어요. 잠시 후 다시 시도하거나 담당자에게 이메일을 알려 주세요.');
           })
           .finally(function () {
-            if (cfg.submitBtn) {
-              cfg.submitBtn.disabled = false;
-              cfg.submitBtn.textContent = cfg.submitLabel;
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = cfg.submitLabel;
             }
           });
       });
 
-      if (cfg.resetBtn && cfg.doneBox) {
-        cfg.resetBtn.addEventListener('click', function () {
-          cfg.form.reset();
+      if (resetBtn && doneBox) {
+        resetBtn.addEventListener('click', function () {
+          form.reset();
           clearErr();
-          cfg.doneBox.classList.remove('show');
-          cfg.form.style.display = 'flex';
-          if (cfg.onReset) cfg.onReset();
-          if (cfg.nameInput) cfg.nameInput.focus();
+          doneBox.classList.remove('show');
+          form.style.display = 'flex';
+          if (nameInput) nameInput.focus();
         });
       }
     }
 
     bindSignupForm({
-      form: topForm,
-      nameInput: topName,
-      emailInput: topEmail,
-      hpInput: topWebsite,
-      submitBtn: topSubmit,
-      submitLabel: '내부 테스트 계정 신청 보내기',
-      errBox: topError,
-      errText: topErrorText,
-      doneBox: topDone,
-      doneMsg: topDoneMsg,
-      resetBtn: topReset,
-      getPlatform: function () { return topPlatform; },
-      getVersion: function () { return currentVer; },
-      formatDone: function (nameVal, plat) {
-        return nameVal + ' 님 (' + (plat === 'ios' ? '아이폰' : '안드로이드') + ') 신청이 접수되었어요. 등록 후 안내해 드릴게요.';
-      },
-      onReset: function () { setTopPlatform(topPlatform); }
+      prefix: 'joy-and',
+      platform: 'android',
+      appVersion: 'joy',
+      submitLabel: 'Gmail 등록 신청 보내기',
+      formatDone: function (n) { return n + ' 님의 Joy 안드로이드 Play 초대 신청이 접수되었어요.'; }
     });
 
     bindSignupForm({
-      form: document.getElementById('kyle-ios-form'),
-      nameInput: document.getElementById('kyle-ios-name'),
-      emailInput: document.getElementById('kyle-ios-email'),
-      hpInput: document.getElementById('kyle-ios-website'),
-      submitBtn: document.getElementById('kyle-ios-submit'),
+      prefix: 'kyle-ios',
+      platform: 'ios',
+      appVersion: 'kyle',
       submitLabel: 'Kyle 아이폰 테스트 신청하기',
-      errBox: document.getElementById('kyle-ios-error'),
-      errText: document.getElementById('kyle-ios-error-text'),
-      doneBox: document.getElementById('kyle-ios-done'),
-      doneMsg: document.getElementById('kyle-ios-done-msg'),
-      resetBtn: document.getElementById('kyle-ios-reset'),
-      getPlatform: function () { return 'ios'; },
-      getVersion: function () { return 'kyle'; },
-      formatDone: function (nameVal) {
-        return nameVal + ' 님의 Kyle 아이폰 테스트 신청이 접수되었어요. 등록 후 초대 메일을 보내 드릴게요.';
-      }
+      formatDone: function (n) { return n + ' 님의 Kyle 아이폰 신청이 접수되었어요. 등록 후 초대 메일을 보내 드릴게요.'; }
+    });
+
+    bindSignupForm({
+      prefix: 'kyle-and',
+      platform: 'android',
+      appVersion: 'kyle',
+      submitLabel: 'Kyle 안드로이드 계정 신청 보내기',
+      formatDone: function (n) { return n + ' 님의 Kyle 안드로이드 신청이 접수되었어요. 등록 후 안내해 드릴게요.'; }
     });
   })();
 </script>
