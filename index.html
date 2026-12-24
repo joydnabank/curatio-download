@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CURATIO 바로 설치 안내 (아이폰 · 안드로이드)</title>
-<meta name="description" content="내 하루를 챙기는 메이트, 큐라시오 — 아이폰·안드로이드 기기에 맞게 1분 만에 바로 설치하는 안내 페이지">
+<title>CURATIO 설치 안내 (Joy · Kyle)</title>
+<meta name="description" content="Joy CURATIO · Kyle CURATIO — 아이폰·안드로이드 바로 설치 주소, QR 코드, 내부 테스트 신청 안내">
 <meta name="theme-color" content="#0B7F70">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CURATIO 바로 설치 안내 (아이폰 · 안드로이드)">
-<meta property="og:description" content="내 휴대폰 종류만 고르면 순서대로 눌러 1분 안에 설치할 수 있어요.">
+<meta property="og:title" content="CURATIO 설치 안내 (Joy · Kyle)">
+<meta property="og:description" content="Joy · Kyle 탭에서 아이폰·안드로이드 바로 설치 링크와 QR 코드를 한눈에 확인하세요.">
 <meta property="og:image" content="https://joydnabank.github.io/curatio-download/icon.png">
 <meta property="og:url" content="https://joydnabank.github.io/curatio-download/">
 <link rel="icon" type="image/png" href="icon.png">
@@ -42,26 +42,26 @@
     color: var(--ink);
     font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
     font-size: 15px;
-    line-height: 1.6;
+    line-height: 1.55;
     word-break: keep-all;
     -webkit-font-smoothing: antialiased;
   }
 
   main {
-    max-width: 520px;
+    max-width: 760px;
     margin: 0 auto;
-    padding: 18px 16px 52px;
+    padding: 16px 16px 52px;
   }
 
-  /* ==================== KAKAO IN-APP BROWSER RESCUE BANNER ==================== */
+  /* ==================== KAKAO RESCUE BANNER ==================== */
   .kakao-banner {
     display: none;
     background: var(--warn-bg);
     border: 1.5px solid var(--warn-line);
     color: var(--warn-ink);
-    border-radius: 18px;
-    padding: 16px;
-    margin-bottom: 16px;
+    border-radius: 16px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
   }
 
   .kakao-banner.show {
@@ -70,32 +70,30 @@
 
   .kakao-banner strong {
     display: block;
-    font-size: 15.5px;
+    font-size: 15px;
     font-weight: 600;
     margin-bottom: 4px;
-    line-height: 1.4;
   }
 
   .kakao-banner p {
-    margin: 0 0 12px;
+    margin: 0 0 10px;
     font-size: 13.5px;
-    line-height: 1.55;
+    line-height: 1.5;
   }
 
   .kakao-btn {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
     width: 100%;
     min-height: 48px;
-    padding: 12px 16px;
+    padding: 10px 14px;
     border: none;
-    border-radius: 13px;
+    border-radius: 12px;
     background: var(--warn-ink);
     color: #FFFFFF;
     font-family: inherit;
-    font-size: 15px;
+    font-size: 14.5px;
     font-weight: 600;
     cursor: pointer;
   }
@@ -104,427 +102,304 @@
     display: block;
     margin-top: 8px;
     font-size: 12.5px;
-    line-height: 1.5;
   }
 
-  /* ==================== HEADER ==================== */
-  .page-head {
-    text-align: center;
-    padding: 8px 4px 16px;
+  /* ==================== TOP SITE QR HERO ==================== */
+  .top-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 16px 18px;
+    box-shadow: 0 6px 20px rgba(25, 31, 40, 0.04);
+    margin-bottom: 14px;
   }
 
-  .brand-row {
+  .top-hero-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .brand-pill {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    padding: 5px 13px;
+    padding: 4px 11px;
     border-radius: 999px;
     background: var(--teal-soft);
     color: var(--teal-ink);
     font-size: 12px;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
   }
 
-  .page-head h1 {
-    margin: 10px 0 6px;
-    font-size: 24px;
+  .top-hero h1 {
+    margin: 8px 0 4px;
+    font-size: 22px;
     font-weight: 700;
     letter-spacing: -0.025em;
     line-height: 1.3;
   }
 
-  .page-head p {
-    margin: 0;
+  .top-hero-sub {
+    margin: 0 0 8px;
     color: var(--muted);
-    font-size: 14.5px;
-    line-height: 1.5;
+    font-size: 13.5px;
+    line-height: 1.45;
   }
 
-  .detect-chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin-top: 12px;
-    padding: 6px 12px;
-    border-radius: 999px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    color: var(--ink-2);
-    font-size: 12.5px;
-    font-weight: 500;
-    line-height: 1.35;
-  }
-
-  .detect-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--teal);
-    flex-shrink: 0;
-  }
-
-  /* ==================== STEP CONTROL CARD (OS + APP SELECTOR) ==================== */
-  .card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    padding: 18px 16px;
-    box-shadow: 0 6px 22px rgba(25, 31, 40, 0.04);
-    margin-bottom: 14px;
-  }
-
-  .picker-group + .picker-group {
-    margin-top: 16px;
-    padding-top: 16px;
-    border-top: 1px solid var(--line);
-  }
-
-  .picker-label {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  .top-hero-url {
     margin: 0 0 10px;
-    font-size: 14px;
+    font-size: 12.5px;
     font-weight: 600;
-    color: var(--ink);
+    color: var(--teal-ink);
+    overflow-wrap: anywhere;
   }
 
-  .picker-num {
+  .top-hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip-link {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: var(--teal);
-    color: #FFFFFF;
-    font-size: 12px;
-    font-weight: 700;
-    flex-shrink: 0;
+    min-height: 44px;
+    padding: 6px 13px;
+    border-radius: 11px;
+    border: 1px solid var(--outline);
+    background: var(--bg);
+    color: var(--ink-2);
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
   }
 
-  /* OS Segmented Buttons */
-  .os-grid {
+  .chip-link.accent {
+    background: var(--teal-soft);
+    border-color: var(--teal-line);
+    color: var(--teal-ink);
+  }
+
+  .top-hero-qr {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 8px;
+    border-radius: 14px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+  }
+
+  .top-hero-qr img {
+    display: block;
+    width: 112px;
+    height: 112px;
+    image-rendering: pixelated;
+  }
+
+  .top-hero-qr span {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  /* ==================== JOY / KYLE 2-TAB BAR ==================== */
+  .tab-bar {
+    position: sticky;
+    top: 10px;
+    z-index: 20;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    gap: 6px;
+    padding: 5px;
+    margin-bottom: 14px;
+    border-radius: 16px;
+    background: rgba(236, 239, 243, 0.96);
+    border: 1px solid rgba(25, 31, 40, 0.08);
+    box-shadow: 0 6px 18px rgba(25, 31, 40, 0.06);
   }
 
-  .os-btn {
+  .tab-btn {
     appearance: none;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    width: 100%;
-    min-height: 54px;
-    padding: 10px 12px;
-    border-radius: 14px;
-    border: 1.5px solid var(--line);
-    background: var(--bg);
+    min-height: 50px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 12px;
+    background: transparent;
     color: var(--ink-2);
     font-family: inherit;
     font-size: 15px;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    min-width: 0;
   }
 
-  .os-btn:focus-visible,
-  .ver-btn:focus-visible,
+  .tab-btn[aria-selected="true"] {
+    background: var(--teal);
+    color: #FFFFFF;
+    box-shadow: 0 5px 14px rgba(11, 127, 112, 0.24);
+  }
+
+  .tab-thumb {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: #FFFFFF;
+  }
+
+  .tab-thumb.buddy {
+    object-fit: contain;
+    padding: 2px;
+  }
+
+  .tab-btn:focus-visible,
   .cta-btn:focus-visible,
   .sec-btn:focus-visible,
   .mini-btn:focus-visible,
-  .qr-tab:focus-visible,
+  .chip-link:focus-visible,
+  .ts-os-btn:focus-visible,
+  .ts-submit:focus-visible,
+  .ts-reset:focus-visible,
   summary:focus-visible {
     outline: 3px solid rgba(11, 127, 112, 0.35);
     outline-offset: 2px;
   }
 
-  .os-btn[aria-selected="true"] {
-    background: var(--teal);
-    border-color: var(--teal);
-    color: #FFFFFF;
-    box-shadow: 0 6px 16px rgba(11, 127, 112, 0.22);
-  }
-
-  .os-btn-sub {
-    display: block;
-    font-size: 11.5px;
-    font-weight: 500;
-    opacity: 0.85;
-    line-height: 1.25;
-  }
-
-  .os-btn-text {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    text-align: left;
-    line-height: 1.25;
-  }
-
-  /* Version Toggle Cards */
-  .ver-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-  }
-
-  .ver-btn {
-    appearance: none;
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    width: 100%;
-    min-height: 62px;
-    padding: 10px 11px;
-    border-radius: 14px;
-    border: 1.5px solid var(--line);
-    background: #FFFFFF;
-    color: var(--ink);
-    font-family: inherit;
-    text-align: left;
-    cursor: pointer;
-    transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-    min-width: 0;
-  }
-
-  .ver-btn[aria-selected="true"] {
-    background: var(--teal-soft);
-    border-color: var(--teal);
-    box-shadow: 0 4px 12px rgba(11, 127, 112, 0.12);
-  }
-
-  .ver-thumb {
-    width: 38px;
-    height: 38px;
-    border-radius: 11px;
-    object-fit: cover;
-    flex-shrink: 0;
-    background: #FFFFFF;
-    border: 1px solid rgba(25, 31, 40, 0.06);
-  }
-
-  .ver-thumb.buddy {
-    object-fit: contain;
-    padding: 3px;
-  }
-
-  .ver-meta {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    flex: 1;
-  }
-
-  .ver-name {
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--ink);
-    line-height: 1.25;
-    white-space: nowrap;
-  }
-
-  .ver-btn[aria-selected="true"] .ver-name {
-    color: var(--teal-ink);
-  }
-
-  .ver-desc {
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--muted);
-    line-height: 1.3;
-    margin-top: 2px;
-    white-space: nowrap;
-  }
-
-  /* ==================== ACTIVE INSTALL FLOW PANEL ==================== */
-  .flow-panel {
+  .tab-panel {
     display: none;
   }
 
-  .flow-panel.active {
+  .tab-panel.active {
     display: block;
   }
 
-  .flow-summary {
+  /* ==================== DIRECT INSTALL GRID (iPhone & Android side-by-side) ==================== */
+  .os-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .os-card {
     display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 14px 16px;
-    border-radius: 16px;
-    background: var(--teal-soft);
-    border: 1px solid var(--teal-line);
-    color: var(--teal-ink);
-    margin-bottom: 14px;
-  }
-
-  .flow-summary-icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 13px;
-    background: #FFFFFF;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    box-shadow: 0 3px 10px rgba(11, 127, 112, 0.12);
-    overflow: hidden;
-  }
-
-  .flow-summary-icon img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .flow-summary-icon.buddies {
-    gap: 1px;
-    padding: 3px;
-  }
-
-  .flow-summary-icon.buddies img {
-    width: 20px;
-    height: 20px;
-    object-fit: contain;
-  }
-
-  .flow-summary-text strong {
-    display: block;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.35;
-  }
-
-  .flow-summary-text span {
-    display: block;
-    font-size: 13px;
-    color: var(--ink-2);
-    margin-top: 2px;
-    line-height: 1.45;
-  }
-
-  /* ==================== STEP CARDS ==================== */
-  .step-card {
+    flex-direction: column;
     background: var(--card);
-    border: 1px solid var(--line);
+    border: 1.5px solid var(--line);
     border-radius: 20px;
     padding: 18px 16px;
     box-shadow: 0 6px 20px rgba(25, 31, 40, 0.04);
+  }
+
+  .os-card.featured {
+    border-color: var(--teal-line);
+    background: linear-gradient(180deg, #FFFFFF 0%, #F6FCFA 100%);
+  }
+
+  .os-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
     margin-bottom: 12px;
   }
 
-  .step-card.highlight {
-    border: 1.5px solid var(--teal-line);
-    background: linear-gradient(180deg, #FFFFFF 0%, #F5FCFA 100%);
-  }
-
-  .step-head {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 8px;
-    flex-wrap: wrap;
-  }
-
-  .step-pill {
+  .os-title {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    padding: 3px 10px;
-    border-radius: 999px;
-    background: var(--soft-bg);
-    color: var(--ink-2);
-    font-size: 12px;
-    font-weight: 600;
-    flex-shrink: 0;
-  }
-
-  .step-pill.main {
-    background: var(--teal);
-    color: #FFFFFF;
-  }
-
-  .step-pill.soft {
-    background: var(--teal-soft);
-    color: var(--teal-ink);
-  }
-
-  .step-title {
+    gap: 7px;
     margin: 0;
     font-size: 17px;
     font-weight: 600;
     letter-spacing: -0.02em;
-    line-height: 1.35;
     color: var(--ink);
   }
 
-  .step-desc {
-    margin: 0 0 14px;
-    font-size: 14px;
-    color: var(--ink-2);
-    line-height: 1.58;
-  }
-
-  /* Mini checklist inside Android step */
-  .mini-steps {
-    list-style: none;
-    margin: 0 0 14px;
-    padding: 12px 14px;
-    border-radius: 14px;
-    background: var(--bg);
-    border: 1px solid var(--line);
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .mini-steps li {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    font-size: 13.5px;
-    color: var(--ink-2);
-    line-height: 1.5;
-  }
-
-  .mini-dot {
+  .os-tag {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
+    padding: 3px 9px;
+    border-radius: 999px;
     background: var(--teal-soft);
     color: var(--teal-ink);
     font-size: 11.5px;
-    font-weight: 700;
+    font-weight: 600;
     flex-shrink: 0;
-    margin-top: 1px;
   }
 
-  /* ==================== BUTTONS (버튼-지침 준수: 높이 >= 48px, 명암비 >= 4.5:1) ==================== */
+  .os-tag.soft {
+    background: var(--soft-bg);
+    color: var(--ink-2);
+  }
+
+  .qr-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 4px 0 14px;
+  }
+
+  .qr-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+  }
+
+  .qr-img {
+    display: block;
+    width: 164px;
+    height: 164px;
+    image-rendering: pixelated;
+  }
+
+  .qr-url {
+    margin: 8px 0 0;
+    font-size: 11.5px;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+
   .cta-btn {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
     width: 100%;
-    min-height: 54px;
-    padding: 14px 18px;
+    min-height: 52px;
+    padding: 12px 16px;
     border: none;
-    border-radius: 15px;
+    border-radius: 14px;
     background: var(--teal);
     color: #FFFFFF;
     text-decoration: none;
     text-align: center;
     font-family: inherit;
-    font-size: 16px;
+    font-size: 15.5px;
     font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 8px 20px rgba(11, 127, 112, 0.22);
+    box-shadow: 0 6px 16px rgba(11, 127, 112, 0.2);
     transition: background-color 0.15s ease, transform 0.12s ease;
   }
 
@@ -537,58 +412,28 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 6px;
     width: 100%;
-    min-height: 50px;
-    padding: 12px 16px;
-    border-radius: 14px;
+    min-height: 48px;
+    margin-top: 8px;
+    padding: 10px 14px;
+    border-radius: 13px;
     background: #FFFFFF;
     border: 1.5px solid var(--teal);
     color: var(--teal-ink);
     text-decoration: none;
     text-align: center;
     font-family: inherit;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.15s ease, transform 0.12s ease;
   }
 
-  .sec-btn:active {
-    background: var(--teal-soft);
-    transform: scale(0.985);
-  }
-
-  .tonal-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-    min-height: 50px;
-    padding: 12px 16px;
-    border-radius: 14px;
-    background: var(--teal-soft);
-    border: 1px solid var(--teal-line);
-    color: var(--teal-ink);
-    text-decoration: none;
-    text-align: center;
-    font-family: inherit;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color 0.15s ease, transform 0.12s ease;
-  }
-
-  .tonal-btn:active {
-    transform: scale(0.985);
-  }
-
-  .sub-actions {
+  .btn-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
-    margin-top: 10px;
+    margin-top: 8px;
   }
 
   .mini-btn {
@@ -596,259 +441,401 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
     width: 100%;
     min-height: 48px;
-    padding: 8px 12px;
+    padding: 8px 10px;
     border-radius: 12px;
     border: 1px solid var(--outline);
     background: #FFFFFF;
     color: var(--ink-2);
     text-decoration: none;
     font-family: inherit;
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.15s ease, border-color 0.15s ease;
-  }
-
-  .mini-btn:active {
-    background: var(--soft-bg);
   }
 
   .status-box {
     display: none;
-    margin-top: 10px;
-    padding: 12px 14px;
-    border-radius: 12px;
+    margin-top: 8px;
+    padding: 10px 12px;
+    border-radius: 11px;
     background: var(--teal-soft);
     color: var(--teal-ink);
-    font-size: 13.5px;
-    line-height: 1.5;
+    font-size: 13px;
+    line-height: 1.45;
   }
 
   .status-box.show {
     display: block;
   }
 
-  /* ==================== INLINE QR BOX (Auto-open on PC, toggleable on mobile) ==================== */
-  .qr-drawer {
-    display: none;
-    margin-top: 14px;
-    padding: 16px 14px;
-    border-radius: 16px;
-    background: #FFFFFF;
-    border: 1px solid var(--line);
-    text-align: center;
-  }
-
-  .qr-drawer.open {
-    display: block;
-  }
-
-  .qr-drawer-cap {
-    margin: 0 0 10px;
-    font-size: 13.5px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .qr-frame {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 10px;
-    border-radius: 16px;
-    background: #FFFFFF;
-    border: 1px solid var(--line);
-  }
-
-  .qr-img {
-    display: block;
-    width: 176px;
-    height: 176px;
-    image-rendering: pixelated;
-  }
-
-  .qr-url {
-    margin: 10px 0 0;
-    color: var(--muted);
-    font-size: 12px;
-    word-break: break-all;
-  }
-
-  .qr-dl-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
+  .extra-box {
     margin-top: 10px;
-    min-height: 48px;
-    padding: 8px 16px;
-    border-radius: 999px;
-    border: 1px solid var(--outline);
-    background: var(--bg);
-    color: var(--ink-2);
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
   }
 
-  .warn-tip {
-    margin-top: 12px;
-    padding: 12px 14px;
-    border-radius: 13px;
-    background: var(--warn-bg);
-    border: 1px solid var(--warn-line);
-    color: var(--warn-ink);
-    font-size: 13.5px;
-    line-height: 1.55;
+  .extra-note {
+    margin: 0 0 8px;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.45;
   }
 
-  .warn-tip strong {
-    display: block;
-    font-weight: 600;
-    margin-bottom: 3px;
-  }
-
-  /* ==================== FAQ ACCORDION ==================== */
-  .faq-card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    padding: 16px;
-    margin-bottom: 14px;
-  }
-
-  .faq-card h2 {
-    margin: 0 0 10px;
-    font-size: 15.5px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .faq-item {
-    border: 1px solid var(--line);
-    border-radius: 13px;
-    background: var(--bg);
-    padding: 0 14px;
-  }
-
-  .faq-item + .faq-item {
+  .apk-qr-toggle {
     margin-top: 8px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--bg);
+    padding: 0 12px;
   }
 
-  .faq-item summary {
+  .apk-qr-toggle summary {
     cursor: pointer;
     list-style: none;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    min-height: 44px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+  }
+
+  .apk-qr-toggle summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .apk-qr-toggle summary::after {
+    content: "열기";
+    font-size: 12px;
+    color: var(--teal-ink);
+  }
+
+  .apk-qr-toggle[open] summary::after {
+    content: "닫기";
+  }
+
+  .apk-qr-inner {
+    padding: 4px 0 12px;
+    text-align: center;
+  }
+
+  /* ==================== SHARED SECTION CARD ==================== */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 18px 16px;
+    box-shadow: 0 6px 20px rgba(25, 31, 40, 0.04);
+    margin-bottom: 16px;
+  }
+
+  /* ==================== TESTER SIGNUP FORM ==================== */
+  .signup-card {
+    border: 1.5px solid var(--teal-line);
+    background: linear-gradient(180deg, #FFFFFF 0%, #F6FCFA 100%);
+  }
+
+  .section-head {
+    margin-bottom: 14px;
+  }
+
+  .section-head h2 {
+    margin: 6px 0 4px;
+    font-size: 17.5px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.35;
+  }
+
+  .section-lead {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  .ts-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .ts-row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 10px;
-    min-height: 48px;
-    padding: 10px 0;
-    font-size: 14px;
+  }
+
+  .ts-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+  }
+
+  .ts-label {
+    font-size: 13.5px;
     font-weight: 600;
     color: var(--ink);
   }
 
-  .faq-item summary::-webkit-details-marker {
-    display: none;
+  .ts-input {
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 13px;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: #FFFFFF;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
   }
 
-  .faq-item summary::after {
-    content: "보기";
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--teal-ink);
-    background: var(--teal-soft);
-    padding: 3px 9px;
-    border-radius: 999px;
-    flex-shrink: 0;
+  .ts-input:focus {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(11, 127, 112, 0.14);
   }
 
-  .faq-item[open] summary::after {
-    content: "닫기";
-  }
-
-  .faq-body {
-    padding: 0 0 14px;
-    font-size: 13.5px;
-    color: var(--ink-2);
-    line-height: 1.6;
-  }
-
-  /* ==================== SHARE & QR HUB CARD ==================== */
-  .qr-hub {
-    text-align: center;
-  }
-
-  .qr-hub h2 {
-    margin: 0 0 4px;
-    font-size: 16.5px;
-    font-weight: 600;
-  }
-
-  .qr-hub-lead {
-    margin: 0 0 14px;
+  .ts-hint {
+    margin: 0;
+    font-size: 12.5px;
     color: var(--muted);
-    font-size: 13.5px;
-    line-height: 1.5;
   }
 
-  .qr-tabs {
+  .ts-os-row {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 6px;
-    padding: 4px;
-    border-radius: 14px;
-    background: var(--soft-bg);
-    margin-bottom: 14px;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
   }
 
-  .qr-tab {
+  .ts-os-btn {
     appearance: none;
-    border: none;
-    border-radius: 11px;
-    min-height: 44px;
-    padding: 6px 8px;
-    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: #FFFFFF;
     color: var(--ink-2);
     font-family: inherit;
-    font-size: 13px;
+    font-size: 14.5px;
     font-weight: 600;
     cursor: pointer;
   }
 
-  .qr-tab[aria-selected="true"] {
-    background: #FFFFFF;
+  .ts-os-btn[aria-pressed="true"] {
+    background: var(--teal-soft);
+    border-color: var(--teal);
     color: var(--teal-ink);
-    box-shadow: 0 2px 8px rgba(25, 31, 40, 0.08);
   }
 
-  .qr-hub-actions {
+  .ts-hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .ts-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 14px;
+    background: var(--teal);
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 15.5px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(11, 127, 112, 0.2);
+  }
+
+  .ts-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+
+  .ts-error {
+    display: none;
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 11px;
+    background: #FFF1F2;
+    border: 1px solid #FECDD3;
+    color: var(--danger);
+    font-size: 13.5px;
+    font-weight: 500;
+  }
+
+  .ts-error.show {
+    display: block;
+  }
+
+  .ts-done {
+    display: none;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--teal-soft);
+    border: 1px solid var(--teal-line);
+    color: var(--teal-ink);
+    text-align: center;
+  }
+
+  .ts-done.show {
+    display: block;
+  }
+
+  .ts-done strong {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .ts-done p {
+    margin: 0 0 10px;
+    font-size: 13.5px;
+    color: var(--ink-2);
+  }
+
+  .ts-reset {
+    appearance: none;
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--teal);
+    background: #FFFFFF;
+    color: var(--teal-ink);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* ==================== SIMPLE INSTALL GUIDE (AT BOTTOM) ==================== */
+  .guide-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .guide-box {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 14px;
+  }
+
+  .guide-box h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    counter-reset: step;
     display: flex;
     flex-direction: column;
     gap: 8px;
-    margin-top: 14px;
+  }
+
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 28px;
+    font-size: 13.5px;
+    color: var(--ink-2);
+    line-height: 1.5;
+  }
+
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--teal-soft);
+    color: var(--teal-ink);
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .guide-tip {
+    margin-top: 12px;
+    padding: 11px 13px;
+    border-radius: 12px;
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-line);
+    color: var(--warn-ink);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .guide-tip strong {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 2px;
   }
 
   footer {
     text-align: center;
     color: var(--muted);
     font-size: 12.5px;
-    padding: 8px 8px 0;
-    line-height: 1.55;
+    padding-top: 6px;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 640px) {
+    .os-cards,
+    .guide-grid,
+    .ts-row-2 {
+      grid-template-columns: 1fr;
+    }
+
+    .top-hero {
+      flex-direction: column-reverse;
+      text-align: center;
+      padding: 16px 14px;
+    }
+
+    .top-hero-links {
+      justify-content: center;
+    }
+
+    .top-hero-qr img {
+      width: 136px;
+      height: 136px;
+    }
   }
 
   @media (max-width: 360px) {
-    main { padding: 14px 12px 44px; }
-    .os-btn { font-size: 14px; padding: 10px 8px; gap: 6px; }
-    .ver-btn { padding: 9px 9px; gap: 8px; }
-    .ver-thumb { width: 32px; height: 32px; }
-    .ver-name { font-size: 13.5px; }
-    .ver-desc { font-size: 11.5px; }
-    .sub-actions { grid-template-columns: 1fr; }
+    main { padding: 12px 12px 44px; }
+    .tab-btn { font-size: 13.5px; padding: 8px 8px; gap: 6px; }
+    .tab-thumb { width: 22px; height: 22px; }
+    .btn-row { grid-template-columns: 1fr; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -858,7 +845,7 @@
 </head>
 <body>
 <main>
-  <!-- ==================== 0. 카카오톡 인앱 브라우저 즉시 탈출 배너 (최상단) ==================== -->
+  <!-- ==================== 카카오톡 인앱 브라우저 안내 ==================== -->
   <section id="kakao-banner" class="kakao-banner" role="region" aria-label="카카오톡 안내">
     <strong>카카오톡 안에서는 설치가 막힐 수 있어요</strong>
     <p>아래 버튼을 눌러 크롬·사파리로 연 뒤 진행하시면 바로 설치됩니다.</p>
@@ -866,418 +853,259 @@
     <span class="kakao-fallback">안 열리면 오른쪽 아래 <b>⋮</b> → <b>다른 브라우저로 열기</b>를 눌러 주세요.</span>
   </section>
 
-  <!-- ==================== 1. 상단 인사 ==================== -->
-  <header class="page-head">
-    <span class="brand-row">CURATIO</span>
-    <h1>CURATIO 바로 설치하기</h1>
-    <p>휴대폰 종류만 고르면 순서대로 눌러 1분 만에 설치해요</p>
-    <div id="detect-chip" class="detect-chip" aria-live="polite">
-      <span class="detect-dot" aria-hidden="true"></span>
-      <span id="detect-text">휴대폰에 맞는 설치 화면을 준비했어요</span>
+  <!-- ==================== 1. 최상단: GitHub.io 접속 QR ==================== -->
+  <header class="top-hero">
+    <div class="top-hero-info">
+      <span class="brand-pill">CURATIO</span>
+      <h1>CURATIO 앱 설치 안내</h1>
+      <p class="top-hero-sub">아래 탭에서 Joy · Kyle을 고르면 바로 설치할 수 있어요.</p>
+      <p class="top-hero-url" data-wrap-ok="url">https://joydnabank.github.io/curatio-download/</p>
+      <div class="top-hero-links">
+        <a class="chip-link accent" href="#tester-signup-card">내부 테스트 계정 신청</a>
+        <a class="chip-link" href="qr.png" download="CURATIO_사이트접속_QR.png">사이트 QR 저장</a>
+        <a class="chip-link" href="qr.html">전체 QR 인쇄표</a>
+      </div>
+    </div>
+    <div class="top-hero-qr">
+      <img src="qr.png" width="112" height="112" alt="CURATIO 설치 사이트 접속 QR 코드">
+      <span>사이트 접속 QR</span>
     </div>
   </header>
 
-  <!-- ==================== 2. 기기 & 앱 선택기 (항상 한눈에) ==================== -->
-  <section class="card" aria-label="휴대폰과 앱 버전 선택">
-    <div class="picker-group">
-      <p class="picker-label">
-        <span class="picker-num" aria-hidden="true">1</span>
-        <span>지금 쓰시는 휴대폰을 골라 주세요</span>
-      </p>
-      <div class="os-grid" role="tablist" aria-label="휴대폰 종류 선택">
-        <button type="button" id="os-ios" class="os-btn" role="tab" aria-selected="true" data-os="ios">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
-          </svg>
-          <span class="os-btn-text">
-            <span>아이폰</span>
-            <span class="os-btn-sub">iPhone · iOS</span>
-          </span>
-        </button>
+  <!-- ==================== 2. 상단 JOY / KYLE 2개 탭 ==================== -->
+  <nav class="tab-bar" role="tablist" aria-label="CURATIO 버전 선택">
+    <button type="button" id="tab-joy" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-joy" data-tab="joy">
+      <img class="tab-thumb buddy" src="cura.svg" alt="" aria-hidden="true">
+      <span>Joy CURATIO</span>
+    </button>
+    <button type="button" id="tab-kyle" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-kyle" data-tab="kyle">
+      <img class="tab-thumb" src="play_icon.png" alt="" aria-hidden="true">
+      <span>Kyle CURATIO</span>
+    </button>
+  </nav>
 
-        <button type="button" id="os-android" class="os-btn" role="tab" aria-selected="false" data-os="android">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M17.523 15.341a.86.86 0 1 1 0-1.72.86.86 0 0 1 0 1.72zm-11.046 0a.86.86 0 1 1 0-1.72.86.86 0 0 1 0 1.72zm11.405-6.02 1.908-3.305a.396.396 0 1 0-.686-.396l-1.933 3.347A11.77 11.77 0 0 0 12 7.812c-1.868 0-3.627.434-5.171 1.155L4.896 5.62a.396.396 0 1 0-.686.396l1.908 3.305C3.09 10.97 1.11 14.084 1 17.717h22c-.11-3.633-2.09-6.747-5.118-8.396z"/>
-          </svg>
-          <span class="os-btn-text">
+  <!-- ==================== 3-A. JOY 탭: 아이폰 · 안드로이드 바로 받기 + QR ==================== -->
+  <section id="panel-joy" class="tab-panel active" role="tabpanel" aria-labelledby="tab-joy">
+    <div class="os-cards">
+      <!-- Joy · 아이폰 -->
+      <article class="os-card featured">
+        <div class="os-card-head">
+          <h2 class="os-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+            </svg>
+            <span>아이폰 (iPhone)</span>
+          </h2>
+          <span class="os-tag">바로 설치</span>
+        </div>
+
+        <div class="qr-center">
+          <div class="qr-box">
+            <img class="qr-img" src="qr_testflight.png" width="164" height="164" alt="Joy CURATIO 아이폰 TestFlight QR 코드">
+          </div>
+          <p class="qr-url" data-wrap-ok="url">testflight.apple.com/join/zEf58m6t</p>
+        </div>
+
+        <a class="cta-btn" href="https://testflight.apple.com/join/zEf58m6t" target="_blank" rel="noopener">아이폰 바로 설치 (TestFlight)</a>
+        <div class="btn-row">
+          <button type="button" class="mini-btn js-copy" data-copy-url="https://testflight.apple.com/join/zEf58m6t" data-status-id="st-joy-ios">주소 복사</button>
+          <a class="mini-btn" href="qr_testflight.png" download="Joy_CURATIO_iPhone_QR.png">QR 저장</a>
+        </div>
+        <div id="st-joy-ios" class="status-box" role="status">Joy 아이폰 설치 주소를 복사했어요!</div>
+
+        <div class="extra-box">
+          <p class="extra-note">TestFlight 앱이 아직 없다면 먼저 받아 주세요.</p>
+          <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 받기</a>
+        </div>
+      </article>
+
+      <!-- Joy · 안드로이드 -->
+      <article class="os-card">
+        <div class="os-card-head">
+          <h2 class="os-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.523 15.341a.86.86 0 1 1 0-1.72.86.86 0 0 1 0 1.72zm-11.046 0a.86.86 0 1 1 0-1.72.86.86 0 0 1 0 1.72zm11.405-6.02 1.908-3.305a.396.396 0 1 0-.686-.396l-1.933 3.347A11.77 11.77 0 0 0 12 7.812c-1.868 0-3.627.434-5.171 1.155L4.896 5.62a.396.396 0 1 0-.686.396l1.908 3.305C3.09 10.97 1.11 14.084 1 17.717h22c-.11-3.633-2.09-6.747-5.118-8.396z"/>
+            </svg>
             <span>안드로이드</span>
-            <span class="os-btn-sub">갤럭시 등</span>
-          </span>
-        </button>
-      </div>
-    </div>
+          </h2>
+          <span class="os-tag soft">Play · APK</span>
+        </div>
 
-    <div class="picker-group">
-      <p class="picker-label">
-        <span class="picker-num" aria-hidden="true">2</span>
-        <span>설치할 앱 버전을 골라 주세요</span>
-      </p>
-      <div class="ver-grid" role="tablist" aria-label="앱 버전 선택">
-        <button type="button" id="ver-joy" class="ver-btn" role="tab" aria-selected="true" data-ver="joy">
-          <img class="ver-thumb buddy" src="cura.svg" alt="" aria-hidden="true">
-          <span class="ver-meta">
-            <span class="ver-name">Joy 버전</span>
-            <span id="ver-joy-desc" class="ver-desc">바로 설치 가능</span>
-          </span>
-        </button>
+        <div class="qr-center">
+          <div class="qr-box">
+            <img class="qr-img" src="qr_joy_play.png" width="164" height="164" alt="Joy CURATIO Google Play QR 코드">
+          </div>
+          <p class="qr-url" data-wrap-ok="url">play.google.com/apps/internaltest/4701309720911802874</p>
+        </div>
 
-        <button type="button" id="ver-kyle" class="ver-btn" role="tab" aria-selected="false" data-ver="kyle">
-          <img class="ver-thumb" src="play_icon.png" alt="" aria-hidden="true">
-          <span class="ver-meta">
-            <span class="ver-name">Kyle 버전</span>
-            <span id="ver-kyle-desc" class="ver-desc">바로 설치 가능</span>
-          </span>
-        </button>
-      </div>
+        <a class="cta-btn" href="https://play.google.com/apps/internaltest/4701309720911802874" target="_blank" rel="noopener">안드로이드 설치 (Google Play)</a>
+        <div class="btn-row">
+          <button type="button" class="mini-btn js-copy" data-copy-url="https://play.google.com/apps/internaltest/4701309720911802874" data-status-id="st-joy-and">주소 복사</button>
+          <a class="mini-btn" href="qr_joy_play.png" download="Joy_CURATIO_GooglePlay_QR.png">QR 저장</a>
+        </div>
+        <div id="st-joy-and" class="status-box" role="status">Joy Google Play 초대 주소를 복사했어요!</div>
+
+        <div class="extra-box">
+          <p class="extra-note">Play 초대 등록 전이라면 APK로 바로 설치해요.</p>
+          <a id="apk-dl-btn" class="sec-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">초대 없이 APK 바로 받기 (93 MB)</a>
+          <div id="st-apk-dl" class="status-box" role="status">다운로드를 시작했어요! 알림바에서 CURATIO_android.apk를 눌러 설치해 주세요.</div>
+          <details class="apk-qr-toggle">
+            <summary>APK 바로 받기 QR 코드</summary>
+            <div class="apk-qr-inner">
+              <div class="qr-box">
+                <img class="qr-img" src="qr_joy_apk.png" width="144" height="144" alt="Joy CURATIO APK 다운로드 QR 코드">
+              </div>
+              <p class="qr-url" data-wrap-ok="url">github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk</p>
+            </div>
+          </details>
+        </div>
+      </article>
     </div>
   </section>
 
-  <!-- ==================== 3-A. 아이폰 × Joy CURATIO ==================== -->
-  <section id="flow-ios-joy" class="flow-panel active" role="tabpanel" aria-label="아이폰 Joy CURATIO 설치 안내">
-    <div class="flow-summary">
-      <div class="flow-summary-icon buddies" aria-hidden="true">
-        <img src="cura.svg" alt="">
-        <img src="tio.svg" alt="">
-      </div>
-      <div class="flow-summary-text">
-        <strong>아이폰 · Joy CURATIO</strong>
-        <span>초대 없이 1단계 → 2단계 순서대로 누르면 1분 만에 끝나요.</span>
-      </div>
+  <!-- ==================== 3-B. KYLE 탭: 아이폰 · 안드로이드 바로 받기 + QR ==================== -->
+  <section id="panel-kyle" class="tab-panel" role="tabpanel" aria-labelledby="tab-kyle">
+    <div class="os-cards">
+      <!-- Kyle · 아이폰 -->
+      <article class="os-card featured">
+        <div class="os-card-head">
+          <h2 class="os-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+            </svg>
+            <span>아이폰 (iPhone)</span>
+          </h2>
+          <span class="os-tag">바로 설치</span>
+        </div>
+
+        <div class="qr-center">
+          <div class="qr-box">
+            <img class="qr-img" src="qr_kyle_testflight.png" width="164" height="164" alt="Kyle CURATIO 아이폰 TestFlight QR 코드">
+          </div>
+          <p class="qr-url" data-wrap-ok="url">testflight.apple.com/join/GBsNZ4tS</p>
+        </div>
+
+        <a class="cta-btn" href="https://testflight.apple.com/join/GBsNZ4tS" target="_blank" rel="noopener">아이폰 바로 설치 (TestFlight)</a>
+        <div class="btn-row">
+          <button type="button" class="mini-btn js-copy" data-copy-url="https://testflight.apple.com/join/GBsNZ4tS" data-status-id="st-kyle-ios">주소 복사</button>
+          <a class="mini-btn" href="qr_kyle_testflight.png" download="Kyle_CURATIO_iPhone_QR.png">QR 저장</a>
+        </div>
+        <div id="st-kyle-ios" class="status-box" role="status">Kyle 아이폰 설치 주소를 복사했어요!</div>
+
+        <div class="extra-box">
+          <p class="extra-note">TestFlight 앱이 아직 없다면 먼저 받아 주세요.</p>
+          <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 받기</a>
+        </div>
+      </article>
+
+      <!-- Kyle · 안드로이드 -->
+      <article class="os-card">
+        <div class="os-card-head">
+          <h2 class="os-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.523 15.341a.86.86 0 1 1 0-1.72.86.86 0 0 1 0 1.72zm-11.046 0a.86.86 0 1 1 0-1.72.86.86 0 0 1 0 1.72zm11.405-6.02 1.908-3.305a.396.396 0 1 0-.686-.396l-1.933 3.347A11.77 11.77 0 0 0 12 7.812c-1.868 0-3.627.434-5.171 1.155L4.896 5.62a.396.396 0 1 0-.686.396l1.908 3.305C3.09 10.97 1.11 14.084 1 17.717h22c-.11-3.633-2.09-6.747-5.118-8.396z"/>
+            </svg>
+            <span>안드로이드</span>
+          </h2>
+          <span class="os-tag soft">Play 초대</span>
+        </div>
+
+        <div class="qr-center">
+          <div class="qr-box">
+            <img class="qr-img" src="qr_play.png" width="164" height="164" alt="Kyle CURATIO Google Play QR 코드">
+          </div>
+          <p class="qr-url" data-wrap-ok="url">play.google.com/apps/internaltest/4701698777237815705</p>
+        </div>
+
+        <a class="cta-btn" href="https://play.google.com/apps/internaltest/4701698777237815705" target="_blank" rel="noopener">안드로이드 설치 (Google Play)</a>
+        <div class="btn-row">
+          <button type="button" class="mini-btn js-copy" data-copy-url="https://play.google.com/apps/internaltest/4701698777237815705" data-status-id="st-kyle-and">주소 복사</button>
+          <a class="mini-btn" href="qr_play.png" download="Kyle_CURATIO_GooglePlay_QR.png">QR 저장</a>
+        </div>
+        <div id="st-kyle-and" class="status-box" role="status">Kyle Google Play 초대 주소를 복사했어요!</div>
+
+        <div class="extra-box">
+          <p class="extra-note">Play 스토어 초대 등록이 아직 안 되었다면 아래 신청 폼에 이메일을 남겨 주세요.</p>
+          <a class="sec-btn" href="#tester-signup-card">내부 테스트 계정 신청하기</a>
+        </div>
+      </article>
     </div>
-
-    <article class="step-card">
-      <div class="step-head">
-        <span class="step-pill soft">1단계 · 처음 1번만</span>
-        <h2 class="step-title">TestFlight 앱 먼저 받기</h2>
-      </div>
-      <p class="step-desc">
-        시험판 앱을 여는 Apple 공식 무료 앱이에요. 이미 설치되어 있다면 바로 2단계로 내려가세요.
-      </p>
-      <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">
-        <span>1. App Store에서 TestFlight 받기</span>
-      </a>
-      <div class="sub-actions">
-        <button type="button" class="mini-btn js-toggle-qr" data-qr-target="qr-ios-tfapp-joy">QR 코드 보기</button>
-        <button type="button" class="mini-btn js-copy" data-copy-url="https://apps.apple.com/kr/app/testflight/id899247664" data-status-id="st-tfapp-joy">링크 복사</button>
-      </div>
-      <div id="st-tfapp-joy" class="status-box" role="status">App Store TestFlight 링크를 복사했어요.</div>
-      <div id="qr-ios-tfapp-joy" class="qr-drawer js-pc-open">
-        <p class="qr-drawer-cap">카메라로 스캔 → TestFlight 설치</p>
-        <div class="qr-frame">
-          <img class="qr-img" src="qr_testflight_app.png" width="176" height="176" alt="App Store TestFlight 설치 QR 코드">
-        </div>
-        <p class="qr-url" data-wrap-ok="url">apps.apple.com/kr/app/testflight/id899247664</p>
-        <a class="qr-dl-link" href="qr_testflight_app.png" download="CURATIO_1단계_TestFlight_QR.png">QR 이미지 저장</a>
-      </div>
-    </article>
-
-    <article class="step-card highlight">
-      <div class="step-head">
-        <span class="step-pill main">2단계 · 바로 설치</span>
-        <h2 class="step-title">Joy CURATIO 열어서 설치하기</h2>
-      </div>
-      <p class="step-desc">
-        아래 버튼을 누르면 TestFlight가 열려요. 화면에서 <b>[수락] → [설치]</b>를 누르면 홈 화면에 앱이 생겨요.
-      </p>
-      <a class="cta-btn" href="https://testflight.apple.com/join/zEf58m6t" target="_blank" rel="noopener">
-        <span>2. Joy CURATIO 바로 설치하기</span>
-      </a>
-      <div class="sub-actions">
-        <button type="button" class="mini-btn js-toggle-qr" data-qr-target="qr-ios-joy">QR 코드 보기</button>
-        <button type="button" class="mini-btn js-copy" data-copy-url="https://testflight.apple.com/join/zEf58m6t" data-status-id="st-ios-joy">링크 복사</button>
-      </div>
-      <div id="st-ios-joy" class="status-box" role="status">Joy CURATIO 설치 링크를 복사했어요! 아이폰 Safari 주소창에 붙여넣어 열어 주세요.</div>
-      <div id="qr-ios-joy" class="qr-drawer js-pc-open">
-        <p class="qr-drawer-cap">아이폰 카메라로 스캔 → Joy CURATIO 바로 참여</p>
-        <div class="qr-frame">
-          <img class="qr-img" src="qr_testflight.png" width="176" height="176" alt="Joy CURATIO 아이폰 TestFlight QR 코드">
-        </div>
-        <p class="qr-url" data-wrap-ok="url">testflight.apple.com/join/zEf58m6t</p>
-        <a class="qr-dl-link" href="qr_testflight.png" download="Joy_CURATIO_iPhone_QR.png">QR 이미지 저장</a>
-      </div>
-    </article>
-
-    <section class="faq-card" aria-label="아이폰 설치 자주 묻는 질문">
-      <h2>설치가 잘 안 될 때 확인해 보세요</h2>
-      <details class="faq-item">
-        <summary>2단계 설치 버튼이 안 열릴 때</summary>
-        <div class="faq-body">
-          1단계 <b>TestFlight 앱</b>이 아직 설치되지 않아서 그래요. 위 1단계 버튼으로 TestFlight를 먼저 설치한 뒤, 이 화면으로 돌아와 2단계를 다시 눌러 주세요.
-        </div>
-      </details>
-      <details class="faq-item">
-        <summary>카카오톡에서 눌렀는데 화면이 멈춰요</summary>
-        <div class="faq-body">
-          카카오톡 화면 오른쪽 아래 <b>⋮</b> 버튼을 눌러 <b>Safari(다른 브라우저)로 열기</b>를 선택한 뒤 진행해 주세요.
-        </div>
-      </details>
-    </section>
   </section>
 
-  <!-- ==================== 3-B. 아이폰 × Kyle CURATIO ==================== -->
-  <section id="flow-ios-kyle" class="flow-panel" role="tabpanel" aria-label="아이폰 Kyle CURATIO 설치 안내">
-    <div class="flow-summary">
-      <div class="flow-summary-icon" aria-hidden="true">
-        <img src="play_icon.png" alt="">
-      </div>
-      <div class="flow-summary-text">
-        <strong>아이폰 · Kyle CURATIO</strong>
-        <span>초대 없이 1단계 → 2단계 순서대로 누르면 1분 만에 끝나요.</span>
-      </div>
+  <!-- ==================== 4. 내부 테스트 계정 신청 폼 ==================== -->
+  <section id="tester-signup-card" class="card signup-card" aria-label="내부 테스트 계정 신청">
+    <div class="section-head">
+      <span class="brand-pill">내부 테스트 계정 신청</span>
+      <h2>이름 · 이메일 · 기기 등록하기</h2>
+      <p class="section-lead">초대 등록이 필요한 분은 아래에 남겨 주시면 담당자에게 바로 전달돼요.</p>
     </div>
 
-    <article class="step-card">
-      <div class="step-head">
-        <span class="step-pill soft">1단계 · 처음 1번만</span>
-        <h2 class="step-title">TestFlight 앱 먼저 받기</h2>
-      </div>
-      <p class="step-desc">
-        시험판 앱을 여는 Apple 공식 무료 앱이에요. 이미 설치되어 있다면 바로 2단계로 내려가세요.
-      </p>
-      <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">
-        <span>1. App Store에서 TestFlight 받기</span>
-      </a>
-      <div class="sub-actions">
-        <button type="button" class="mini-btn js-toggle-qr" data-qr-target="qr-ios-tfapp-kyle">QR 코드 보기</button>
-        <button type="button" class="mini-btn js-copy" data-copy-url="https://apps.apple.com/kr/app/testflight/id899247664" data-status-id="st-tfapp-kyle">링크 복사</button>
-      </div>
-      <div id="st-tfapp-kyle" class="status-box" role="status">App Store TestFlight 링크를 복사했어요.</div>
-      <div id="qr-ios-tfapp-kyle" class="qr-drawer js-pc-open">
-        <p class="qr-drawer-cap">카메라로 스캔 → TestFlight 설치</p>
-        <div class="qr-frame">
-          <img class="qr-img" src="qr_testflight_app.png" width="176" height="176" alt="App Store TestFlight 설치 QR 코드">
+    <form id="tester-signup-form" class="ts-form" novalidate>
+      <div class="ts-row-2">
+        <div class="ts-field">
+          <label class="ts-label" for="ts-name">이름</label>
+          <input id="ts-name" class="ts-input" name="name" type="text" maxlength="60" autocomplete="name" placeholder="예: 홍길동" required>
         </div>
-        <p class="qr-url" data-wrap-ok="url">apps.apple.com/kr/app/testflight/id899247664</p>
-        <a class="qr-dl-link" href="qr_testflight_app.png" download="CURATIO_1단계_TestFlight_QR.png">QR 이미지 저장</a>
-      </div>
-    </article>
 
-    <article class="step-card highlight">
-      <div class="step-head">
-        <span class="step-pill main">2단계 · 바로 설치</span>
-        <h2 class="step-title">Kyle CURATIO 열어서 설치하기</h2>
-      </div>
-      <p class="step-desc">
-        아래 버튼을 누르면 TestFlight가 열려요. 화면에서 <b>[수락] → [설치]</b>를 누르면 홈 화면에 앱이 생겨요.
-      </p>
-      <a class="cta-btn" href="https://testflight.apple.com/join/GBsNZ4tS" target="_blank" rel="noopener">
-        <span>2. Kyle CURATIO 바로 설치하기</span>
-      </a>
-      <div class="sub-actions">
-        <button type="button" class="mini-btn js-toggle-qr" data-qr-target="qr-ios-kyle">QR 코드 보기</button>
-        <button type="button" class="mini-btn js-copy" data-copy-url="https://testflight.apple.com/join/GBsNZ4tS" data-status-id="st-ios-kyle">링크 복사</button>
-      </div>
-      <div id="st-ios-kyle" class="status-box" role="status">Kyle CURATIO 설치 링크를 복사했어요! 아이폰 Safari 주소창에 붙여넣어 열어 주세요.</div>
-      <div id="qr-ios-kyle" class="qr-drawer js-pc-open">
-        <p class="qr-drawer-cap">아이폰 카메라로 스캔 → Kyle CURATIO 바로 참여</p>
-        <div class="qr-frame">
-          <img class="qr-img" src="qr_kyle_testflight.png" width="176" height="176" alt="Kyle CURATIO 아이폰 TestFlight QR 코드">
+        <div class="ts-field">
+          <span class="ts-label">휴대폰 선택</span>
+          <div class="ts-os-row" role="group" aria-label="휴대폰 종류 선택">
+            <button type="button" class="ts-os-btn" data-ts-os="android" aria-pressed="true">안드로이드</button>
+            <button type="button" class="ts-os-btn" data-ts-os="ios" aria-pressed="false">애플</button>
+          </div>
         </div>
-        <p class="qr-url" data-wrap-ok="url">testflight.apple.com/join/GBsNZ4tS</p>
-        <a class="qr-dl-link" href="qr_kyle_testflight.png" download="Kyle_CURATIO_iPhone_QR.png">QR 이미지 저장</a>
       </div>
-    </article>
 
-    <section class="faq-card" aria-label="아이폰 설치 자주 묻는 질문">
-      <h2>설치가 잘 안 될 때 확인해 보세요</h2>
-      <details class="faq-item">
-        <summary>2단계 설치 버튼이 안 열릴 때</summary>
-        <div class="faq-body">
-          1단계 <b>TestFlight 앱</b>이 아직 설치되지 않아서 그래요. 위 1단계 버튼으로 TestFlight를 먼저 설치한 뒤, 이 화면으로 돌아와 2단계를 다시 눌러 주세요.
-        </div>
-      </details>
-      <details class="faq-item">
-        <summary>카카오톡에서 눌렀는데 화면이 멈춰요</summary>
-        <div class="faq-body">
-          카카오톡 화면 오른쪽 아래 <b>⋮</b> 버튼을 눌러 <b>Safari(다른 브라우저)로 열기</b>를 선택한 뒤 진행해 주세요.
-        </div>
-      </details>
-    </section>
+      <div class="ts-field">
+        <label class="ts-label" for="ts-email">이메일</label>
+        <input id="ts-email" class="ts-input" name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" placeholder="예: name@gmail.com" required>
+        <p id="ts-email-hint" class="ts-hint">안드로이드는 Play 스토어용 Gmail 주소를 적어 주세요.</p>
+      </div>
+
+      <input id="ts-website" class="ts-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <p id="ts-error" class="ts-error" role="alert"></p>
+
+      <button id="ts-submit" class="ts-submit" type="submit">내부 테스트 계정 신청하기</button>
+    </form>
+
+    <div id="ts-done" class="ts-done" role="status" aria-live="polite">
+      <strong>신청이 접수되었어요!</strong>
+      <p id="ts-done-msg">담당자 채널로 바로 전달되었습니다. 초대 등록 후 안내해 드릴게요.</p>
+      <button id="ts-reset" class="ts-reset" type="button">다른 계정 추가로 신청하기</button>
+    </div>
   </section>
 
-  <!-- ==================== 3-C. 안드로이드 × Joy CURATIO ==================== -->
-  <section id="flow-android-joy" class="flow-panel" role="tabpanel" aria-label="안드로이드 Joy CURATIO 설치 안내">
-    <div class="flow-summary">
-      <div class="flow-summary-icon buddies" aria-hidden="true">
-        <img src="cura.svg" alt="">
-        <img src="tio.svg" alt="">
+  <!-- ==================== 5. 맨 아래: 간단 설치 방법 ==================== -->
+  <section class="card" aria-label="간단 설치 방법">
+    <div class="section-head">
+      <h2>간단 설치 방법 (1분)</h2>
+      <p class="section-lead">처음 설치하시는 분은 아래 순서만 따라 해 주세요.</p>
+    </div>
+
+    <div class="guide-grid">
+      <div class="guide-box">
+        <h3>아이폰 (TestFlight)</h3>
+        <ol class="steps">
+          <li>App Store에서 무료 앱 <b>TestFlight</b>를 먼저 받아요(최초 1회).</li>
+          <li>위 <b>아이폰 바로 설치</b> 버튼을 누르거나 QR 코드를 스캔해요.</li>
+          <li>TestFlight 화면에서 <b>[수락] → [설치]</b>를 누르면 끝이에요.</li>
+        </ol>
       </div>
-      <div class="flow-summary-text">
-        <strong>안드로이드 · Joy CURATIO</strong>
-        <span>초대받은 Gmail이 있으면 방법 A, 초대 없이 바로 해볼 분은 방법 B를 눌러 주세요.</span>
+
+      <div class="guide-box">
+        <h3>안드로이드 (Google Play)</h3>
+        <ol class="steps">
+          <li>휴대폰 Play 스토어에 <b>초대받은 Gmail</b>로 로그인해 주세요.</li>
+          <li>위 <b>안드로이드 설치</b> 버튼이나 QR을 열어 <b>[초대 수락]</b>을 눌러요.</li>
+          <li>이어서 나오는 <b>[Google Play에서 다운로드]</b>를 누르면 설치돼요.</li>
+        </ol>
       </div>
     </div>
 
-    <!-- 방법 A: Google Play -->
-    <article class="step-card highlight">
-      <div class="step-head">
-        <span class="step-pill main">방법 A · Google Play</span>
-        <h2 class="step-title">초대받은 Google 계정으로 설치</h2>
-      </div>
-      <ol class="mini-steps">
-        <li>
-          <span class="mini-dot" aria-hidden="true">1</span>
-          <span>휴대폰 Play 스토어에 <b>등록된 Gmail 계정</b>으로 로그인되어 있는지 확인해요.</span>
-        </li>
-        <li>
-          <span class="mini-dot" aria-hidden="true">2</span>
-          <span>아래 버튼을 눌러 <b>[초대 수락] → [Google Play에서 다운로드]</b>를 누르면 설치 끝!</span>
-        </li>
-      </ol>
-      <a class="cta-btn" href="https://play.google.com/apps/internaltest/4701309720911802874" target="_blank" rel="noopener">
-        <span>Google Play에서 초대 수락 · 설치</span>
-      </a>
-      <div class="sub-actions">
-        <button type="button" class="mini-btn js-toggle-qr" data-qr-target="qr-and-joy-play">QR 코드 보기</button>
-        <button type="button" class="mini-btn js-copy" data-copy-url="https://play.google.com/apps/internaltest/4701309720911802874" data-status-id="st-and-joy-play">링크 복사</button>
-      </div>
-      <div id="st-and-joy-play" class="status-box" role="status">Joy Google Play 초대 링크를 복사했어요! 안드로이드 크롬에 붙여넣어 열어 주세요.</div>
-      <div id="qr-and-joy-play" class="qr-drawer js-pc-open">
-        <p class="qr-drawer-cap">안드로이드 카메라로 스캔 → Google Play 초대 열기</p>
-        <div class="qr-frame">
-          <img class="qr-img" src="qr_joy_play.png" width="176" height="176" alt="Joy CURATIO Google Play QR 코드">
-        </div>
-        <p class="qr-url" data-wrap-ok="url">play.google.com/apps/internaltest/4701309720911802874</p>
-        <a class="qr-dl-link" href="qr_joy_play.png" download="Joy_CURATIO_GooglePlay_QR.png">QR 이미지 저장</a>
-      </div>
-    </article>
-
-    <!-- 방법 B: APK 바로 설치 -->
-    <article class="step-card">
-      <div class="step-head">
-        <span class="step-pill soft">방법 B · 초대 없이 바로 설치</span>
-        <h2 class="step-title">설치 파일(APK)로 바로 설치하기</h2>
-      </div>
-      <p class="step-desc">
-        이메일 초대를 받지 않았거나, Play 스토어에서 “앱을 찾을 수 없음”이 뜨면 아래 버튼으로 누구나 바로 설치할 수 있어요.
-      </p>
-      <a id="apk-dl-btn" class="sec-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
-        <span>설치 파일 바로 내려받기 (APK · 93 MB)</span>
-      </a>
-      <div id="st-apk-dl" class="status-box" role="status">
-        다운로드를 시작했어요! 완료되면 화면 위 알림바에서 <b>CURATIO_android.apk</b>를 눌러 <b>[이 출처 허용] → [설치]</b>를 눌러 주세요.
-      </div>
-      <div class="sub-actions">
-        <button type="button" class="mini-btn js-toggle-qr" data-qr-target="qr-and-joy-apk">QR 코드 보기</button>
-        <button type="button" class="mini-btn js-copy" data-copy-url="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" data-status-id="st-and-joy-apk">링크 복사</button>
-      </div>
-      <div id="st-and-joy-apk" class="status-box" role="status">Joy 설치 파일(APK) 주소를 복사했어요!</div>
-      <div id="qr-and-joy-apk" class="qr-drawer js-pc-open">
-        <p class="qr-drawer-cap">안드로이드 카메라로 스캔 → 설치 파일(APK) 바로 받기</p>
-        <div class="qr-frame">
-          <img class="qr-img" src="qr_joy_apk.png" width="176" height="176" alt="Joy CURATIO APK 다운로드 QR 코드">
-        </div>
-        <p class="qr-url" data-wrap-ok="url">github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk</p>
-        <a class="qr-dl-link" href="qr_joy_apk.png" download="Joy_CURATIO_APK_QR.png">QR 이미지 저장</a>
-      </div>
-      <div class="warn-tip">
-        <strong>최신 갤럭시에서 설치가 막히나요?</strong>
-        시험판 설치 파일이라 뜨는 안내예요. 휴대폰 <b>[설정] → [보안 및 개인정보 보호] → [보안 위험 자동 차단]</b>을 잠시 끈 뒤 설치하고, 끝나면 다시 켜 주세요.
-      </div>
-    </article>
-
-    <section class="faq-card" aria-label="안드로이드 설치 자주 묻는 질문">
-      <h2>설치가 잘 안 될 때 확인해 보세요</h2>
-      <details class="faq-item">
-        <summary>Google Play에서 “앱을 찾을 수 없음”이 떠요</summary>
-        <div class="faq-body">
-          초대받은 Gmail과 휴대폰에 로그인된 Google 계정이 다를 때 나타나요. Play 스토어 오른쪽 위 프로필 아이콘을 눌러 초대받은 계정으로 바꾸거나, 위 <b>방법 B(설치 파일 바로 받기)</b>로 초대 없이 바로 설치해 보세요.
-        </div>
-      </details>
-      <details class="faq-item">
-        <summary>카카오톡에서 눌렀는데 다운로드가 안 돼요</summary>
-        <div class="faq-body">
-          오른쪽 아래 <b>⋮</b> → <b>다른 브라우저(크롬)로 열기</b>를 누른 뒤 진행하면 정상적으로 내려받아집니다.
-        </div>
-      </details>
-    </section>
-  </section>
-
-  <!-- ==================== 3-D. 안드로이드 × Kyle CURATIO ==================== -->
-  <section id="flow-android-kyle" class="flow-panel" role="tabpanel" aria-label="안드로이드 Kyle CURATIO 설치 안내">
-    <div class="flow-summary">
-      <div class="flow-summary-icon" aria-hidden="true">
-        <img src="play_icon.png" alt="">
-      </div>
-      <div class="flow-summary-text">
-        <strong>안드로이드 · Kyle CURATIO (Google Play 초대)</strong>
-        <span>등록된 Gmail 계정으로 로그인한 뒤 아래 버튼을 눌러 설치해요.</span>
-      </div>
-    </div>
-
-    <article class="step-card highlight">
-      <div class="step-head">
-        <span class="step-pill main">1 → 2단계 · Google Play</span>
-        <h2 class="step-title">초대 수락하고 스토어에서 설치하기</h2>
-      </div>
-      <ol class="mini-steps">
-        <li>
-          <span class="mini-dot" aria-hidden="true">1</span>
-          <span>휴대폰 Play 스토어 오른쪽 위 프로필이 <b>초대받은 Gmail 계정</b>인지 확인해요.</span>
-        </li>
-        <li>
-          <span class="mini-dot" aria-hidden="true">2</span>
-          <span>아래 버튼을 눌러 열린 화면에서 <b>[초대 수락]</b>을 눌러 주세요.</span>
-        </li>
-        <li>
-          <span class="mini-dot" aria-hidden="true">3</span>
-          <span>이어서 나오는 <b>[Google Play에서 다운로드]</b>를 누르면 홈 화면에 앱이 설치돼요.</span>
-        </li>
-      </ol>
-      <a class="cta-btn" href="https://play.google.com/apps/internaltest/4701698777237815705" target="_blank" rel="noopener">
-        <span>Google Play에서 초대 수락 · 설치</span>
-      </a>
-      <div class="sub-actions">
-        <button type="button" class="mini-btn js-toggle-qr" data-qr-target="qr-and-kyle-play">QR 코드 보기</button>
-        <button type="button" class="mini-btn js-copy" data-copy-url="https://play.google.com/apps/internaltest/4701698777237815705" data-status-id="st-and-kyle-play">링크 복사</button>
-      </div>
-      <div id="st-and-kyle-play" class="status-box" role="status">Kyle Google Play 초대 링크를 복사했어요! 안드로이드 크롬에 붙여넣어 열어 주세요.</div>
-      <div id="qr-and-kyle-play" class="qr-drawer js-pc-open">
-        <p class="qr-drawer-cap">안드로이드 카메라로 스캔 → Google Play 초대 열기</p>
-        <div class="qr-frame">
-          <img class="qr-img" src="qr_play.png" width="176" height="176" alt="Kyle CURATIO Google Play QR 코드">
-        </div>
-        <p class="qr-url" data-wrap-ok="url">play.google.com/apps/internaltest/4701698777237815705</p>
-        <a class="qr-dl-link" href="qr_play.png" download="Kyle_CURATIO_GooglePlay_QR.png">QR 이미지 저장</a>
-      </div>
-    </article>
-
-    <section class="faq-card" aria-label="안드로이드 Kyle 설치 자주 묻는 질문">
-      <h2>설치가 잘 안 될 때 확인해 보세요</h2>
-      <details class="faq-item">
-        <summary>Google Play에서 “앱을 찾을 수 없음”이 떠요</summary>
-        <div class="faq-body">
-          초대된 이메일과 휴대폰 브라우저·Play 스토어에 로그인된 Google 계정이 다를 때 나타나요. 화면 오른쪽 위 프로필을 눌러 초대받은 Google 계정으로 바꾼 뒤 다시 열어 주세요.
-        </div>
-      </details>
-      <details class="faq-item">
-        <summary>카카오톡에서 눌렀는데 화면이 안 열려요</summary>
-        <div class="faq-body">
-          오른쪽 아래 <b>⋮</b> → <b>다른 브라우저(크롬)로 열기</b>를 선택한 뒤 다시 시도해 주세요.
-        </div>
-      </details>
-    </section>
-  </section>
-
-  <!-- ==================== 4. 공용 QR 코드 & 한 장 안내표 링크 ==================== -->
-  <section class="card qr-hub" aria-label="QR 코드로 공유 및 열기">
-    <h2>다른 휴대폰으로 바로 열기 (QR)</h2>
-    <p class="qr-hub-lead">PC로 보고 계시거나 주변 분께 알려 줄 때 휴대폰 카메라로 스캔해 주세요.</p>
-
-    <div class="qr-tabs" role="tablist" aria-label="공유 QR 종류 선택">
-      <button type="button" class="qr-tab" role="tab" aria-selected="true" data-hub-qr="all">전체 통합</button>
-      <button type="button" class="qr-tab" role="tab" aria-selected="false" data-hub-qr="ios">아이폰</button>
-      <button type="button" class="qr-tab" role="tab" aria-selected="false" data-hub-qr="android">안드로이드</button>
-    </div>
-
-    <div class="qr-frame">
-      <img id="hub-qr-img" class="qr-img" src="qr.png" width="176" height="176" alt="CURATIO 설치 안내 페이지 통합 QR 코드">
-    </div>
-    <p id="hub-qr-url" class="qr-url" data-wrap-ok="url">joydnabank.github.io/curatio-download/</p>
-
-    <div class="qr-hub-actions">
-      <a id="hub-qr-dl" class="sec-btn" href="qr.png" download="CURATIO_전체설치_QR.png">이 QR 이미지 저장하기</a>
-      <a class="tonal-btn" href="qr.html">전체 QR 한눈에 모아보기 · 인쇄용 안내표</a>
+    <div class="guide-tip">
+      <strong>설치가 막힐 때 확인해 주세요</strong>
+      Play 스토어에서 “앱을 찾을 수 없음”이 뜨면 초대받은 Gmail 계정으로 전환해 주세요. Joy APK 설치가 갤럭시에서 막히면 <b>[설정] → [보안 및 개인정보 보호] → [보안 위험 자동 차단]</b>을 잠시 끈 뒤 설치해 주세요.
     </div>
   </section>
 
@@ -1290,11 +1118,8 @@
   (function () {
     var ua = navigator.userAgent || '';
     var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    var isAndroid = /Android/i.test(ua);
     var isKakao = /KAKAOTALK/i.test(ua);
-    var isDesktop = !isIOS && !isAndroid;
 
-    // Show KakaoTalk rescue banner immediately on top
     if (isKakao) {
       var kb = document.getElementById('kakao-banner');
       if (kb) kb.classList.add('show');
@@ -1306,141 +1131,58 @@
       });
     }
 
-    // State: os ('ios' | 'android') and ver ('joy' | 'kyle')
-    var state = {
-      os: isAndroid ? 'android' : 'ios',
-      ver: 'joy'
+    // ==================== JOY / KYLE TAB SWITCHING ====================
+    var currentVer = 'joy';
+    var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.tab-btn[data-tab]'));
+    var panels = {
+      joy: document.getElementById('panel-joy'),
+      kyle: document.getElementById('panel-kyle')
     };
 
-    var detectText = document.getElementById('detect-text');
-    if (detectText) {
-      if (isIOS) {
-        detectText.textContent = '아이폰으로 접속하셨어요 · 아이폰 설치 순서를 먼저 보여 드려요';
-      } else if (isAndroid) {
-        detectText.textContent = '안드로이드로 접속하셨어요 · 안드로이드 설치 순서를 먼저 보여 드려요';
-      } else {
-        detectText.textContent = 'PC로 보고 계세요 · 휴대폰 카메라로 아래 QR을 스캔해 보세요';
-      }
-    }
-
-    // On PC/Desktop, open step QR drawers by default so users can scan right away
-    if (isDesktop) {
-      document.querySelectorAll('.js-pc-open').forEach(function (el) {
-        el.classList.add('open');
-      });
-      document.querySelectorAll('.js-toggle-qr').forEach(function (btn) {
-        btn.textContent = 'QR 코드 접기';
-      });
-    }
-
-    var osBtns = Array.prototype.slice.call(document.querySelectorAll('.os-btn[data-os]'));
-    var verBtns = Array.prototype.slice.call(document.querySelectorAll('.ver-btn[data-ver]'));
-    var joyDesc = document.getElementById('ver-joy-desc');
-    var kyleDesc = document.getElementById('ver-kyle-desc');
-
-    function render(pushUrl) {
-      osBtns.forEach(function (btn) {
-        var active = btn.getAttribute('data-os') === state.os;
+    function selectTab(ver, pushUrl) {
+      currentVer = panels[ver] ? ver : 'joy';
+      tabBtns.forEach(function (btn) {
+        var active = btn.getAttribute('data-tab') === currentVer;
         btn.setAttribute('aria-selected', active ? 'true' : 'false');
         btn.setAttribute('tabindex', active ? '0' : '-1');
       });
-
-      verBtns.forEach(function (btn) {
-        var active = btn.getAttribute('data-ver') === state.ver;
-        btn.setAttribute('aria-selected', active ? 'true' : 'false');
-        btn.setAttribute('tabindex', active ? '0' : '-1');
+      Object.keys(panels).forEach(function (k) {
+        if (panels[k]) panels[k].classList.toggle('active', k === currentVer);
       });
-
-      if (joyDesc && kyleDesc) {
-        if (state.os === 'ios') {
-          joyDesc.textContent = '바로 설치 가능';
-          kyleDesc.textContent = '바로 설치 가능';
-        } else {
-          joyDesc.textContent = 'Play · APK 설치';
-          kyleDesc.textContent = 'Play 초대 필요';
-        }
-      }
-
-      var targetId = 'flow-' + state.os + '-' + state.ver;
-      document.querySelectorAll('.flow-panel').forEach(function (panel) {
-        panel.classList.toggle('active', panel.id === targetId);
-      });
-
       if (pushUrl && history && history.replaceState) {
-        var q = '?os=' + state.os + '&v=' + state.ver;
-        history.replaceState(state, '', location.pathname + q);
+        history.replaceState({ tab: currentVer }, '', location.pathname + '#' + currentVer);
       }
     }
 
     function syncFromUrl() {
       var params = new URLSearchParams(location.search);
-      var qOs = (params.get('os') || '').toLowerCase();
-      var qVer = (params.get('v') || params.get('tab') || '').toLowerCase();
+      var q = (params.get('v') || params.get('tab') || '').toLowerCase();
       var h = (location.hash || '').replace('#', '').toLowerCase();
-
-      if (qOs === 'ios' || qOs === 'iphone' || h === 'ios' || h === 'iphone' || h === 'iphone-guide' || h === 'kyle-ios-guide' || h === 'kyle-ios-lock' || h === 'landing-iphone-open') {
-        state.os = 'ios';
-      } else if (qOs === 'android' || qOs === 'play' || h === 'android') {
-        state.os = 'android';
+      if (q === 'kyle' || q === 'play' || h === 'kyle' || h === 'play' || h === 'kyle-ios-guide') {
+        selectTab('kyle', false);
+      } else {
+        selectTab('joy', false);
       }
-
-      if (qVer === 'kyle' || qVer === 'play' || h === 'kyle' || h === 'play' || h === 'kyle-ios-guide' || h === 'kyle-ios-lock') {
-        state.ver = 'kyle';
-      } else if (qVer === 'joy' || qVer === 'direct' || h === 'joy' || h === 'direct' || h === 'iphone-guide') {
-        state.ver = 'joy';
-      }
-
-      render(false);
     }
 
-    osBtns.forEach(function (btn, idx) {
+    tabBtns.forEach(function (btn, idx) {
       btn.addEventListener('click', function () {
-        state.os = btn.getAttribute('data-os');
-        render(true);
+        selectTab(btn.getAttribute('data-tab'), true);
       });
       btn.addEventListener('keydown', function (e) {
         if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
           e.preventDefault();
-          var next = osBtns[(idx + 1) % osBtns.length];
+          var next = tabBtns[(idx + 1) % tabBtns.length];
           next.focus();
-          state.os = next.getAttribute('data-os');
-          render(true);
+          selectTab(next.getAttribute('data-tab'), true);
         }
       });
     });
 
-    verBtns.forEach(function (btn, idx) {
-      btn.addEventListener('click', function () {
-        state.ver = btn.getAttribute('data-ver');
-        render(true);
-      });
-      btn.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-          e.preventDefault();
-          var next = verBtns[(idx + 1) % verBtns.length];
-          next.focus();
-          state.ver = next.getAttribute('data-ver');
-          render(true);
-        }
-      });
-    });
-
-    window.addEventListener('popstate', syncFromUrl);
     window.addEventListener('hashchange', syncFromUrl);
     syncFromUrl();
 
-    // QR drawer toggle buttons
-    document.querySelectorAll('.js-toggle-qr').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var target = document.getElementById(btn.getAttribute('data-qr-target'));
-        if (!target) return;
-        var willOpen = !target.classList.contains('open');
-        target.classList.toggle('open', willOpen);
-        btn.textContent = willOpen ? 'QR 코드 접기' : 'QR 코드 보기';
-      });
-    });
-
-    // Copy buttons
+    // ==================== COPY & APK FEEDBACK ====================
     document.querySelectorAll('.js-copy').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var url = btn.getAttribute('data-copy-url');
@@ -1450,15 +1192,14 @@
         }
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(url).then(done).catch(function () {
-            window.prompt('아래 링크를 복사해 주세요.', url);
+            window.prompt('아래 주소를 복사해 주세요.', url);
           });
         } else {
-          window.prompt('아래 링크를 복사해 주세요.', url);
+          window.prompt('아래 주소를 복사해 주세요.', url);
         }
       });
     });
 
-    // APK download feedback
     var apkBtn = document.getElementById('apk-dl-btn');
     var apkStatus = document.getElementById('st-apk-dl');
     if (apkBtn && apkStatus) {
@@ -1467,45 +1208,133 @@
       });
     }
 
-    // Bottom QR Hub tabs
-    var HUB_QR = {
-      all: {
-        img: 'qr.png',
-        alt: 'CURATIO 설치 안내 페이지 통합 QR 코드',
-        url: 'joydnabank.github.io/curatio-download/',
-        dl: 'CURATIO_전체설치_QR.png'
-      },
-      ios: {
-        img: 'qr_ios.png',
-        alt: 'CURATIO 아이폰 전용 설치 안내 QR 코드',
-        url: 'joydnabank.github.io/curatio-download/?os=ios',
-        dl: 'CURATIO_아이폰전용_QR.png'
-      },
-      android: {
-        img: 'qr_android.png',
-        alt: 'CURATIO 안드로이드 전용 설치 안내 QR 코드',
-        url: 'joydnabank.github.io/curatio-download/?os=android',
-        dl: 'CURATIO_안드로이드전용_QR.png'
+    // ==================== INTERNAL TESTER SIGNUP FORM ====================
+    var TESTER_SIGNUP_API = 'https://apijoy-production.up.railway.app/public/tester-signup';
+    var tsForm = document.getElementById('tester-signup-form');
+    var tsName = document.getElementById('ts-name');
+    var tsEmail = document.getElementById('ts-email');
+    var tsEmailHint = document.getElementById('ts-email-hint');
+    var tsWebsite = document.getElementById('ts-website');
+    var tsSubmit = document.getElementById('ts-submit');
+    var tsError = document.getElementById('ts-error');
+    var tsDone = document.getElementById('ts-done');
+    var tsDoneMsg = document.getElementById('ts-done-msg');
+    var tsReset = document.getElementById('ts-reset');
+    var tsOsBtns = Array.prototype.slice.call(document.querySelectorAll('.ts-os-btn[data-ts-os]'));
+    var formPlatform = isIOS ? 'ios' : 'android';
+
+    function setFormPlatform(os) {
+      formPlatform = os === 'ios' ? 'ios' : 'android';
+      tsOsBtns.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', btn.getAttribute('data-ts-os') === formPlatform ? 'true' : 'false');
+      });
+      if (tsEmail && tsEmailHint) {
+        if (formPlatform === 'ios') {
+          tsEmail.placeholder = '예: name@icloud.com';
+          tsEmailHint.textContent = '애플은 App Store(Apple ID) 이메일 주소를 적어 주세요.';
+        } else {
+          tsEmail.placeholder = '예: name@gmail.com';
+          tsEmailHint.textContent = '안드로이드는 Play 스토어용 Gmail 주소를 적어 주세요.';
+        }
       }
-    };
+    }
 
-    var hubTabs = Array.prototype.slice.call(document.querySelectorAll('.qr-tab[data-hub-qr]'));
-    var hubImg = document.getElementById('hub-qr-img');
-    var hubUrl = document.getElementById('hub-qr-url');
-    var hubDl = document.getElementById('hub-qr-dl');
+    setFormPlatform(formPlatform);
 
-    hubTabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        var key = tab.getAttribute('data-hub-qr');
-        var item = HUB_QR[key] || HUB_QR.all;
-        hubTabs.forEach(function (t) {
-          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
-        });
-        if (hubImg) { hubImg.src = item.img; hubImg.alt = item.alt; }
-        if (hubUrl) { hubUrl.textContent = item.url; }
-        if (hubDl) { hubDl.href = item.img; hubDl.setAttribute('download', item.dl); }
+    tsOsBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setFormPlatform(btn.getAttribute('data-ts-os'));
       });
     });
+
+    function showFormError(msg) {
+      if (!tsError) return;
+      tsError.textContent = msg;
+      tsError.classList.add('show');
+    }
+
+    function clearFormError() {
+      if (!tsError) return;
+      tsError.textContent = '';
+      tsError.classList.remove('show');
+    }
+
+    if (tsForm) {
+      tsForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        clearFormError();
+
+        var nameVal = tsName ? tsName.value.trim() : '';
+        var emailVal = tsEmail ? tsEmail.value.trim() : '';
+        var hpVal = tsWebsite ? tsWebsite.value.trim() : '';
+
+        if (!nameVal) {
+          showFormError('이름을 입력해 주세요.');
+          if (tsName) tsName.focus();
+          return;
+        }
+        if (!emailVal || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+          showFormError('올바른 이메일 주소를 입력해 주세요.');
+          if (tsEmail) tsEmail.focus();
+          return;
+        }
+
+        if (tsSubmit) {
+          tsSubmit.disabled = true;
+          tsSubmit.textContent = '신청 보내는 중...';
+        }
+
+        fetch(TESTER_SIGNUP_API, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: nameVal,
+            email: emailVal,
+            platform: formPlatform,
+            appVersion: currentVer,
+            website: hpVal
+          })
+        })
+          .then(function (res) {
+            return res.json().catch(function () { return {}; }).then(function (data) {
+              return { ok: res.ok, status: res.status, data: data };
+            });
+          })
+          .then(function (r) {
+            if (!r.ok || !r.data || !r.data.ok) {
+              var msg = (r.data && r.data.message) || '전송 서버 연결을 준비 중이에요. 잠시 후 다시 시도해 주세요.';
+              showFormError(msg);
+              return;
+            }
+            tsForm.style.display = 'none';
+            if (tsDoneMsg) {
+              tsDoneMsg.textContent =
+                nameVal + ' 님 (' + (formPlatform === 'ios' ? '애플' : '안드로이드') + ') 신청이 접수되었어요. 담당자 확인 후 초대 안내를 드릴게요.';
+            }
+            if (tsDone) tsDone.classList.add('show');
+          })
+          .catch(function () {
+            showFormError('전송 서버에 연결하지 못했어요. 잠시 후 다시 시도해 주세요.');
+          })
+          .finally(function () {
+            if (tsSubmit) {
+              tsSubmit.disabled = false;
+              tsSubmit.textContent = '내부 테스트 계정 신청하기';
+            }
+          });
+      });
+    }
+
+    if (tsReset && tsForm && tsDone) {
+      tsReset.addEventListener('click', function () {
+        tsForm.reset();
+        clearFormError();
+        tsDone.classList.remove('show');
+        tsForm.style.display = 'flex';
+        setFormPlatform(formPlatform);
+        if (tsName) tsName.focus();
+      });
+    }
   })();
 </script>
 </body>
