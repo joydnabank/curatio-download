@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CURATIO 설치 안내 (Joy CURATIO · Kyle CURATIO)</title>
-<meta name="description" content="내 하루를 챙기는 메이트, 큐라시오 — Joy CURATIO · Kyle CURATIO 버전 선택 및 iPhone 테스트 초대 안내">
+<meta name="description" content="내 하루를 챙기는 메이트, 큐라시오 — Joy CURATIO (Android · iPhone 오픈 베타) · Kyle CURATIO 설치 안내">
 <meta name="theme-color" content="#0B7F70">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CURATIO 설치 안내 (Joy · Kyle)">
-<meta property="og:description" content="내 하루를 챙기는 메이트, 큐라시오 — Joy CURATIO · Kyle CURATIO 버전 선택 및 iPhone 테스트 초대 안내">
+<meta property="og:description" content="내 하루를 챙기는 메이트, 큐라시오 — Joy CURATIO (Android · iPhone 오픈 베타) · Kyle CURATIO 설치 안내">
 <meta property="og:image" content="https://joydnabank.github.io/curatio-download/icon.png">
 <meta property="og:url" content="https://joydnabank.github.io/curatio-download/">
 <link rel="icon" type="image/png" href="icon.png">
@@ -186,6 +186,22 @@
     line-height: 1.3;
   }
 
+  .open-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 3px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--teal-soft);
+    border: 1px solid #B7E4DA;
+    color: var(--teal-ink);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
   .choice-cta {
     display: inline-flex;
     align-items: center;
@@ -212,6 +228,33 @@
   .ios-lock-card {
     border: 1.5px solid #DCE3E9;
     background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFD 100%);
+  }
+
+  .ios-open-card {
+    border: 1.5px solid #B7E4DA;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F4FBF9 100%);
+  }
+
+  .ios-open-card h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.35;
+  }
+
+  .open-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--teal-soft);
+    border: 1px solid #B7E4DA;
+    color: var(--teal-ink);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
   }
 
   .lock-pill {
@@ -621,6 +664,27 @@
     line-height: 1.55;
   }
 
+  .notice.info {
+    background: var(--teal-soft);
+    border-color: #B7E4DA;
+    color: var(--teal-ink);
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-actions .sec-btn {
+    margin-top: 0;
+  }
+
+  .qr-inline {
+    text-align: center;
+    margin: 18px 0 4px;
+  }
+
   .notice strong {
     display: block;
     font-size: 14.5px;
@@ -662,6 +726,7 @@
     background: var(--teal);
     color: #FFFFFF;
     text-decoration: none;
+    text-align: center;
     font-size: 16.5px;
     font-weight: 700;
     box-shadow: 0 8px 20px rgba(11, 127, 112, 0.22);
@@ -765,6 +830,7 @@
     border: 1.5px solid var(--teal);
     color: var(--teal-ink);
     text-decoration: none;
+    text-align: center;
     font-family: inherit;
     font-size: 14.5px;
     font-weight: 700;
@@ -1074,7 +1140,7 @@
     .choice-buddy { width: 50px; height: 50px; }
     .choice-name { font-size: 15px; }
     .choice-desc { font-size: 11.5px; }
-    .lock-chip { font-size: 10.5px; padding: 3px 7px; }
+    .lock-chip, .open-chip { font-size: 10.5px; padding: 3px 7px; }
     .tab-btn { padding: 6px 6px; gap: 5px; }
     .tab-thumb { width: 20px; height: 20px; }
     .tab-title { font-size: 12.5px; }
@@ -1099,13 +1165,12 @@
         </div>
         <div class="choice-info">
           <span class="choice-name">Joy CURATIO</span>
-          <span class="choice-desc">Android · APK 설치</span>
-          <span class="lock-chip">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          <span class="choice-desc">Android · iPhone</span>
+          <span class="open-chip">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
             </svg>
-            <span>iPhone 테스트 전용</span>
+            <span>iPhone 오픈 베타</span>
           </span>
         </div>
         <span class="choice-cta">
@@ -1140,18 +1205,46 @@
       </button>
     </div>
 
-    <!-- iPhone 테스트 잠금 & 2단계 초대 메일 안내 (첫 화면 핵심 안내) -->
-    <section id="landing-iphone-guide" class="card ios-lock-card" aria-label="iPhone 테스트 초대 안내">
+    <!-- Joy CURATIO iPhone 오픈 베타 바로 설치 안내 -->
+    <section id="landing-joy-open" class="card ios-open-card" aria-label="Joy CURATIO iPhone 오픈 베타 설치">
+      <div class="open-pill">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+        <span>Joy CURATIO (iPhone) · 오픈 베타 참여 가능</span>
+      </div>
+      <h2>Joy CURATIO, iPhone도 바로 설치해요</h2>
+      <p class="ios-lock-lead">
+        초대 메일 없이 <b>TestFlight 공개 링크</b>로 바로 참여할 수 있어요. App Store에서 <b>TestFlight</b> 앱을 설치한 뒤 아래 버튼을 눌러 주세요.
+      </p>
+
+      <a id="landing-tf-btn" class="cta-btn" href="https://testflight.apple.com/join/zEf58m6t" target="_blank" rel="noopener">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+          <polyline points="15 3 21 3 21 9"/>
+          <line x1="10" y1="14" x2="21" y2="3"/>
+        </svg>
+        <span>TestFlight로 바로 참여하기</span>
+      </a>
+
+      <div class="ios-lock-actions">
+        <button type="button" class="sec-btn js-go-joy-iphone">iPhone 설치 방법 · QR 코드 보기</button>
+        <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 먼저 받기</a>
+      </div>
+    </section>
+
+    <!-- Kyle CURATIO iPhone 테스트 잠금 & 2단계 초대 메일 안내 -->
+    <section id="landing-iphone-guide" class="card ios-lock-card" aria-label="Kyle CURATIO iPhone 테스트 초대 안내">
       <div class="lock-pill">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
           <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
         </svg>
-        <span>iPhone (iOS) · 내부 테스트 잠금 중</span>
+        <span>Kyle CURATIO (iPhone) · 내부 테스트 잠금 중</span>
       </div>
-      <h2>iPhone은 초대 메일을 먼저 수락해 주세요</h2>
+      <h2>Kyle CURATIO 아이폰은 초대 메일을 먼저 수락해 주세요</h2>
       <p class="ios-lock-lead">
-        iPhone 버전은 아직 내부 테스트 단계라 바로 다운로드가 잠겨 있어요.
+        Kyle CURATIO(Curatio_K) iPhone 버전은 아직 내부 테스트 단계라 바로 다운로드가 잠겨 있어요.
         메일함에서 <b>1단계 팀 초대 메일을 먼저 수락</b>해 주셔야 <b>2단계 TestFlight 앱 설치 초대</b>를 보내드릴 수 있습니다.
       </p>
 
@@ -1231,7 +1324,7 @@
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
             <polyline points="22,6 12,13 2,6"/>
           </svg>
-          <span>아직 메일이 없다면? iPhone 초대 신청하기</span>
+          <span>아직 메일이 없다면? Kyle iPhone 초대 신청하기</span>
         </button>
         <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 먼저 받기</a>
       </div>
@@ -1384,17 +1477,57 @@
           </svg>
           <span>iPhone (Curatio_K) · 테스트 초대 전용</span>
         </div>
-        <h2>iPhone은 초대 메일 수락 후 TestFlight로 설치해요</h2>
+        <h2>iPhone 테스트 초대 신청</h2>
         <p class="tf-lead">
-          1단계 <b>Apple Developer 팀 초대 메일</b>을 먼저 수락해 주셔야 2단계 <b>Curatio_K TestFlight 초대 메일</b>을 보내드릴 수 있습니다.
+          Apple ID 이메일을 남겨 주시면 <b>1단계 팀 초대 메일</b>을 보내드립니다. 메일을 수락해 주셔야 <b>2단계 Curatio_K TestFlight 초대</b>를 드릴 수 있어요.
         </p>
+
+        <form id="tf-form" class="tf-form" novalidate>
+          <div class="tf-field">
+            <label class="tf-label" for="tf-name">이름 또는 닉네임 (선택)</label>
+            <input id="tf-name" class="tf-input" type="text" maxlength="40" placeholder="예: 홍길동" autocomplete="name">
+          </div>
+          <div class="tf-field">
+            <label class="tf-label" for="tf-email">Apple ID 이메일 *</label>
+            <input id="tf-email" class="tf-input" type="email" required placeholder="example@icloud.com" autocomplete="email" inputmode="email">
+          </div>
+          <button id="tf-submit" class="tf-submit" type="submit">TestFlight 초대 신청하기</button>
+          <div id="tf-error" class="tf-error" role="alert"></div>
+        </form>
+
+        <div id="tf-thanks" class="tf-thanks" role="status">
+          <div class="tf-thanks-buddies" aria-hidden="true">
+            <img src="play_icon.png" alt="" style="border-radius:11px;">
+          </div>
+          <strong>신청해 주셔서 진심으로 감사합니다!</strong>
+          <p>입력해 주신 <b id="tf-thanks-email"></b> 주소로 먼저 Apple 팀 초대 메일을 보내드릴게요. 메일 수락이 완료되면 TestFlight 앱 초대를 이어서 보내드립니다.</p>
+          <button id="tf-again" class="tf-again" type="button">다른 이메일 추가 신청</button>
+        </div>
+
+        <hr class="tf-divider">
+
+        <h2>초대받은 뒤 설치 방법</h2>
+        <ol class="steps">
+          <li>
+            <strong>1단계 팀 초대 메일 수락 (3일 이내)</strong>
+            <b>Apple Developer</b>에서 온 초대 메일의 <b>Accept invitation</b>을 눌러 먼저 수락해 주세요.
+          </li>
+          <li>
+            <strong>TestFlight 앱 설치 및 2단계 메일 확인</strong>
+            App Store에서 무료 앱 <b>TestFlight</b>를 설치한 뒤, 이어서 도착하는 <b>TestFlight 앱 초대 메일</b>을 열어 주세요.
+          </li>
+          <li>
+            <strong>수락 후 설치하기</strong>
+            TestFlight 화면에서 <b>수락 → 설치</b>를 누르면 홈 화면에 CURATIO 앱이 설치됩니다.
+          </li>
+        </ol>
+
         <button type="button" class="sec-btn js-go-landing-ios">초대 메일 예시 화면 확인하기</button>
-        <button type="button" class="sec-btn primary js-go-iphone-form">iPhone 초대 메일 신청하기</button>
         <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 열기</a>
       </section>
     </div>
 
-    <!-- ==================== TAB: Joy CURATIO (APK + iPhone TestFlight 잠금/신청) ==================== -->
+    <!-- ==================== TAB: Joy CURATIO (Android APK + iPhone TestFlight 오픈 베타) ==================== -->
     <div id="panel-joy" class="tab-panel" role="tabpanel" aria-labelledby="tab-joy">
       <section class="card hero">
         <div class="buddies" aria-hidden="true">
@@ -1405,49 +1538,112 @@
         <span class="brand-pill">CURATIO</span>
         <h1>Joy CURATIO</h1>
         <p class="subtitle">내 하루를 챙기는 메이트, 큐라시오</p>
-        <div class="meta-chip">v1.0.0 (빌드 15) · 93 MB · 2026.12.21</div>
+        <div class="meta-chip">Android v1.0.0 · iPhone v1.0.1 (오픈 베타)</div>
 
         <div id="kakao-notice-joy" class="notice" role="region" aria-label="카카오톡 안내">
-          <strong>카카오톡 안에서는 다운로드가 막힐 수 있어요</strong>
-          아래 버튼을 눌러 크롬 등 외부 브라우저로 연 뒤 다운로드해 주세요.
-          <button class="notice-btn js-open-external" type="button">외부 브라우저(크롬)로 열기</button>
+          <strong>카카오톡 안에서는 다운로드나 링크 열기가 막힐 수 있어요</strong>
+          아래 버튼을 눌러 크롬·사파리 등 외부 브라우저로 연 뒤 진행해 주세요.
+          <button class="notice-btn js-open-external" type="button">외부 브라우저로 열기</button>
           <span class="notice-fallback">안 열리면 오른쪽 아래 <b>⋮</b> → <b>다른 브라우저로 열기</b>를 눌러 주세요.</span>
         </div>
 
-        <div id="ios-notice-joy" class="notice" role="region" aria-label="아이폰 안내">
+        <div id="ios-notice-joy" class="notice info" role="region" aria-label="아이폰 안내">
           <strong>아이폰(iOS)으로 접속하셨어요</strong>
-          iPhone 버전은 내부 테스트 잠금 상태입니다. 아래 <a href="#iphone-guide" style="color:inherit;font-weight:700;">iPhone 초대 신청 및 메일 수락 안내</a>를 확인해 주세요.
+          초대 메일 없이 아래 <b>TestFlight 바로 참여하기</b> 버튼을 눌러 바로 설치할 수 있어요.
         </div>
 
-        <a id="dl-btn" class="cta-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-            <polyline points="7 10 12 15 17 10"/>
-            <line x1="12" y1="15" x2="12" y2="3"/>
-          </svg>
-          <span>안드로이드 앱 다운로드 (93 MB)</span>
-        </a>
+        <div id="joy-hero-actions" class="hero-actions">
+          <a id="dl-btn" class="cta-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>안드로이드 앱 다운로드 (93 MB)</span>
+          </a>
+
+          <a id="hero-tf-btn" class="sec-btn" href="https://testflight.apple.com/join/zEf58m6t" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+            <span>iPhone · TestFlight 바로 참여</span>
+          </a>
+        </div>
 
         <div id="dl-status" class="dl-status" role="status">
           다운로드를 시작했어요! 완료되면 화면 위 알림바에서 <b>CURATIO_android.apk</b>를 눌러 설치해 주세요.
         </div>
       </section>
 
-      <section id="qr-card" class="card qr-card" aria-label="QR 코드로 열기">
-        <h2>휴대폰으로 바로 열기</h2>
-        <p class="qr-lead">PC에서 보고 계시거나 주변 분께 공유할 때 카메라로 QR 코드를 스캔해 주세요.</p>
-        <div class="qr-box">
-          <img class="qr-img" src="qr.png" width="184" height="184" alt="Joy CURATIO 설치 안내 페이지 QR 코드">
-        </div>
-        <p class="qr-url">joydnabank.github.io/curatio-download</p>
-        <a class="qr-save" href="qr.png" download="Joy_CURATIO_설치사이트_QR.png">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-            <polyline points="7 10 12 15 17 10"/>
-            <line x1="12" y1="15" x2="12" y2="3"/>
+      <section id="iphone-guide" class="card guide ios-open-card">
+        <div class="open-pill">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"/>
           </svg>
-          <span>QR 이미지 저장</span>
+          <span>iPhone (TestFlight) · 오픈 베타 참여 가능</span>
+        </div>
+        <h2>iPhone · TestFlight 바로 설치 (1분)</h2>
+        <p class="tf-lead">
+          초대 메일 없이 링크나 QR 코드로 바로 참여해요.
+        </p>
+
+        <a id="tf-join-btn" class="cta-btn" href="https://testflight.apple.com/join/zEf58m6t" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+          </svg>
+          <span>TestFlight로 바로 참여하기</span>
         </a>
+
+        <button id="copy-tf-link" class="sec-btn" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span>TestFlight 참여 링크 복사하기</span>
+        </button>
+
+        <div id="copy-tf-status" class="dl-status" role="status">
+          TestFlight 참여 링크를 복사했어요! 아이폰 Safari 주소창에 붙여넣어 열어 주세요.
+        </div>
+
+        <div class="qr-inline">
+          <div class="qr-box">
+            <img class="qr-img" src="qr_testflight.png" width="184" height="184" alt="Joy CURATIO iPhone TestFlight 공개 링크 QR 코드">
+          </div>
+          <p class="qr-url" data-wrap-ok="url">testflight.apple.com/join/zEf58m6t</p>
+          <a class="qr-save" href="qr_testflight.png" download="Joy_CURATIO_TestFlight_QR.png">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>TestFlight QR 저장</span>
+          </a>
+        </div>
+
+        <hr class="tf-divider">
+
+        <h2>설치 방법 (1분)</h2>
+        <ol class="steps">
+          <li>
+            <strong>TestFlight 앱 설치 (최초 1회)</strong>
+            App Store에서 Apple 공식 무료 앱 <b>TestFlight</b>를 먼저 설치해 주세요. 이미 설치되어 있다면 2단계로 넘어가 주세요.
+          </li>
+          <li>
+            <strong>공개 링크 열기</strong>
+            위 <b>TestFlight로 바로 참여하기</b> 버튼을 누르거나 아이폰 카메라로 QR 코드를 스캔해 주세요.
+          </li>
+          <li>
+            <strong>수락 후 설치하기</strong>
+            TestFlight 화면에서 <b>수락 → 설치</b>를 누르면 홈 화면에 CURATIO 앱이 설치됩니다.
+          </li>
+        </ol>
+
+        <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 열기</a>
       </section>
 
       <section class="card guide">
@@ -1472,63 +1668,21 @@
         </div>
       </section>
 
-      <section id="iphone-guide" class="card guide">
-        <div class="lock-pill">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+      <section id="qr-card" class="card qr-card" aria-label="QR 코드로 열기">
+        <h2>휴대폰으로 바로 열기</h2>
+        <p class="qr-lead">PC에서 보고 계시거나 주변 분께 공유할 때 카메라로 QR 코드를 스캔해 주세요.</p>
+        <div class="qr-box">
+          <img class="qr-img" src="qr.png" width="184" height="184" alt="Joy CURATIO 설치 안내 페이지 QR 코드">
+        </div>
+        <p class="qr-url" data-wrap-ok="url">joydnabank.github.io/curatio-download</p>
+        <a class="qr-save" href="qr.png" download="Joy_CURATIO_설치사이트_QR.png">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
           </svg>
-          <span>iPhone (TestFlight) · 내부 테스트 잠금 중</span>
-        </div>
-        <h2>iPhone 테스트 초대 신청</h2>
-        <p class="tf-lead">
-          Apple ID 이메일을 남겨 주시면 <b>1단계 팀 초대 메일</b>을 보내드립니다. 메일을 수락해 주셔야 <b>2단계 TestFlight 앱 초대</b>를 드릴 수 있어요.
-        </p>
-
-        <form id="tf-form" class="tf-form" novalidate>
-          <div class="tf-field">
-            <label class="tf-label" for="tf-name">이름 또는 닉네임 (선택)</label>
-            <input id="tf-name" class="tf-input" type="text" maxlength="40" placeholder="예: 홍길동" autocomplete="name">
-          </div>
-          <div class="tf-field">
-            <label class="tf-label" for="tf-email">Apple ID 이메일 *</label>
-            <input id="tf-email" class="tf-input" type="email" required placeholder="example@icloud.com" autocomplete="email" inputmode="email">
-          </div>
-          <button id="tf-submit" class="tf-submit" type="submit">TestFlight 초대 신청하기</button>
-          <div id="tf-error" class="tf-error" role="alert"></div>
-        </form>
-
-        <div id="tf-thanks" class="tf-thanks" role="status">
-          <div class="tf-thanks-buddies" aria-hidden="true">
-            <img src="cura.svg" alt="">
-            <img src="tio.svg" alt="">
-          </div>
-          <strong>신청해 주셔서 진심으로 감사합니다!</strong>
-          <p>입력해 주신 <b id="tf-thanks-email"></b> 주소로 먼저 Apple 팀 초대 메일을 보내드릴게요. 메일 수락이 완료되면 TestFlight 앱 초대를 이어서 보내드립니다.</p>
-          <button id="tf-again" class="tf-again" type="button">다른 이메일 추가 신청</button>
-        </div>
-
-        <hr class="tf-divider">
-
-        <h2>초대받은 뒤 설치 방법</h2>
-        <ol class="steps">
-          <li>
-            <strong>1단계 팀 초대 메일 수락 (3일 이내)</strong>
-            <b>Apple Developer</b>에서 온 초대 메일의 <b>Accept invitation</b>을 눌러 먼저 수락해 주세요.
-          </li>
-          <li>
-            <strong>TestFlight 앱 설치 및 2단계 메일 확인</strong>
-            App Store에서 무료 앱 <b>TestFlight</b>를 설치한 뒤, 이어서 도착하는 <b>TestFlight 앱 초대 메일</b>을 열어 주세요.
-          </li>
-          <li>
-            <strong>수락 후 설치하기</strong>
-            TestFlight 화면에서 <b>수락 → 설치</b>를 누르면 홈 화면에 CURATIO 앱이 설치됩니다.
-          </li>
-        </ol>
-        <!-- TestFlight 공개 링크(https://testflight.apple.com/join/...) 발급 후 아래 TESTFLIGHT_URL에 넣으면 바로 참여 버튼이 열립니다. -->
-        <a id="tf-join-btn" class="sec-btn primary" href="#" style="display:none;">TestFlight로 바로 참여하기</a>
-        <button type="button" class="sec-btn js-go-landing-ios">초대 메일 예시 화면 다시 보기</button>
-        <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 열기</a>
+          <span>QR 이미지 저장</span>
+        </a>
       </section>
     </div>
   </div>
@@ -1542,14 +1696,14 @@
 <div id="lightbox" class="lb" role="dialog" aria-modal="true" aria-label="초대 메일 예시 크게 보기">
   <div class="lb-inner">
     <button type="button" id="lb-close" class="lb-close" aria-label="닫기">&times;</button>
-    <img id="lb-img" src="" alt="확대된 초대 메일 예시">
+    <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="확대된 초대 메일 예시">
     <div id="lb-cap" class="lb-cap"></div>
   </div>
 </div>
 
 <script>
   (function () {
-    var TESTFLIGHT_URL = '';
+    var TESTFLIGHT_URL = 'https://testflight.apple.com/join/zEf58m6t';
     var PLAY_INVITE_URL = 'https://play.google.com/apps/internaltest/4701698777237815705';
 
     var viewLanding = document.getElementById('view-landing');
@@ -1632,9 +1786,15 @@
       });
     }
 
-    document.querySelectorAll('.js-go-iphone-form').forEach(function (btn) {
+    document.querySelectorAll('.js-go-joy-iphone').forEach(function (btn) {
       btn.addEventListener('click', function () {
         openVersion('joy', true, 'iphone-guide');
+      });
+    });
+
+    document.querySelectorAll('.js-go-iphone-form').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openVersion('kyle', true, 'kyle-ios-lock');
       });
     });
 
@@ -1692,25 +1852,37 @@
     });
 
     if (TESTFLIGHT_URL) {
-      var tfBtn = document.getElementById('tf-join-btn');
-      if (tfBtn) {
-        tfBtn.href = TESTFLIGHT_URL;
-        tfBtn.style.display = 'flex';
-      }
+      ['tf-join-btn', 'hero-tf-btn', 'landing-tf-btn'].forEach(function (id) {
+        var btn = document.getElementById(id);
+        if (btn) btn.href = TESTFLIGHT_URL;
+      });
     }
 
     // KakaoTalk / iOS detection
     var ua = navigator.userAgent || '';
+    var isIOS = /iPhone|iPad|iPod/i.test(ua);
     if (/KAKAOTALK/i.test(ua)) {
       ['kakao-notice-kyle', 'kakao-notice-joy'].forEach(function (id) {
         var el = document.getElementById(id);
         if (el) el.style.display = 'block';
       });
-    } else if (/iPhone|iPad|iPod/i.test(ua)) {
+    } else if (isIOS) {
       ['ios-notice-kyle', 'ios-notice-joy'].forEach(function (id) {
         var el = document.getElementById(id);
         if (el) el.style.display = 'block';
       });
+    }
+
+    // On iOS, promote Joy CURATIO iPhone TestFlight button above Android APK button
+    if (isIOS) {
+      var heroActions = document.getElementById('joy-hero-actions');
+      var heroTfBtn = document.getElementById('hero-tf-btn');
+      var heroDlBtn = document.getElementById('dl-btn');
+      if (heroActions && heroTfBtn && heroDlBtn) {
+        heroTfBtn.className = 'cta-btn';
+        heroDlBtn.className = 'sec-btn';
+        heroActions.insertBefore(heroTfBtn, heroDlBtn);
+      }
     }
 
     document.querySelectorAll('.js-open-external').forEach(function (btn) {
@@ -1724,6 +1896,24 @@
     if (dlBtn && dlStatus) {
       dlBtn.addEventListener('click', function () {
         dlStatus.style.display = 'block';
+      });
+    }
+
+    // Copy TestFlight public link
+    var copyTfBtn = document.getElementById('copy-tf-link');
+    var copyTfStatus = document.getElementById('copy-tf-status');
+    if (copyTfBtn && copyTfStatus && TESTFLIGHT_URL) {
+      copyTfBtn.addEventListener('click', function () {
+        function showCopied() {
+          copyTfStatus.style.display = 'block';
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(TESTFLIGHT_URL).then(showCopied).catch(function () {
+            window.prompt('아래 링크를 복사해 주세요.', TESTFLIGHT_URL);
+          });
+        } else {
+          window.prompt('아래 링크를 복사해 주세요.', TESTFLIGHT_URL);
+        }
       });
     }
 
@@ -1790,9 +1980,9 @@
         }
 
         var fallbackHref = 'mailto:joy@dnabankgroup.com?subject=' +
-          encodeURIComponent('[CURATIO] iPhone TestFlight 초대 신청') +
+          encodeURIComponent('[CURATIO] Kyle iPhone TestFlight 초대 신청') +
           '&body=' +
-          encodeURIComponent('이름: ' + (name || '미입력') + '\nApple ID 이메일: ' + email + '\n\nTestFlight 초대 메일 부탁드립니다.');
+          encodeURIComponent('이름: ' + (name || '미입력') + '\nApple ID 이메일: ' + email + '\n\nKyle CURATIO(Curatio_K) TestFlight 초대 메일 부탁드립니다.');
 
         fetch('https://formsubmit.co/ajax/joy@dnabankgroup.com', {
           method: 'POST',
@@ -1803,8 +1993,8 @@
           body: JSON.stringify({
             '이름': name || '미입력',
             email: email,
-            '기기': 'iPhone (TestFlight)',
-            _subject: '[CURATIO] iPhone TestFlight 초대 신청',
+            '기기': 'iPhone (Kyle CURATIO · TestFlight 내부 테스트)',
+            _subject: '[CURATIO] Kyle iPhone TestFlight 초대 신청',
             _template: 'table',
             _captcha: 'false',
             _autoresponse: '안녕하세요! CURATIO(큐라시오) 체험판에 관심 가져주시고 신청해 주셔서 진심으로 감사합니다. 입력해 주신 이메일로 먼저 Apple 팀 초대 메일을 보내드릴게요. 메일 수락 후 TestFlight 앱 초대를 이어서 보내드립니다! — CURATIO 팀 드림'
