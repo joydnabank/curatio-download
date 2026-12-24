@@ -685,6 +685,59 @@
     margin: 18px 0 4px;
   }
 
+  .apk-fallback {
+    margin-top: 16px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #F8FAFB;
+    padding: 12px 14px;
+  }
+
+  .apk-fallback summary {
+    cursor: pointer;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--ink-2);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 36px;
+  }
+
+  .apk-fallback summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .apk-fallback summary::after {
+    content: "열기";
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--teal-ink);
+    background: var(--teal-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
+
+  .apk-fallback[open] summary::after {
+    content: "접기";
+  }
+
+  .apk-fallback-body {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+
+  .apk-fallback-note {
+    margin: 10px 0 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
   .notice strong {
     display: block;
     font-size: 14.5px;
@@ -1460,7 +1513,7 @@
       </section>
     </div>
 
-    <!-- ==================== TAB: Joy CURATIO (Android APK + iPhone TestFlight 오픈 베타) ==================== -->
+    <!-- ==================== TAB: Joy CURATIO (Google Play + iPhone TestFlight 오픈 베타) ==================== -->
     <div id="panel-joy" class="tab-panel" role="tabpanel" aria-labelledby="tab-joy">
       <section class="card hero">
         <div class="buddies" aria-hidden="true">
@@ -1468,13 +1521,13 @@
           <img class="buddy tio" src="tio.svg" alt="">
         </div>
 
-        <span class="brand-pill">CURATIO</span>
+        <span class="brand-pill">CURATIO · JOY</span>
         <h1>Joy CURATIO</h1>
         <p class="subtitle">내 하루를 챙기는 메이트, 큐라시오</p>
-        <div class="meta-chip">Android v1.0.0 · iPhone v1.0.1 (오픈 베타)</div>
+        <div class="meta-chip">Android (Google Play) · iPhone (오픈 베타)</div>
 
         <div id="kakao-notice-joy" class="notice" role="region" aria-label="카카오톡 안내">
-          <strong>카카오톡 안에서는 다운로드나 링크 열기가 막힐 수 있어요</strong>
+          <strong>카카오톡 안에서는 로그인이나 링크 열기가 불편할 수 있어요</strong>
           아래 버튼을 눌러 크롬·사파리 등 외부 브라우저로 연 뒤 진행해 주세요.
           <button class="notice-btn js-open-external" type="button">외부 브라우저로 열기</button>
           <span class="notice-fallback">안 열리면 오른쪽 아래 <b>⋮</b> → <b>다른 브라우저로 열기</b>를 눌러 주세요.</span>
@@ -1486,13 +1539,11 @@
         </div>
 
         <div id="joy-hero-actions" class="hero-actions">
-          <a id="dl-btn" class="cta-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
+          <a id="joy-play-btn" class="cta-btn" href="https://play.google.com/apps/internaltest/4701309720911802874" target="_blank" rel="noopener">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
+              <polygon points="5 3 19 12 5 21 5 3"/>
             </svg>
-            <span>안드로이드 앱 다운로드 (93 MB)</span>
+            <span>Android · Google Play 참여</span>
           </a>
 
           <a id="hero-tf-btn" class="sec-btn" href="https://testflight.apple.com/join/zEf58m6t" target="_blank" rel="noopener">
@@ -1503,10 +1554,6 @@
             </svg>
             <span>iPhone · TestFlight 바로 참여</span>
           </a>
-        </div>
-
-        <div id="dl-status" class="dl-status" role="status">
-          다운로드를 시작했어요! 완료되면 화면 위 알림바에서 <b>CURATIO_android.apk</b>를 눌러 설치해 주세요.
         </div>
       </section>
 
@@ -1579,26 +1626,73 @@
         <a class="sec-btn" href="https://apps.apple.com/kr/app/testflight/id899247664" target="_blank" rel="noopener">App Store에서 TestFlight 열기</a>
       </section>
 
+      <section class="card qr-card" aria-label="Joy CURATIO Android QR 코드">
+        <h2>Android · QR 코드로 참여하기</h2>
+        <p class="qr-lead">안드로이드 휴대폰 카메라로 스캔하면 Google Play 초대 페이지가 바로 열립니다.</p>
+        <div class="qr-box">
+          <img class="qr-img" src="qr_joy_play.png" width="184" height="184" alt="Joy CURATIO Google Play 내부 테스트 초대 QR 코드">
+        </div>
+        <p class="qr-url" data-wrap-ok="url">play.google.com/apps/internaltest/4701309720911802874</p>
+        <a class="qr-save" href="qr_joy_play.png" download="Joy_CURATIO_GooglePlay_QR.png">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>QR 이미지 저장</span>
+        </a>
+        <button id="copy-joy-play-link" class="sec-btn" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span>Google Play 초대 링크 복사하기</span>
+        </button>
+        <div id="copy-joy-play-status" class="dl-status" role="status">
+          Joy Google Play 초대 링크를 복사했어요! 안드로이드 휴대폰 브라우저에 붙여넣어 열어 주세요.
+        </div>
+      </section>
+
       <section class="card guide">
-        <h2>Android 설치 방법 (1분)</h2>
+        <h2>Android · Google Play 설치 방법 (1분)</h2>
         <ol class="steps">
           <li>
-            <strong>다운로드 누르기</strong>
-            “유해할 수 있는 파일” 안내가 뜨면 플레이스토어 정식 출시 전 체험판이라 나오는 기본 메시지이니 <b>무시하고 다운로드</b>를 눌러 주세요.
+            <strong>초대받은 Google 계정 확인</strong>
+            내부 테스트 대상자로 등록된 <b>Google(Gmail) 계정</b>으로 휴대폰 Play 스토어에 로그인되어 있는지 확인해 주세요.
           </li>
           <li>
-            <strong>파일 열기</strong>
-            완료 알림을 누르거나 <b>내 파일 → 다운로드</b> 폴더에서 <b>CURATIO_android.apk</b>를 눌러 주세요.
+            <strong>초대 수락하기</strong>
+            위 <b>Android · Google Play 참여</b> 버튼이나 QR 코드를 열어 화면에서 <b>초대 수락</b>을 눌러 주세요.
           </li>
           <li>
-            <strong>설치 허용 후 실행</strong>
-            “출처를 알 수 없는 앱” 안내가 나오면 <b>설정 → 이 출처 허용</b>을 켠 뒤 <b>설치</b>를 눌러 주세요. (Play 프로텍트 확인 창이 뜨면 <b>세부정보 더보기 → 무시하고 설치</b> 선택)
+            <strong>Google Play에서 설치</strong>
+            수락 후 표시되는 <b>Google Play에서 다운로드</b> 링크를 누르면 스토어에서 바로 설치됩니다.
           </li>
         </ol>
         <div class="galaxy-tip">
-          <strong>최신 갤럭시에서 설치가 막히나요?</strong>
-          <b>설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단</b>을 잠시 끈 뒤 설치해 주세요. (설치가 끝나면 다시 켜셔도 됩니다.)
+          <strong>“앱을 찾을 수 없음” 안내가 뜨나요?</strong>
+          초대된 이메일과 휴대폰 브라우저·Play 스토어에 로그인된 Google 계정이 다를 때 나타나요. 화면 오른쪽 위 프로필을 눌러 초대받은 Google 계정으로 바꾼 뒤 다시 열어 주세요.
         </div>
+
+        <details class="apk-fallback">
+          <summary>Google Play 초대가 없다면? APK 파일로 직접 설치</summary>
+          <div class="apk-fallback-body">
+            <a id="dl-btn" class="sec-btn" href="https://github.com/joydnabank/curatio-download/releases/latest/download/CURATIO_android.apk" download="CURATIO_android.apk">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>안드로이드 APK 직접 다운로드 (93 MB)</span>
+            </a>
+            <div id="dl-status" class="dl-status" role="status">
+              다운로드를 시작했어요! 완료되면 화면 위 알림바에서 <b>CURATIO_android.apk</b>를 눌러 설치해 주세요.
+            </div>
+            <p class="apk-fallback-note">
+              파일을 열고 <b>이 출처 허용 → 설치</b>를 눌러 주세요. 최신 갤럭시에서 설치가 막히면 <b>설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단</b>을 잠시 끈 뒤 설치해 주세요.
+            </p>
+          </div>
+        </details>
       </section>
 
       <section id="qr-card" class="card qr-card" aria-label="QR 코드로 열기">
@@ -1629,6 +1723,7 @@
   (function () {
     var JOY_TESTFLIGHT_URL = 'https://testflight.apple.com/join/zEf58m6t';
     var KYLE_TESTFLIGHT_URL = 'https://testflight.apple.com/join/GBsNZ4tS';
+    var JOY_PLAY_INVITE_URL = 'https://play.google.com/apps/internaltest/4701309720911802874';
     var PLAY_INVITE_URL = 'https://play.google.com/apps/internaltest/4701698777237815705';
 
     var viewLanding = document.getElementById('view-landing');
@@ -1757,7 +1852,7 @@
     // On iOS, promote iPhone TestFlight button above Android button in both Joy and Kyle tabs
     if (isIOS) {
       [
-        ['joy-hero-actions', 'hero-tf-btn', 'dl-btn'],
+        ['joy-hero-actions', 'hero-tf-btn', 'joy-play-btn'],
         ['kyle-hero-actions', 'kyle-hero-tf-btn', 'play-invite-btn']
       ].forEach(function (pair) {
         var box = document.getElementById(pair[0]);
@@ -1805,6 +1900,7 @@
 
     bindCopy('copy-tf-link', 'copy-tf-status', JOY_TESTFLIGHT_URL);
     bindCopy('copy-kyle-tf-link', 'copy-kyle-tf-status', KYLE_TESTFLIGHT_URL);
+    bindCopy('copy-joy-play-link', 'copy-joy-play-status', JOY_PLAY_INVITE_URL);
     bindCopy('copy-play-link', 'copy-status', PLAY_INVITE_URL);
   })();
 </script>
