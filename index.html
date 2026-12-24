@@ -415,104 +415,55 @@
     font-size: 12.5px;
   }
 
-  /* ==================== 1. TOP LIGHTWEIGHT TESTER SIGNUP STRIP ==================== */
+  /* ==================== 1. UNIFIED TOP CARD: SIGNUP + SITE QR ==================== */
   .top-signup-card {
     border-color: var(--primary-border);
     background: var(--background);
   }
 
   .top-signup-bar {
-    padding: 13px 18px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    background: var(--primary-soft);
-  }
-
-  .top-signup-copy {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    min-width: 0;
-    flex: 1;
-  }
-
-  .top-signup-copy svg {
-    width: 18px;
-    height: 18px;
-    color: var(--primary-ink);
-    flex-shrink: 0;
-    margin-top: 2px;
-  }
-
-  .top-signup-text {
-    min-width: 0;
-  }
-
-  .top-signup-title {
-    display: block;
-    font-size: 14.5px;
-    font-weight: 600;
-    color: var(--primary-ink);
-    line-height: 1.35;
-  }
-
-  .top-signup-sub {
-    margin: 2px 0 0;
-    font-size: 13px;
-    color: var(--secondary-foreground);
-    line-height: 1.45;
-  }
-
-  .top-signup-toggle {
-    flex-shrink: 0;
-  }
-
-  .top-signup-drawer {
-    display: none;
-    padding: 16px 18px 18px;
-    border-top: 1px solid var(--border);
-    background: var(--background);
-  }
-
-  .top-signup-drawer.open {
-    display: block;
-  }
-
-  /* ==================== 2. COMPACT SITE HERO + QR ==================== */
-  .hero-body {
     padding: 18px 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 18px;
+    background: linear-gradient(135deg, var(--primary-soft) 0%, #FFFFFF 65%);
   }
 
-  .hero-info {
+  .top-signup-left {
     flex: 1;
     min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    align-items: flex-start;
+    gap: 8px;
   }
 
-  .hero-title {
+  .top-signup-title {
     margin: 0;
     font-size: 20px;
     font-weight: 700;
     letter-spacing: -0.025em;
+    color: var(--foreground);
     line-height: 1.3;
   }
 
-  .hero-sub {
+  .top-signup-sub {
     margin: 0;
-    font-size: 14px;
+    font-size: 13.5px;
     color: var(--muted-foreground);
     line-height: 1.5;
   }
 
-  .hero-qr-panel {
+  .top-signup-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 2px;
+  }
+
+  .top-signup-qr {
     flex-shrink: 0;
     display: flex;
     flex-direction: column;
@@ -522,19 +473,31 @@
     border-radius: var(--radius);
     background: var(--background);
     border: 1px solid var(--border);
+    box-shadow: var(--shadow-xs);
   }
 
-  .hero-qr-panel img {
+  .top-signup-qr img {
     display: block;
-    width: 92px;
-    height: 92px;
+    width: 96px;
+    height: 96px;
     image-rendering: pixelated;
   }
 
-  .hero-qr-panel span {
+  .top-signup-qr span {
     font-size: 12px;
     font-weight: 600;
     color: var(--muted-foreground);
+  }
+
+  .top-signup-drawer {
+    display: none;
+    padding: 16px 20px 18px;
+    border-top: 1px solid var(--border);
+    background: var(--background);
+  }
+
+  .top-signup-drawer.open {
+    display: block;
   }
 
   /* ==================== 3. SHADCN TABS (JOY / KYLE) ==================== */
@@ -948,30 +911,21 @@
     }
 
     .top-signup-bar {
-      flex-direction: column;
-      align-items: stretch;
-      gap: 10px;
-      padding: 14px 16px;
-    }
-
-    .top-signup-toggle {
-      width: 100%;
-    }
-
-    .hero-body {
-      flex-direction: column-reverse;
-      text-align: center;
       padding: 16px;
-      gap: 12px;
+      gap: 14px;
     }
 
-    .hero-info {
-      align-items: center;
+    .top-signup-title {
+      font-size: 18px;
     }
 
-    .hero-qr-panel img {
-      width: 112px;
-      height: 112px;
+    .top-signup-qr img {
+      width: 84px;
+      height: 84px;
+    }
+
+    .top-signup-drawer {
+      padding: 14px 16px 16px;
     }
 
     .card-header {
@@ -1005,6 +959,25 @@
     .tab-thumb {
       width: 20px;
       height: 20px;
+    }
+
+    .top-signup-bar {
+      flex-direction: column;
+      align-items: stretch;
+      text-align: center;
+    }
+
+    .top-signup-left {
+      align-items: center;
+    }
+
+    .top-signup-actions,
+    .top-signup-toggle {
+      width: 100%;
+    }
+
+    .top-signup-qr {
+      align-self: center;
     }
   }
 
@@ -1051,24 +1024,29 @@
     </div>
   </section>
 
-  <!-- ==================== 1. 가장 상단: 가벼운 내부 테스트 계정 신청 ==================== -->
-  <section id="top-signup-card" class="card top-signup-card" aria-label="내부 테스트 계정 신청">
+  <!-- ==================== 1. 상단 통합 카드: 내부 테스트 계정 신청 + 앱 접속 QR ==================== -->
+  <header id="top-signup-card" class="card top-signup-card" aria-label="CURATIO 앱 설치 안내 및 내부 테스트 계정 신청">
     <div class="top-signup-bar">
-      <div class="top-signup-copy">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-          <circle cx="9" cy="7" r="4"/>
-          <line x1="19" x2="19" y1="8" y2="14"/>
-          <line x1="22" x2="16" y1="11" y2="11"/>
-        </svg>
-        <div class="top-signup-text">
-          <strong class="top-signup-title">내부 테스트 계정 신청 (처음이신 분)</strong>
-          <p class="top-signup-sub">Google Play · Kyle 아이폰은 이메일을 먼저 등록해야 설치할 수 있어요.</p>
+      <div class="top-signup-left">
+        <h1 class="top-signup-title">CURATIO 앱 설치 안내</h1>
+        <p class="top-signup-sub">Google Play · Kyle 아이폰은 이메일을 먼저 등록해야 설치돼요. 처음이시면 아래에서 가볍게 신청해 주세요.</p>
+        <div class="top-signup-actions">
+          <button id="top-signup-toggle" type="button" class="btn btn-primary btn-sm top-signup-toggle" aria-expanded="false" aria-controls="top-signup-drawer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <line x1="19" x2="19" y1="8" y2="14"/>
+              <line x1="22" x2="16" y1="11" y2="11"/>
+            </svg>
+            <span id="top-signup-toggle-label">내부 테스트 계정 신청하기</span>
+          </button>
         </div>
       </div>
-      <button id="top-signup-toggle" type="button" class="btn btn-primary btn-sm top-signup-toggle" aria-expanded="false" aria-controls="top-signup-drawer">
-        <span>신청하기</span>
-      </button>
+
+      <div class="top-signup-qr">
+        <img src="qr.png" width="96" height="96" alt="CURATIO 설치 안내 페이지 QR 코드">
+        <span>앱 설치 QR</span>
+      </div>
     </div>
 
     <div id="top-signup-drawer" class="top-signup-drawer">
@@ -1119,20 +1097,6 @@
             <button id="top-reset" class="btn btn-outline btn-sm" type="button">다른 계정 추가로 신청하기</button>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== 2. 사이트 소개 + 접속 QR (다운로드 버튼 없음) ==================== -->
-  <header class="card">
-    <div class="hero-body">
-      <div class="hero-info">
-        <h1 class="hero-title">CURATIO 앱 설치 안내</h1>
-        <p class="hero-sub">아래에서 버전을 고른 뒤, 내 휴대폰 카드의 1·2·3 순서대로 따라 해 주세요.</p>
-      </div>
-      <div class="hero-qr-panel">
-        <img src="qr.png" width="92" height="92" alt="CURATIO 설치 안내 페이지 QR 코드">
-        <span>이 페이지 QR</span>
       </div>
     </div>
   </header>
@@ -1609,6 +1573,7 @@
 
     // ==================== TOP LIGHTWEIGHT SIGNUP DRAWER ====================
     var topToggle = document.getElementById('top-signup-toggle');
+    var topToggleLabel = document.getElementById('top-signup-toggle-label');
     var topDrawer = document.getElementById('top-signup-drawer');
     var topForm = document.getElementById('top-signup-form');
     var topName = document.getElementById('top-name');
@@ -1628,7 +1593,9 @@
       if (!topDrawer || !topToggle) return;
       topDrawer.classList.toggle('open', open);
       topToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      topToggle.textContent = open ? '닫기' : '신청하기';
+      if (topToggleLabel) {
+        topToggleLabel.textContent = open ? '신청 폼 닫기' : '내부 테스트 계정 신청하기';
+      }
       if (open && topName) topName.focus();
     }
 
